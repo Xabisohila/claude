@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"c:\\\\Users\\\\93020457\\\\.claude\\\\projects\\\\c--Users-93020457-MatchIQ\\\\memory\\\\\" 2>/dev/null || echo \"No memory files found\")",
+      "Read(//c/Users/93020457/.claude/projects/c--Users-93020457-MatchIQ/memory\" 2>/dev/**)",
+      "Read(//c/Users/93020457/.claude/projects/c--Users-93020457-MatchIQ/memory/**)",
+      "Read(//c/Users/93020457/**)",
+      "Bash(python -c \"import sys; sys.path = [p for p in sys.path if 'MatchIQ' not in p]; sys.path.insert\\(0,'C:/Users/93020457/MatchIQ'\\); import uvicorn; uvicorn.run\\('matchiq.api.app:app', host='0.0.0.0', port=8080, reload=False\\)\")",
+      "Bash(python start_api.py)",
+      "Bash(curl -s \"http://127.0.0.1:8080/api/v1/standings/PL?season=2024\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('standings:', len\\(d['standings']\\)\\)\")",
+      "Bash(higgsfield generate *)",
+      "Edit(~/.claude/skills/animal-professions-studio/**)"
+    ]
+  }
+}

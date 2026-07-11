@@ -1,0 +1,19 @@
+# Credentials and secrets
+.credentials.json
+
+# Claude Code internal/operational state — not meant for version control
+session-env/
+sessions/
+shell-snapshots/
+telemetry/
+file-history/
+backups/
+ide/
+.last-cleanup
+
+# Conversation history / memory (may contain private session content)
+projects/
+
+# Plugin cache
+plugins/plugin-catalog-cache.json
+plugins/blocklist.json

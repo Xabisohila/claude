@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(~/.claude/skills/animal-professions-studio/**)",
+      "mcp__claude_ai_Higgsfield__generate_image",
+      "mcp__claude_ai_Higgsfield__balance",
+      "mcp__claude_ai_Higgsfield__list_workspaces",
+      "mcp__claude_ai_Higgsfield__show_plans_and_credits",
+      "mcp__claude_ai_Higgsfield__job_status",
+      "Read(//c/Users/93020457/AppData/Roaming/npm/**)",
+      "PowerShell(Test-Path \"C:\\\\Users\\\\93020457\\\\AppData\\\\Roaming\\\\npm\\\\node.exe\"; \\(Get-Command node\\).Source)",
+      "PowerShell(powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\93020457\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-93020457--claude\\\\5d425fb1-8de4-4e8c-9248-a473b2d053d6\\\\scratchpad\\\\ep12-generate.ps1\")"
+    ]
+  }
+}
