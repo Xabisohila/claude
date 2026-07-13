@@ -492,6 +492,159 @@ Arc breakdown:
 
 ---
 
+### Skye
+**Species:** Arctic Tern (*Sterna paradisaea*)
+**Profession:** International Flyway Coordinator
+**Department/Workplace:** The Waystation (Season 4)
+**Age:** Adult
+**Voice/Personality:** Fast, warm, chronically delighted, genuinely unable to explain distance or time in terms anyone with a smaller range understands. Has personally been everywhere on the network's map and has never had to answer "where are you from."
+**Strengths:** Total, personal, first-hand familiarity with every site in the migratory network — not secondhand knowledge, lived experience.
+**Weaknesses/Flaws:** No format, chart, or shared system can substitute for her actually going in person — she initially doesn't realize this is a limitation, not just a quirk.
+**Catchphrase / Verbal Tic:** "Good enough for now."
+**Species Quirk (subtle):** Real, documented pole-to-pole annual migration (Egevang et al. 2010) — the longest migration of any known animal, experiencing two summers and almost no true winter each year. Do not restate this fact as new in future Skye episodes.
+**Relationships:** Guides Crow through the Waystation network in S04E07, echoing Priya's S02E07 role. Works alongside Gale on Compact routing.
+**First Appeared:** APU-S04-E01 — *Where the Chart Ends* (guest); lead APU-S04-E02 — *Two Summers a Year*
+**Character Arc (Season 4, ongoing):** Starts unable to answer the simplest personal question despite having been everywhere. Learns, mid-season, that a shared format will never substitute for personally showing up — the season's thesis, played through her first.
+**Notes:** None yet.
+
+---
+
+### Tally
+**Species:** Red Knot, *rufa* subspecies (*Calidris canutus rufa*)
+**Profession:** Stopover Habitat Inspector
+**Department/Workplace:** A single critical stopover beach (Season 4)
+**Age:** Adult
+**Voice/Personality:** Quiet, precise, urgent without panic. Measures her whole professional life in single-week windows and goodbyes she never gets to finish.
+**Strengths:** Total command of a narrow, high-stakes timing window; capable of holding a crisis together through sheer procedural care under real pressure.
+**Weaknesses/Flaws:** Cannot control the decisions made about her site by people who have never seen the window happen — only work around them.
+**Catchphrase / Verbal Tic:** Counts under her breath — "Not yet. Not yet." — before a wave arrives.
+**Species Quirk (subtle):** Real, documented dependency on a precisely-timed mass food resource (Baker et al. 2004) to refuel for a non-stop long-distance flight. Do not restate as new in future Tally episodes.
+**Relationships:** Briefly, reluctantly hosts Pebble's audit in S04E06. No prior relationship to any other Season 4 character before her own episode.
+**First Appeared:** APU-S04-E04 — *The Narrow Window*
+**Character Arc (Season 4):** A complete arc within her lead episode — holds a shrinking margin together through her own effort alone, without the underlying decision ever being reversed. Recurring potential as the network's clearest embodiment of chain fragility.
+**Notes:** None yet.
+
+---
+
+### Pebble
+**Species:** Ruddy Turnstone (*Arenaria interpres*)
+**Profession:** Stopover Site Auditor
+**Department/Workplace:** The Waystation / touring the Flyway network (Season 4)
+**Age:** Adult
+**Voice/Personality:** Relentless, blunt, cheerfully indiscriminate. Cannot leave anything unexamined, and is almost always at least a little bit right about it.
+**Strengths:** Genuinely effective, real-world investigative persistence — finds what everyone else misses precisely because she checks everything, not just the likely spots.
+**Weaknesses/Flaws:** Exhausting to work alongside; no filter for what's worth flipping over and what isn't.
+**Catchphrase / Verbal Tic:** "Nothing left unturned."
+**Species Quirk (subtle):** Real, documented indiscriminate foraging behavior — flips stones, shells, seaweed, and virtually any overturnable object in search of hidden prey. Do not restate as new in future Pebble episodes.
+**Relationships:** Instant chaotic rapport with Skye; grudging respect from Tally.
+**First Appeared:** APU-S04-E06 — *Nothing Left Unturned*
+**Character Arc (Season 4):** Complete within her lead episode — her indiscriminate method uncovers the season's first physical clue (the old opening-week logs) almost by accident, setting up S04E07.
+**Notes:** None yet.
+
+---
+
+### Godwit
+**Species:** Bar-tailed Godwit (*Limosa lapponica*)
+**Profession:** Migratory Documentation Officer
+**Department/Workplace:** The checkpoint (Season 4)
+**Age:** Adult
+**Voice/Personality:** Calm, steady, genuinely unfamiliar with the concept of needing to stop. Not aloof — she simply has no lived reference for stillness the way others do.
+**Strengths:** Total, methodical processing capacity; real emotional depth she rarely has occasion to name.
+**Weaknesses/Flaws:** Struggles to recognize what "resting" means for others; keeps her own reactions until she can "land" with them.
+**Catchphrase / Verbal Tic:** "Everything bothers me. I just don't have anywhere to put it down until I land."
+**Species Quirk (subtle):** Real, extensively tracked nonstop migratory flight exceeding 13,000km without rest — digestive organs shrink before departure and regrow on arrival. Do not restate as new in future Godwit episodes.
+**Relationships:** Shares the checkpoint desk with Sanderling; opposite-but-complementary working partnership.
+**First Appeared:** APU-S04-E08 — *Nothing to Declare*
+**Character Arc (Season 4):** Complete within her lead episode — learns to name what her stillness costs, rather than simply carrying it.
+**Notes:** None yet.
+
+---
+
+### Sanderling
+**Species:** Sanderling (*Calidris alba*)
+**Profession:** Waypoint Site Custodian
+**Department/Workplace:** The checkpoint (Season 4)
+**Age:** Adult
+**Voice/Personality:** Fast, constant, genuinely unable to hold still. Checks everything repeatedly, not from anxiety but from biological rhythm.
+**Strengths:** Total thoroughness through sheer repetition; catches small details through volume of passes.
+**Weaknesses/Flaws:** Cannot understand total stillness as anything other than strange.
+**Catchphrase / Verbal Tic:** None fixed — expresses everything through motion.
+**Species Quirk (subtle):** Real, documented constant swash-zone foraging rhythm — running the wave line in short rapid bursts, without pause. Do not restate as new in future Sanderling episodes.
+**Relationships:** Shares the checkpoint desk with Godwit.
+**First Appeared:** APU-S04-E08 — *Nothing to Declare*
+**Character Arc (Season 4):** Complete within her lead episode, mirrored to Godwit's.
+**Notes:** None yet.
+
+---
+
+### Turtle
+**Species:** Green Sea Turtle (*Chelonia mydas*)
+**Profession:** Reef Waypoint Navigator
+**Department/Workplace:** The Reef (guest, Season 4)
+**Age:** Young adult
+**Voice/Personality:** Hesitant, hopeful, carrying years of uncertainty about what she'll find on return.
+**Strengths:** Genuine, unlearned geomagnetic navigation home.
+**Weaknesses/Flaws:** None played for story tension — her arc is about what she finds, not a personal flaw.
+**Catchphrase / Verbal Tic:** None fixed.
+**Species Quirk (subtle):** Real, extensively documented geomagnetic natal-homing navigation (Lohmann et al.) — distinct from Reeve's salmon-imprinting citation. Do not restate as new in future Turtle episodes.
+**Relationships:** The vehicle for Coral's four-season reef-recovery payoff; a formative, distant relationship from childhood.
+**First Appeared:** APU-S04-E09 — *What the Reef Remembers*
+**Character Arc (Season 4):** Complete within her lead episode. Recurring potential for a future reef-adjacent return.
+**Notes:** None yet.
+
+---
+
+### Penguin
+**Species:** Adélie Penguin (*Pygoscelis adeliae*)
+**Profession:** Southern Waypoint Keeper / Colony Registrar
+**Department/Workplace:** Meridian Point (Season 4)
+**Age:** Adult
+**Voice/Personality:** Direct, unfazed, precise. Utterly certain about her place in the world, in exactly the way Sable is certain about not having one.
+**Strengths:** Extreme nest-site precision; the colony's real-world function as an early-warning indicator for changing conditions.
+**Weaknesses/Flaws:** None played for story tension — her episode is about contrast and connection, not correction.
+**Catchphrase / Verbal Tic:** None fixed — speaks plainly, without embellishment.
+**Species Quirk (subtle):** Real, decades-documented nest-site fidelity — returns to the exact same nesting spot across years. Do not restate as new in future Penguin episodes.
+**Relationships:** Meets Sable in S04E10; hands Crow the season's final connecting piece in S04E12/E13, per the Crow Corollary, at the greatest distance the mechanic has ever been tested.
+**First Appeared:** APU-S04-E10 — *The Other End of the Line*
+**Character Arc (Season 4):** Ongoing through S04E13 — the season's furthest-traveled guest, and the character who finally answers Crow's central question.
+**Notes:** Introduces Meridian Point, Season 4's Southern Hemisphere location.
+
+---
+
+### Starling
+**Species:** European Starling (*Sturnus vulgaris*)
+**Profession:** Flock Coordination Consultant
+**Department/Workplace:** The Waystation (Season 4)
+**Age:** Adult
+**Voice/Personality:** Casual, unbothered by scale, genuinely puzzled that leaderless coordination seems strange to anyone.
+**Strengths:** Real, decentralized decision-making biology — no leader required.
+**Weaknesses/Flaws:** None played for story tension.
+**Catchphrase / Verbal Tic:** "Nobody ever does. That's the whole point."
+**Species Quirk (subtle):** Real murmuration behavior — each bird reacts to a fixed number of nearest neighbors, producing coordinated group motion with no central leader (Ballerini et al. 2008). Distinct from Nadia's waggle-dance mechanism and the S03E11 honeybee consensus — do not conflate. Do not restate as new in future Starling episodes.
+**Relationships:** Works with Skye to bring murmuration-based consensus to the Flyway Compact.
+**First Appeared:** APU-S04-E11 — *No One Bird Decides*
+**Character Arc (Season 4):** Complete within her lead episode; recurring potential as a Compact consultant figure.
+**Notes:** None yet.
+
+---
+
+### Storm-Petrel
+**Species:** Wilson's Storm-Petrel (*Oceanites oceanicus*)
+**Profession:** Crisis Relay Runner
+**Department/Workplace:** Network-wide (Season 4)
+**Age:** Adult
+**Voice/Personality:** Direct, immediate, entirely unbothered by scale or panic. The smallest character in the cast, and the least intimidated by the biggest crisis.
+**Strengths:** Genuine speed and physical efficiency across chaotic, cross-location conditions.
+**Weaknesses/Flaws:** None played for story tension — introduced at full competence, mid-crisis.
+**Catchphrase / Verbal Tic:** None fixed yet.
+**Species Quirk (subtle):** Real "pattering" foraging behavior — foot-paddling on the water's surface while hovering — combined with an extreme trans-equatorial migratory range. Do not restate as new in future Storm-Petrel episodes.
+**Relationships:** Physically relays critical information between Skye, Crow, and the distant convergence points during the S04E12 crisis.
+**First Appeared:** APU-S04-E12 — *Every Stop at Once* (introduced at the convergence rather than a solo lead episode)
+**Character Arc (Season 4):** Complete within the ensemble episode. Recurring potential as a network-wide relay figure for future seasons.
+**Notes:** None yet.
+
+---
+
 ## Guest / One-Off Character Log
 
 | Episode | Character | Species | Profession | Notes |
