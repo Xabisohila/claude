@@ -1,0 +1,129 @@
+ID,Series,Pillar,Mystery Hook,Core Insight,Status,Anchor,Research,Script,Voice,Visuals,Thumbnail,Edited,Uploaded,Season Code
+001,Brain Bugs,Brain,Your Brain Thinks It's Protecting You,"Avoidance is often an emotion-regulation strategy, not laziness",Idea,Yes,,,,,,,,S01E01
+002,Brain Bugs,Brain,Why Your Memory Lies to You,"Memory is reconstructed each time you recall it, not replayed",Idea,,,,,,,,,S01E02
+003,Brain Bugs,Brain,The Bug That Makes You Assume the Worst,"Negativity bias evolved to keep you alive, not calm",Idea,,,,,,,,,S01E03
+004,Brain Bugs,Brain,Why You Can't Un-Ring a Bell,Unfinished tasks stay active in memory until resolved (Zeigarnik effect),Idea,,,,,,,,,S01E04
+005,Brain Bugs,Brain,Your Brain Hates Uncertainty More Than Bad News,Ambiguity is processed as a bigger threat than a known negative outcome,Idea,,,,,,,,,S01E05
+006,Brain Bugs,Brain,Why Multitasking Is a Myth Your Brain Tells Itself,What feels like multitasking is rapid attention-switching with a real cost,Idea,,,,,,,,,S01E06
+007,Brain Bugs,Brain,The Glitch Behind Deja Vu,"A memory-matching mismatch, not a supernatural signal",Idea,,,,,,,,,S01E07
+008,Brain Bugs,Brain,Why You Talk Yourself Out of Good Decisions,Too many options can shut down decision-making entirely (choice overload),Idea,,,,,,,,,S01E08
+009,Brain Bugs,Brain,Your Brain's Favorite Shortcut Is Also Its Biggest Trap,Heuristics save energy but reliably produce predictable errors,Idea,Yes,,,,,,,,S01E09
+010,Brain Bugs,Brain,Why Pain Feels Worse When You're Alone,Social presence measurably changes how the brain processes pain,Idea,,,,,,,,,S01E10
+011,Brain Bugs,Brain,The Reason You Can't Tickle Yourself,Your brain cancels out sensations it predicts itself,Idea,,,,,,,,,S01E11
+012,Brain Bugs,Brain,Why Your Brain Rewrites Yesterday's Argument,Cognitive dissonance quietly edits memory to match your self-image,Idea,,,,,,,,,S01E12
+013,Brain Bugs,Brain,The Real Reason You Freeze Under Pressure,Stress narrows working memory exactly when you need it most,Idea,,,,,,,,,S01E13
+014,Brain Bugs,Brain,Why Boredom Is Your Brain Asking for Something,"Boredom is a signal for under-stimulation, not a flaw to suppress",Idea,,,,,,,,,S01E14
+015,Human Experiments,Society,The Prison Experiment Everyone Misunderstands,Situations can override personal character faster than people expect,Idea,Yes,,,,,,,,S05E12
+016,Human Experiments,Society,The Shock Machine,Ordinary people will follow instructions past their own moral limits,Idea,Yes,,,,,,,,S05E13
+017,Human Experiments,Success,The Marshmallow Test Wasn't About Willpower,"Self-control results were largely explained by environment and trust, not character",Idea,,,,,,,,,S05E14
+018,Human Experiments,Society,Why Nobody Called for Help,Responsibility diffuses as the number of bystanders grows,Idea,,,,,,,,,S05E15
+019,Human Experiments,Society,The Line Everyone Agreed Was Wrong,People will override their own senses to match a group's answer,Idea,,,,,,,,,S05E16
+020,Human Experiments,Brain,The Baby Who Learned to Fear a Rabbit,Fear can be conditioned onto anything paired with a startling event,Idea,,,,,,,,,S05E17
+021,Human Experiments,Society,The Doctors Who Obeyed a Fake Authority,Professional hierarchy can override trained judgment,Idea,,,,,,,,,S05E18
+022,Human Experiments,Behavior,The Study That Predicted Loneliness Decades Later,"Relationship quality, not achievement, best predicted lifelong happiness",Idea,,,,,,,,,S05E19
+023,Human Experiments,Success,The Experiment That Proved Expectations Change Reality,Being expected to succeed measurably changes how people perform,Idea,,,,,,,,,S05E20
+024,Human Experiments,Society,The Prisoners Who Weren't Told It Was Fake,Group conflict can be manufactured -- and dissolved -- by shared goals,Idea,,,,,,,,,S05E21
+025,Human Experiments,Behavior,The Rats That Chose Drugs Over Community -- Until They Didn't,Environment shapes addiction more than the substance itself,Idea,,,,,,,,,S05E22
+026,Human Experiments,Society,The Faces Nobody Could Read Correctly,Some "universal" emotional expressions are less universal than assumed,Idea,,,,,,,,,S05E23
+027,Human Experiments,Behavior,What Happened When Strangers Stared Into Each Other's Eyes for 4 Minutes,Sustained mutual attention reliably accelerates closeness,Idea,,,,,,,,,S05E24
+028,Hidden Forces,Society,The Invisible Rules Everyone Follows,Social norms guide behavior even when no one is enforcing them,Idea,,,,,,,,,S02E01
+029,Hidden Forces,Society,Why We Copy Strangers Without Noticing,People use others' actions as evidence of the right choice,Idea,Yes,,,,,,,,S02E02
+030,Hidden Forces,Society,Why Status Controls More Than You Think,Status-seeking shapes decisions people insist are unrelated to status,Idea,,,,,,,,,S02E03
+031,Hidden Forces,Society,The Reason Trends Spread Overnight,Ideas spread through networks the same way behaviors and emotions do,Idea,,,,,,,,,S02E04
+032,Hidden Forces,Society,Why We Trust a Stranger's Review More Than an Expert,Crowd consensus feels safer than a single authoritative opinion,Idea,,,,,,,,,S02E05
+033,Hidden Forces,Society,Why Uniforms Change How People Act,"Reduced personal identity lowers inhibition, for better and worse",Idea,,,,,,,,,S02E06
+034,Hidden Forces,Society,The Silent Signal That Makes You Feel Excluded,Social exclusion activates some of the same brain regions as physical pain,Idea,Yes,,,,,,,,S02E07
+035,Hidden Forces,Society,Why Group Chats Change Who You Are,Identity shifts subtly depending on which group is watching,Idea,,,,,,,,,S02E08
+036,Hidden Forces,Society,The Reason Cults Recruit Ordinary People,"Gradual, escalating commitments recruit better than dramatic ones",Idea,,,,,,,,,S02E09
+037,Hidden Forces,Society,Why We Obey Queues Even When No One's Watching,Norms get internalized until enforcement is no longer necessary,Idea,,,,,,,,,S02E10
+038,Hidden Forces,Society,The Hidden Cost of Fitting In,Conformity reduces social risk at a measurable cost to authenticity,Idea,,,,,,,,,S02E11
+039,Hidden Forces,Society,Why Cancel Culture Spreads Faster Than Facts,Moral outrage spreads faster through networks than neutral information,Idea,,,,,,,,,S02E12
+040,The Money Mind,Success,Why Lottery Winners Go Broke,"Spending habits adapt to identity, not just income",Idea,Yes,,,,,,,,S03E01
+041,The Money Mind,Success,Why Cheap Things Feel Expensive,"Perceived value is set by comparison, not by the price itself",Idea,Yes,,,,,,,,S03E02
+042,The Money Mind,Success,Why Discounts Trick Your Brain,Losses are felt roughly twice as strongly as equivalent gains,Idea,,,,,,,,,S03E03
+043,The Money Mind,Success,"Why Rich People Buy Time, Not Things",Time affluence predicts wellbeing better than material wealth,Idea,,,,,,,,,S03E04
+044,The Money Mind,Success,The Reason You Spend More With a Card Than Cash,"Reduced ""pain of paying"" leads to measurably higher spending",Idea,,,,,,,,,S03E05
+045,The Money Mind,Success,Why We Overvalue What We Already Own,Ownership alone inflates an item's perceived worth,Idea,,,,,,,,,S03E06
+046,The Money Mind,Success,The Psychology Behind "Limited Time Only",Scarcity signals trigger urgency independent of actual value,Idea,,,,,,,,,S03E07
+047,The Money Mind,Success,Why Saving Feels Harder Than It Should,Future rewards are consistently discounted against present ones,Idea,,,,,,,,,S03E08
+048,The Money Mind,Success,The Real Reason Debt Feels Invisible,Money gets mentally sorted into accounts that don't feel connected,Idea,,,,,,,,,S03E09
+049,The Money Mind,Success,Why Millionaires Rarely Feel Rich,Wellbeing resets to a new baseline faster than wealth grows,Idea,,,,,,,,,S03E10
+050,The Money Mind,Success,The Habit That Separates Wealth Builders From Everyone Else,Automated systems consistently beat willpower-based saving,Idea,,,,,,,,,S03E11
+051,The Money Mind,Success,Why We Trust Expensive Things More,Price itself is used as a stand-in signal for quality,Idea,,,,,,,,,S03E12
+052,Wired for Connection,Behavior,Why Adults Stop Making Friends,Repeated unplanned exposure -- not effort alone -- drives friendship formation,Idea,Yes,,,,,,,,S04E01
+053,Wired for Connection,Behavior,Why We Fall for People Who Are Hard to Get,Uncertainty can intensify attraction by keeping attention engaged,Idea,,,,,,,,,S04E02
+054,Wired for Connection,Behavior,The Real Reason Ghosting Feels So Cruel,Ambiguous loss is harder to process than clear rejection,Idea,Yes,,,,,,,,S04E03
+055,Wired for Connection,Behavior,Why Confidence Attracts People More Than Looks,Warmth and perceived competence outweigh appearance in early attraction,Idea,,,,,,,,,S04E04
+056,Wired for Connection,Behavior,The Silent Signals That Build Trust in Seconds,"First impressions form, and often stick, within milliseconds",Idea,,,,,,,,,S04E05
+057,Wired for Connection,Behavior,Why Long-Distance Relationships Survive on Small Rituals,Small consistent rituals sustain closeness better than big gestures,Idea,,,,,,,,,S04E06
+058,Wired for Connection,Behavior,"Why We Fall in Love With Timing, Not Just People",Readiness for connection matters as much as compatibility,Idea,,,,,,,,,S04E07
+059,Wired for Connection,Behavior,The Reason Couples Start to Look Alike,Sustained emotional mimicry shapes shared expressions over time,Idea,,,,,,,,,S04E08
+060,Wired for Connection,Behavior,Why Arguments Escalate Over Nothing,Small conflicts often activate old attachment fears not the topic itself,Idea,,,,,,,,,S04E09
+061,Wired for Connection,Behavior,The Friendship Rule Almost Nobody Follows,"Vulnerability, reciprocated, deepens closeness faster than shared interests",Idea,,,,,,,,,S04E10
+062,Wired for Connection,Behavior,Why We Miss People Who Were Bad for Us,Inconsistent reward is more addictive than consistent reward,Idea,,,,,,,,,S04E11
+063,Wired for Connection,Behavior,The Real Reason Small Talk Feels Exhausting,Managing others' impressions of you takes real cognitive effort,Idea,,,,,,,,,S04E12
+064,Social Signals,Success,Why Confident People Speak Less,Restraint reads as competence more reliably than volume does,Idea,,,,,,,,,S03E13
+065,Social Signals,Success,Motivation Was Never the Problem,Systems and environment outperform willpower over time,Idea,,,,,,,,,S03E14
+066,Social Signals,Behavior,Why Eye Contact Feels Like Power,Sustained eye contact signals status and intent before a word is spoken,Idea,Yes,,,,,,,,S03E15
+067,Social Signals,Behavior,The Posture Trick That Changes How Your Brain Feels,Physical posture can shift felt confidence though effects are smaller than popularized,Idea,,,,,,,,,S03E16
+068,Social Signals,Behavior,Why Some People Own a Room Without Trying,Charisma is a learnable mix of presence warmth and timing,Idea,Yes,,,,,,,,S03E17
+069,Social Signals,Behavior,The Real Reason Compliments Feel Suspicious,People resist praise that conflicts with how they already see themselves,Idea,,,,,,,,,S03E18
+070,Social Signals,Behavior,Why Apologizing Too Much Costs You Respect,Over-apologizing signals lower status even when unintended,Idea,,,,,,,,,S03E19
+071,Social Signals,Success,The Silence That Makes People More Persuasive,A well-placed pause increases perceived authority,Idea,,,,,,,,,S03E20
+072,Social Signals,Success,Why Impostor Syndrome Hits High Achievers Hardest,Competence and self-perceived competence often move independently,Idea,,,,,,,,,S03E21
+073,Social Signals,Behavior,The Difference Between Confidence and Arrogance Your Brain Can't Always Tell,Warmth is what separates the two in others' judgment,Idea,,,,,,,,,S03E22
+074,Social Signals,Behavior,Why Saying No Makes People Like You More,"Clear boundaries read as self-respect, not rejection",Idea,,,,,,,,,S03E23
+075,Social Signals,Behavior,The Reason Nervous Energy Can Look Like Charisma,Reframed arousal can pass for excitement instead of anxiety,Idea,,,,,,,,,S03E24
+076,Invisible Persuasion,Society,How Casinos Design Rooms to Erase Time,Environments are engineered to remove the cues that track time passing,Idea,,,,,,,,,S02E13
+077,Invisible Persuasion,Society,The Notification That's Designed to Feel Urgent,Unpredictable rewards trigger stronger checking behavior than predictable ones,Idea,Yes,,,,,,,,S02E14
+078,Invisible Persuasion,Society,Why "Only 2 Left in Stock" Works Even When You Know It's Fake,Scarcity cues trigger urgency even when consciously discounted,Idea,Yes,,,,,,,,S02E15
+079,Invisible Persuasion,Society,The Persuasion Trick Salespeople Use Without Realizing It,A small initial request makes a larger one easier to accept,Idea,,,,,,,,,S02E16
+080,Invisible Persuasion,Society,Why Free Samples Actually Cost You More,Receiving something creates an unconscious pull to reciprocate,Idea,,,,,,,,,S02E17
+081,Invisible Persuasion,Society,The Color Choices That Quietly Control Your Mood,Color shifts emotional tone before a single word is read,Idea,,,,,,,,,S02E18
+082,Invisible Persuasion,Society,Why Subscription Cancellations Are Designed to Be Hard,Added friction reliably outperforms persuasion at preventing cancellations,Idea,,,,,,,,,S02E19
+083,Invisible Persuasion,Society,The Question That Manipulators Ask First,Small early agreements make larger later ones easier to extract,Idea,,,,,,,,,S02E20
+084,Invisible Persuasion,Society,Why Fear-Based Headlines Work Even When We Know Better,Threat-related information is processed faster than neutral information,Idea,,,,,,,,,S02E21
+085,Invisible Persuasion,Society,The Psychology Behind "As Seen On TV",Borrowed authority transfers credibility without evidence,Idea,,,,,,,,,S02E22
+086,Invisible Persuasion,Society,Why Gambling Apps Feel Like Games,Near-misses trigger reward-related brain activity almost like a win,Idea,,,,,,,,,S02E23
+087,The Habit Machine,Brain,Dopamine Is Controlling More Than You Think,"Dopamine drives the anticipation of reward, not the pleasure itself",Idea,Yes,,,,,,,,S01E15
+088,The Habit Machine,Brain,Why Bad Habits Are Easier to Build Than Good Ones,Immediate rewards outcompete delayed ones for behavior,Idea,,,,,,,,,S01E16
+089,The Habit Machine,Brain,The 2-Minute Trick That Rewires Behavior,Shrinking a habit's start size removes the friction that kills it,Idea,Yes,,,,,,,,S01E17
+090,The Habit Machine,Brain,Why Self-Control Feels Harder at Night,"Fatigue, accumulated demands, and motivation all compete to explain the decline -- the classic ""depletion"" theory alone doesn't hold up",Idea,,,,,,,,,S01E18
+091,The Habit Machine,Brain,The Real Reason New Year's Resolutions Fail by February,Identity-based goals outlast outcome-based ones,Idea,,,,,,,,,S01E19
+092,The Habit Machine,Brain,Why Your Environment Beats Your Discipline,Removing a cue works better than resisting it,Idea,,,,,,,,,S01E20
+093,The Habit Machine,Brain,The Habit Loop Hiding Behind Every Craving,Every habit runs on the same cue-routine-reward loop,Idea,,,,,,,,,S01E21
+094,The Habit Machine,Brain,Why Quitting Cold Turkey Rarely Works,Substituting a behavior succeeds more often than suppressing it,Idea,,,,,,,,,S01E22
+095,The Habit Machine,Brain,The Reason Small Wins Matter More Than Big Goals,Visible progress sustains motivation better than distant outcomes,Idea,,,,,,,,,S01E23
+096,The Habit Machine,Brain,Why Boredom Triggers More Habits Than Stress Does,"Under-stimulation, not just stress, drives automatic behavior",Idea,,,,,,,,,S01E24
+097,The Habit Machine,Brain,The Science of Why Mornings Set the Whole Day,Early decision fatigue compounds across the remaining hours,Idea,,,,,,,,,S01E25
+098,Modern Minds,Society,Your Brain on Social Media,Variable rewards keep engagement high the same way they do in gambling,Idea,,,,,,,,,S05E01
+099,Modern Minds,Brain,Why We Can't Ignore Notifications,Interrupt cues hijack attention faster than willful focus can resist,Idea,Yes,,,,,,,,S05E02
+100,Modern Minds,Brain,Why Doomscrolling Feels Impossible to Stop,Negative content is prioritized by both algorithms and attention itself,Idea,,,,,,,,,S05E03
+101,Modern Minds,Behavior,Why Video Calls Are More Exhausting Than In-Person Talks,Processing delayed nonverbal cues adds continuous cognitive load,Idea,,,,,,,,,S05E04
+102,Modern Minds,Brain,Why Your Attention Span Didn't Actually Shrink,"What changed is how attention gets allocated, not its raw capacity",Idea,,,,,,,,,S05E05
+103,Modern Minds,Society,The Algorithm That Knows You Better Than Your Friends Do,Behavioral data predicts preferences more reliably than self-report,Idea,Yes,,,,,,,,S05E06
+104,Modern Minds,Society,Why Online Anger Spreads Faster Than Agreement,Moral-emotional language increases the odds content gets shared,Idea,,,,,,,,,S05E07
+105,Modern Minds,Brain,The Real Reason FOMO Feels Physical,Social exclusion is processed by overlapping regions with physical pain,Idea,,,,,,,,,S05E08
+106,Modern Minds,Society,Why We Perform Happiness Online,Curated self-presentation is a normal identity strategy taken online,Idea,,,,,,,,,S05E09
+107,Modern Minds,Behavior,The Silent Way Phones Change Conversations Even When Off,A visible phone alone measurably lowers conversation quality,Idea,,,,,,,,,S05E10
+108,Modern Minds,Society,Why Comparison Got Worse Not Better With More Connection,More visibility into others' lives raises the baseline for comparison,Idea,,,,,,,,,S05E11
+109,Everyday Mysteries,Brain,Why Songs Get Stuck in Your Head,An unresolved musical pattern keeps looping until it's "finished",Idea,Yes,,,,,,,,S04E13
+110,Everyday Mysteries,Brain,Why Time Speeds Up As You Age,Fewer novel experiences make years blur together in memory,Idea,Yes,,,,,,,,S04E14
+111,Everyday Mysteries,Behavior,Why We Yawn When Others Do,Contagious yawning tracks with social and empathic closeness,Idea,,,,,,,,,S04E15
+112,Everyday Mysteries,Brain,Why We Talk to Ourselves Out Loud,Verbalizing thoughts improves focus and self-regulation,Idea,,,,,,,,,S04E16
+113,Everyday Mysteries,Brain,Why a Familiar Smell Can Instantly Bring Back a Memory,"Smell connects directly to memory circuits, bypassing other senses",Idea,,,,,,,,,S04E17
+114,Everyday Mysteries,Brain,Why Waiting Rooms Feel Longer Than They Are,Uncertainty about duration distorts how long a wait feels,Idea,,,,,,,,,S04E18
+115,Everyday Mysteries,Brain,Why We Flinch Before We Consciously Register Danger,A fast subconscious pathway reacts before conscious awareness catches up,Idea,,,,,,,,,S04E19
+116,Everyday Mysteries,Brain,Why Some People Cry When They're Happy,Intense emotion of any kind can overflow through the same physical response,Idea,,,,,,,,,S04E20
+117,Everyday Mysteries,Behavior,The Reason Mondays Feel Heavier Than the Actual Workload,Anticipatory dread outweighs the reality of the task itself,Idea,,,,,,,,,S04E21
+118,Everyday Mysteries,Brain,Why We Remember Embarrassing Moments More Than Achievements,Threat-relevant memories are encoded more strongly than neutral ones,Idea,,,,,,,,,S04E22
+119,Everyday Mysteries,Behavior,Why Silence in a Conversation Feels So Uncomfortable,Silence is read as a social threat signal by default,Idea,,,,,,,,,S04E23
+120,Everyday Mysteries,Behavior,Why We Laugh at Things That Aren't Funny When Nervous,Laughter can discharge tension as much as signal humor,Idea,,,,,,,,,S04E24
+121,Decoded Files,Success,Why Nokia Collapsed,Market leaders can miss existential threats because their own past success blinds them to it,Idea,,,,,,,,,DF01
+122,Decoded Files,Society,The Challenger Disaster,Groups can normalize known risk over time until warnings stop registering as danger,Idea,Yes,,,,,,,,DF02
+123,Decoded Files,Success,Theranos,Charismatic conviction can suppress internal dissent long after evidence contradicts the story being told,Idea,,,,,,,,,DF03
+124,Decoded Files,Society,The Byford Dolphin,Small procedural shortcuts can compound invisibly until a catastrophic failure exposes how much risk had quietly become routine,Idea,,,,,,,,,DF04
+125,Decoded Files,Society,The Fyre Festival,Social proof and manufactured urgency can override obvious warning signs for organizers and buyers alike,Idea,,,,,,,,,DF05
+126,Decoded Files,Success,The 2008 Financial Crisis,Confidence spreads through a system faster than the risk underneath it -- until it doesn't,Idea,,,,,,,,,DF06
+127,Decoded Files,Society,The Titanic,Perceived authority and technological confidence can suppress dissenting warnings even at catastrophic stakes,Idea,Yes,,,,,,,,DF07
+128,Decoded Files,Society,Boeing 737 MAX,Organizational incentives can quietly erode the safety margins a culture once treated as non-negotiable,Idea,,,,,,,,,DF08
