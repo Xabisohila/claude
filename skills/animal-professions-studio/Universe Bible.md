@@ -122,3 +122,20 @@ Each episode follows one (or two) animal characters navigating a challenge in th
 - Not a show about animals acting like animals
 - Not dark, ironic, or cynical
 - Not educational in a heavy-handed way (though it is implicitly educational about jobs and life)
+
+---
+
+## YouTube Channel Keywords
+
+**Last reviewed:** 2026-07-15
+
+Paste into YouTube Studio → Settings → Channel → Basic info → Keywords. This field is comma-separated and caps at 500 characters — anything past the cap is silently dropped, so don't just append new terms without checking length.
+
+```
+Animal Professions Universe, animal professions, wildlife storytelling, nature animation, animated short films, real animal behaviour, wildlife science, family animation, science storytelling, nature stories, educational animation, animal characters, ecosystem stories, wildlife education, animal documentaries, nature inspired stories, ecology, animal kingdom, nature facts, animal professions series, wildlife adventures, connected storytelling, animal universe
+```
+
+Deliberately excluded:
+- "kids and family entertainment," "family friendly animation" — the channel is not marked "Made for Kids"; these tags skew audience/algorithmic signal toward young-children content, which misrepresents the actual audience (families watching together, adults, wildlife/animation enthusiasts, educators).
+- "pixar style storytelling" — references a competitor's trademark rather than describing this channel's own content.
+- Case-duplicate and near-duplicate phrasings, trimmed to fit the 500-character cap.

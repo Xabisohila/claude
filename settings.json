@@ -10,7 +10,11 @@
       "Bash(curl -s \"http://127.0.0.1:8080/api/v1/standings/PL?season=2024\")",
       "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('standings:', len\\(d['standings']\\)\\)\")",
       "Bash(higgsfield generate *)",
-      "Edit(~/.claude/skills/animal-professions-studio/**)"
+      "Edit(~/.claude/skills/animal-professions-studio/**)",
+      "mcp__claude_ai_Higgsfield__generate_image",
+      "mcp__claude_ai_Higgsfield__job_status",
+      "Bash(curl *)",
+      "Bash(ls *)"
     ]
   }
 }

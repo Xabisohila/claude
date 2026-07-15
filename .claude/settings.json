@@ -9,7 +9,8 @@
       "mcp__claude_ai_Higgsfield__job_status",
       "Read(//c/Users/93020457/AppData/Roaming/npm/**)",
       "PowerShell(Test-Path \"C:\\\\Users\\\\93020457\\\\AppData\\\\Roaming\\\\npm\\\\node.exe\"; \\(Get-Command node\\).Source)",
-      "PowerShell(powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\93020457\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-93020457--claude\\\\5d425fb1-8de4-4e8c-9248-a473b2d053d6\\\\scratchpad\\\\ep12-generate.ps1\")"
+      "PowerShell(powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\93020457\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-93020457--claude\\\\5d425fb1-8de4-4e8c-9248-a473b2d053d6\\\\scratchpad\\\\ep12-generate.ps1\")",
+      "Edit(~/.claude/skills/decoded-human-studio/**)"
     ]
   }
 }
