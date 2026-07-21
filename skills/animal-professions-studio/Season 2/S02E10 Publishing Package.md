@@ -44,8 +44,8 @@ Scene 12 (8:20) — Easy — POST-CREDIT, water discoloration insert, extended s
 
 ## PART 2 — YOUTUBE PACKAGE
 
-**TITLES (20)** — ★ TOP PICK: *"Her Voice Can Cross the Whole Bay. Tonight, That Almost Wasn't Enough."*
-Full list: **Her Voice Can Cross the Whole Bay. Tonight, That Almost Wasn't Enough.** ★ · Real Science: Whale Song Travels Farther Than You Think · Something's Wrong With the Water and Nobody Knows Why · This Animal's Voice Crosses an Entire Bay · "Shorter! I Need It SHORTER!" — When Two Communication Styles Clash Mid-Crisis · Season 2's Most Intense Episode Yet · Humpback Whale Facts That Will Change How You Hear the Ocean · She Sang a Warning. The Water Fought Her the Whole Way. · The Fleet Almost Didn't Make It · Meet Sable: The Harbor's Alert Officer · Why Did Her Signal Suddenly Stop Reaching? · A Kids Cartoon About a Warning That Almost Came Too Late · Season 2 Episode 10: The Long Call · "My Four Words Don't Carry Six Miles" · She Never Learned Why Tonight Was Harder. Neither Do We. Yet. · The Sandbar Warning That Came Down to Seconds · This Cartoon Whale's Song Structure Is Real Science · Watch the Water in the Post-Credit Scene · Reach vs. Speed: Two Officers, Two Ways to Warn a City · The Bay Looked Completely Normal. It Wasn't.
+**TITLES (20)** — ★ TOP PICK: *"Why Do Whales Sing?"* — WHY: one of the highest-volume existing search queries about whales, and this episode's real fact (hierarchical song structure, deep-sound-channel range) answers it directly. The crisis narrative ("that almost wasn't enough") still carries the CTR curiosity gap once the impression lands.
+Full list: **Why Do Whales Sing?** ★ · How Far Does Whale Song Really Travel? · Her Voice Can Cross the Whole Bay. Tonight, That Almost Wasn't Enough. · Something's Wrong With the Water and Nobody Knows Why · This Animal's Voice Crosses an Entire Bay · "Shorter! I Need It SHORTER!" — When Two Communication Styles Clash Mid-Crisis · Season 2's Most Intense Episode Yet · Humpback Whale Facts That Will Change How You Hear the Ocean · She Sang a Warning. The Water Fought Her the Whole Way. · The Fleet Almost Didn't Make It · Meet Sable: The Harbor's Alert Officer · Why Did Her Signal Suddenly Stop Reaching? · A Kids Cartoon About a Warning That Almost Came Too Late · "My Four Words Don't Carry Six Miles" · She Never Learned Why Tonight Was Harder. Neither Do We. Yet. · The Sandbar Warning That Came Down to Seconds · This Cartoon Whale's Song Structure Is Real Science · Watch the Water in the Post-Credit Scene · Reach vs. Speed: Two Officers, Two Ways to Warn a City · The Bay Looked Completely Normal. It Wasn't.
 
 **THUMBNAILS (10)** — ★ TOP PICK: Sable mid-song, a visible sound-wave ring straining against the water | "HER SIGNAL ISN'T REACHING" | tension/adventure
 Alternates: Perch landing fast, urgent ("SANDBAR'S SHIFTED. THEY DON'T KNOW.") · the boats clearing with room to spare ("JUST BARELY") · "SHORTER! I NEED IT SHORTER!" mid-dialogue freeze · Sable checking her own instruments, confused ("NOTHING EXPLAINS IT") · the clean vs. distorted return signal split-frame · Perch and Sable's tag-scene banter ("MY FOUR WORDS DON'T CARRY SIX MILES") · wide Harbor establishing shot at dawn ("MEET THE HARBOR") · Sable alone at night, looking at ordinary-seeming water ("SHE STILL DOESN'T KNOW WHY") · the post-credit water-discoloration close-up ("WATCH THIS PART CLOSELY").
@@ -60,44 +60,46 @@ Alternates: Perch landing fast, urgent ("SANDBAR'S SHIFTED. THEY DON'T KNOW.") �
 
 **SHORT-FORM:** 5 Shorts (the bay-wide song cold open; "shorter! I need it SHORTER!"; the boats clearing the sandbar; the tag-scene banter; the post-credit water hold) · 3 TikToks (whale song structure fact hook; the signal-struggling adaptation montage; "my four words don't carry six miles") · 3 Reels (Harbor establishing shot at dawn; the urgent broadcast sequence; Perch/Sable's communication-style clash).
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime, 796 words)
+
+*Revised 2026-07-16 — "This is background dressing. Or it isn't" named a production term and broke the fourth wall (identical phrasing flagged in S02E08); "because the answer was never hers to find" and the closing analytical breakdown ("Reach was never the problem tonight. Speed was—") stated the episode's takeaway directly instead of trusting the scene. Cut/replaced with grounded image and action. Expanded elsewhere with sensory detail to hold the 800-850 word target. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
-0:00 The Harbor, dawn. Deep navy fading to bioluminescent teal, open water. Every morning, before the fleet went out, Sable sent one long call across the whole bay.
-0:08 Sable — a Humpback Whale, Harbor & Citywide Alert Officer — sings a slow, structured call. It ripples outward, visible as a wave crossing the entire bay.
-0:16 Humpback song is hierarchically structured — units build into phrases, phrases into themes, full songs — and travels extraordinary distances through the ocean's deep sound channel.
-0:24 It always came back exactly as she sent it. At the listening station, Sable receives a routine confirmation echo — clean, clear, normal. A good morning's work.
-0:32 Later in the day, she sends a second routine call. The return comes back muddy, distorted, harder to parse.
+0:00 The Harbor, dawn. Deep navy fading to bioluminescent teal, open water, gulls calling somewhere out of frame. Every morning, before the fleet went out, Sable sent one long call across the whole bay.
+0:08 Sable — a Humpback Whale, Harbor & Citywide Alert Officer — sings a slow, structured call, the sound rolling through her whole body before it leaves her. It ripples outward, visible as a wave crossing the entire bay.
+0:16 Humpback song is hierarchically structured — units build into phrases, phrases into themes, full songs, each one recognizable and repeatable — and travels extraordinary distances through the ocean's deep sound channel.
+0:24 It always came back exactly as she sent it. At the listening station, Sable receives a routine confirmation echo — clean, clear, normal, the way it should be. A good morning's work.
+0:32 Later in the day, sun higher now, she sends a second routine call. The return comes back muddy, distorted, harder to parse than it should be.
 0:40 "That's not clean," she says to herself, low, concerned.
-0:48 She checks her own instruments, her own form, everything she can think to check. Nothing explains it. She has no way to know it's the water itself.
-0:56 Perch — a Cormorant, Harbor Patrol Officer — lands fast, urgent. "Sandbar's shifted at the north channel. Fleet's coming in at dusk, straight through it. They don't know."
+0:48 She checks her own instruments, her own form, everything she can think to check, running through the same routine twice. Nothing explains it. She has no way to know it's the water itself.
+0:56 Perch — a Cormorant, Harbor Patrol Officer — lands fast, urgent, feathers ruffled from the flight over, barely catching his balance on the wet rail. "Sandbar's shifted at the north channel. Fleet's coming in at dusk, straight through it. They don't know."
 1:04 "I'll send it now," Sable says, already turning to broadcast.
-1:12 She sings the warning — but the signal comes back scattered, weakened, not carrying the way it should.
-1:20 It's not reaching far enough. Sable repositions to open water, restructures her call — longer phrases, repeated themes, fighting to punch the signal through.
-1:28 Suspended sediment in water scatters and absorbs sound, measurably degrading both range and clarity — a real, physical effect, not a dramatic embellishment.
-1:36 At the north channel, the fleet approaches in fading light. Perch coordinates small craft, relaying what fragments of the signal reach him.
-1:44 "Turn now — NOW — sandbar's right where you're headed!" he shouts to a boat captain. A fragment of Sable's call reaches him a half-beat later, still mid-phrase, elaborate and slow by comparison.
+1:12 She sings the warning, full voice, the deepest call she's sent all day — but the signal comes back scattered, weakened, not carrying the way it should.
+1:20 It's not reaching far enough. Sable repositions to open water, deeper and clearer, restructures her call — longer phrases, repeated themes, fighting to punch the signal through.
+1:28 Suspended sediment in water scatters and absorbs sound, measurably degrading both range and clarity, even for a call this powerful — a real, physical effect, not a dramatic embellishment.
+1:36 At the north channel, the fleet approaches in fading light, hulls dark against the dimming sky, engines churning white water behind them. Perch coordinates small craft, relaying what fragments of the signal reach him.
+1:44 "Turn now — NOW — sandbar's right where you're headed!" he shouts to a boat captain, wings spread wide for balance. A fragment of Sable's call reaches him a half-beat later, still mid-phrase, elaborate and slow by comparison.
 1:52 "Shorter! I need it SHORTER!" Perch shouts back, exasperated.
-2:00 "It's already the short version!" Sable calls back, strained, still singing.
-2:08 Boat engines, water, urgent calls, overlapping communication styles clashing. Will it reach in time?
-2:16 The channel. Boats clear the sandbar with visible room to spare — but only just.
-2:24 Perch exhales. Sable, still holding the last note of her call, lets it fade.
-2:32 That evening, Perch lands back near Sable, still catching his breath. "Your song took forever to explain. My radio call took four words."
-2:40 "My four words don't carry six miles," Sable says, dry, exhausted.
+2:00 "It's already the short version!" Sable calls back, strained, still singing, the effort visible along her whole flank.
+2:08 Boat engines, water, urgent calls, overlapping communication styles clashing against the tightening dusk light. Will it reach in time?
+2:16 The channel narrows, sandbar visible just beneath the surface. Boats clear it with visible room to spare — but only just.
+2:24 Perch exhales, shoulders dropping with relief. Sable, still holding the last note of her call, lets it fade slowly into the dark water.
+2:32 That evening, Perch lands back near Sable, wings folded stiff, still catching his breath. "Your song took forever to explain. My radio call took four words."
+2:40 "My four words don't carry six miles," Sable says, dry, exhausted, still catching her own breath.
 2:48 "...Fair," Perch concedes.
-2:56 Alone at her post, night falling, Sable looks out at water that, from the surface, looks completely ordinary.
+2:56 Alone at her post, night falling, stars starting to show, Sable looks out at water that, from the surface, looks completely ordinary.
 3:04 Her voice could cross the whole bay. Tonight, that almost wasn't fast enough.
 3:12 And she still doesn't know why.
-3:20 Close on the harbor water at night — a faint, cloudy discoloration drifts through, barely visible.
+3:20 Close on the harbor water at night, moonlight rippling across the surface — a faint, cloudy discoloration drifts through, barely visible.
 3:28 The camera holds a beat longer than the scene requires. Nothing happens.
-3:36 This is background dressing. Or it isn't.
-3:44 She fought a warning through water that fought back, and won, by seconds.
-3:52 Nobody asked what changed. She checked everything she could think to check, and found nothing, because the answer was never hers to find.
-4:00 Perch got his four words. The fleet got home. The bay looks exactly the way it always has.
-4:08 Somewhere behind that ordinary surface, something is different than it was yesterday.
-4:16 She'll be back at her post tomorrow morning, sending the same long call, the same way she always has.
-4:24 It will probably come back clean. It might not.
-4:32 Her voice can cross the whole bay. Reach was never the problem tonight. Speed was — and speed, unlike reach, isn't something a voice this size can simply decide to have more of.
+3:36 The discoloration drifts on, unremarked, and is gone.
+3:44 She fought a warning through water that fought back the whole way, and won, by seconds.
+3:52 Nobody asked what changed. She checked everything she could think to check, twice over, and found nothing.
+4:00 Perch got his four words. The fleet got home, running lights bobbing back toward the docks. The bay looks exactly the way it always has.
+4:08 Somewhere behind that ordinary surface, something is different than it was yesterday, quiet and patient and unseen.
+4:16 She'll be back at her post tomorrow morning, same spot, sending the same long call, the same way she always has.
+4:24 It will probably come back clean, the way it usually does. It might not.
+4:32 Her voice can cross the whole bay, clear and sure, the way it always has. Tonight, for a few strained seconds, that almost wasn't enough.
 ```
 
 ---

@@ -1,68 +1,79 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: Why Your Memory Lies to You | S01E02
-(Refreshed 2026-07-14 — scene list and chapters updated for the runtime
-expansion pass; titles/thumbnails/SEO/engagement/short-form unchanged)
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace; the 2026-07-14
+runtime-expansion pass re-broke the scene count correctly but never
+re-derived the clock times, leaving Scene 02 overlapping the cold-open card
+and a growing ~30-50s lag from the citation-card block onward. No ordering
+bug found this time — only timing drift. Titles/thumbnails/SEO/engagement/
+short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (updated)
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E02 / The Mystery" | 8s | Easy | Reuse cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:00 (cont.) — Higgsfield generation: the two siblings, calm warm two-shot, ambiguous tone | 12s | Easy | Anchor asset — generated once here, reused at Scene 14 for the "What It Means" callback
+SCENE 02 | 0:15 — Higgsfield generation: the two siblings, calm warm two-shot, ambiguous tone | 30s | Easy | Anchor asset — generated once here, reused at Scene 14 for the "What It Means" callback; holds under the sibling disagreement setup through "that's the part that doesn't fit the way we assume memory works"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:25 — Higgsfield generation: an old tape reel playing cleanly, warm muted tone, documentary-style close-up | 15s | Easy | Anchor asset, reused/modified at Scenes 04-05
+SCENE 03 | 0:45 — Higgsfield generation: an old tape reel playing cleanly, warm muted tone, documentary-style close-up | 16s | Easy | Anchor asset, reused/modified at Scenes 04-05 — lands on "most of us treat memory like a recording"
 CAMERA: Slow push | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 0:45 — Higgsfield generation: same tape reel, continuing to play smoothly start to finish | 15s | Easy | Reused from Scene 03
+SCENE 04 | 1:01 — Higgsfield generation: same tape reel, continuing to play smoothly start to finish | 10s | Easy | Reused from Scene 03 — lands on "if that were true... should converge... not drift further apart"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:10 — Higgsfield generation: same tape reel, footage subtly glitching/shifting mid-play | 15s | Medium — glitch effect must read as intentional, not a rendering error | Reused/modified from Scene 03
+SCENE 05 | 1:11 — Higgsfield generation: same tape reel, footage subtly glitching/shifting mid-play | 9s | Medium — glitch effect must read as intentional, not a rendering error | Reused/modified from Scene 03 — lands on "instead, the opposite happens... gets more different, not less"
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:35 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template
+SCENE 06 | 1:20 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands exactly on "As far back as 1932, psychologist Frederic Bartlett..."
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 1:35 (cont.) — On-screen data graphic: a memory diagram "opening," reshaping, "closing" again | Citation: "Bartlett, 1932" | 18s | Easy | Citation card template
+SCENE 07 | 1:24 — On-screen data graphic: a memory diagram "opening," reshaping, "closing" again | Citation: "Bartlett, 1932" | 8s | Easy | Citation card template — covers "found that people don't recall events — they reconstruct them, filling gaps"
 CAMERA: Static, diagram builds | TRANSITION: Dissolve → Scene 08
 
-SCENE 08 | 2:00 — NEW: Higgsfield generation — abstract illustrated storybook imagery slowly morphing across several retellings, unfamiliar shapes becoming more familiar ones, non-photorealistic style | ON-SCREEN TEXT: "Same story. Retold six times. Six different stories." | 20s | Medium — the morph needs to read clearly as "drifting," not as a glitch | None (abstract/illustrated, not a depiction of real study participants)
+SCENE 08 | 1:32 — NEW: Higgsfield generation — abstract illustrated storybook imagery slowly morphing across several retellings, unfamiliar shapes becoming more familiar ones, non-photorealistic style | ON-SCREEN TEXT: "Same story. Retold six times. Six different stories." | 35s | Medium — the morph needs to read clearly as "drifting," not as a glitch | None (abstract/illustrated, not a depiction of real study participants) — now lands on the actual folk-tale retelling description instead of arriving nearly 30s after it
 CAMERA: Static, slow dissolve between versions | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 2:35 — Higgsfield generation: same car-accident scene shown twice, on-screen word changing "hit" → "smashed" | ON-SCREEN TEXT: "Same footage. One word changed. Different memory." | Citation: "Loftus & Palmer, 1974" | 18s | Medium — needs the two versions to be visibly identical except the word | None
+SCENE 09 | 2:07 — Higgsfield generation: same car-accident scene shown twice, on-screen word changing "hit" → "smashed" | ON-SCREEN TEXT: "Same footage. One word changed. Different memory." | Citation: "Loftus & Palmer, 1974" | 22s | Medium — needs the two versions to be visibly identical except the word | None — now lands on "Elizabeth Loftus showed people the same car accident footage" instead of arriving nearly 30s late
 CAMERA: Static, match cut between the two | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 3:00 — NEW: Higgsfield generation — the same accident scene a week later in the narrative, a witness gesturing "yes" to broken glass that isn't in the original footage | ON-SCREEN TEXT: "There was no broken glass." | 15s | Easy | Reused location asset from Scene 09
+SCENE 10 | 2:29 — NEW: Higgsfield generation — the same accident scene a week later in the narrative, a witness gesturing "yes" to broken glass that isn't in the original footage | ON-SCREEN TEXT: "There was no broken glass." | 35s | Easy | Reused location asset from Scene 09 — lands on "asked whether they'd seen broken glass... no broken glass in the film at all," holds through the misinformation-effect generalization
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 3:25 — On-screen data graphic: neuroscience-style diagram, a memory trace "unlocking" on recall then "relocking" | Citation: "Nader, Schafe & LeDoux, 2000" | 15s | Easy | Citation card template
+SCENE 11 | 3:04 — On-screen data graphic: neuroscience-style diagram, a memory trace "unlocking" on recall then "relocking" | Citation: "Nader, Schafe & LeDoux, 2000" | 28s | Easy | Citation card template — lands on "here's the mechanism underneath it... researchers call this reconsolidation"
 CAMERA: Static | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 3:50 — NEW: On-screen data graphic — a molecular/synapse-level animation, a "lock" mechanism being blocked mid-process | ON-SCREEN TEXT: "Block the re-storing process — the memory doesn't lock back in." | 18s | Easy | Citation card template (same source as Scene 11)
+SCENE 12 | 3:32 — NEW: On-screen data graphic — a molecular/synapse-level animation, a "lock" mechanism being blocked mid-process | ON-SCREEN TEXT: "Block the re-storing process — the memory doesn't lock back in." | 32s | Easy | Citation card template (same source as Scene 11) — lands on "researchers demonstrated this directly... protein synthesis... prevented from being properly re-saved"
 CAMERA: Static | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 4:10 — Higgsfield generation: a slightly worn but still-recognizable photograph, close-up | 15s | Easy | None
+SCENE 13 | 4:04 — Higgsfield generation: a slightly worn but still-recognizable photograph, close-up | 24s | Easy | None — lands on the caveat beat, "this doesn't mean every memory dissolves... what's well-established is the mechanism itself"
 CAMERA: Slow push | TRANSITION: Cut → Scene 14
 
-SCENE 14 | 4:40 — Higgsfield generation: the two siblings, same shot as Scene 02 | 20s | Easy | Reused directly from Scene 02
+SCENE 14 | 4:28 — Higgsfield generation: the two siblings, same shot as Scene 02 | 52s | Easy | Reused directly from Scene 02 — now lands on "so both siblings can be telling the truth as they know it," the actual callback moment, instead of arriving 12s early
 CAMERA: Static | TRANSITION: Cut → Scene 15
 
-SCENE 15 | 5:30 — Higgsfield generation: a hand writing a quick timestamped note on a phone | 18s | Easy | None
+SCENE 15 | 5:20 — Higgsfield generation: a hand writing a quick timestamped note on a phone | 65s | Easy | None — lands on "here's the practical version, in two parts" and holds through the closing "neither sibling is lying... own last draft" callback line, right up to sign-off
 CAMERA: Close, static | TRANSITION: Cut → Scene 16
 
-SCENE 16 | 6:35 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template
+SCENE 16 | 6:25 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template — now starts right as the narrator finishes speaking (802 words at ~130 wpm ≈ 6:25 of VO) instead of ~10s after
 CAMERA: Static | TRANSITION: Fade to black
 
-Changes from the original cut: the sibling two-shot is now generated once at
-the top (Scene 02) instead of being left undefined until the callback, and
-three new scenes were added (08, 10, 12) to cover the "War of the Ghosts"
-retelling detail, the broken-glass follow-up, and the protein-synthesis
-mechanism newly surfaced in the runtime expansion pass. The Scene 08 imagery
-is deliberately abstract/illustrated rather than photorealistic, since
-Bartlett's original study depicted real (if anonymous) participants — no
-Hard-rated scenes, no stock/archival needed beyond what's noted.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of narrator.txt (802 words at ~130 wpm ≈ 6:25 of
+VO), not estimated. The 2026-07-14 pass re-broke the scene count correctly
+but left the clock times unsynced: Scene 02 was listed as starting at
+"0:00 (cont.)," directly overlapping the 8s cold-open card instead of
+starting after it, and from the Bartlett citation card onward (old Scene 07)
+the lag grew to a systematic 25-55s — e.g. the "Loftus & Palmer, 1974" card
+was landing 28s after Loftus is actually named, and the sign-off card was
+arriving ~10s after the narrator finishes speaking. No content-order bug was
+found this pass (unlike S01E01) — every scene's underlying content was
+already sequenced correctly relative to the script, it just needed its clock
+time corrected. Total runtime is now ~6:35 (was ~6:45, with dead air past
+the end of the VO). No narration, citation, or evidence content changed. No
+Hard-rated scenes. No stock/archival needed beyond what's noted.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -139,12 +150,12 @@ SEO PACKAGE
   reconsolidation, false memory, psychology explained, decoded human,
   neuroscience of memory, cognitive psychology, brain science, memory science
 
-  CHAPTERS (updated for new timestamps):
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
   0:45 — What Everyone Believes
-  1:35 — What Research Actually Found
-  4:40 — What It Means
-  5:30 — One Actionable Insight
+  1:20 — What Research Actually Found
+  4:28 — What It Means
+  5:20 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "Ever had an argument with someone about how a memory

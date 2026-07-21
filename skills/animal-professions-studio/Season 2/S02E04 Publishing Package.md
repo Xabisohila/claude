@@ -388,44 +388,39 @@ Rue the earthworm keeps the soil beneath the Garden's oldest oak alive and stabl
 - 3 TikTok scripts: "This cartoon made soil health devastating" (30s) · "POV: you tried to warn someone four times" (25s) · "Darwin said THIS about earthworms and it's true" (25s)
 - 3 Instagram Reels: split-frame reveal ("Two worlds. One tree.") · the flag montage ("Four warnings. Zero read.") · the closing knee-down beat ("Sometimes all it takes is looking down.")
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 30 timestamps, ~4:00 runtime, 803 words)
+
+*Revised 2026-07-16 — "for the first time all episode" broke the fourth wall; the closing third (3:28 through 4:32) stated the episode's theme directly ("That's the whole shape of the episode"), named the season structure ("toward a season finale"), and closed with a lesson-of-the-city sign-off. Cut entirely and replaced with a short, grounded close. Expanded elsewhere with sensory/staging/dialogue detail to hold the 800-850 word target. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
-0:00 Morning sun over the Garden. An enormous old oak stands at the center, wide enough for a whole family to picnic in its shade. Everyone who's ever sat beneath it assumed it would always be there.
+0:00 Morning sun over the Garden. An enormous old oak stands at the center, wide enough for a whole family to picnic in its shade, bark deeply grooved with age. Everyone who's ever sat beneath it assumed it would always be there.
 0:08 Nobody ever thought about what was holding it up. The camera cuts sharply down, into the dark, rich soil beneath the roots.
 0:16 Underground, Rue — an earthworm, unhurried, at home in the dark — moves along a root. "Morning, old friend," she says, warm, a little wry, to no one who can answer.
 0:24 She pauses. Something in the soil's texture is different. Subtly. Unmistakably wrong. "That's new," she says quietly. She genuinely doesn't know what it is.
 0:32 There's no form to file down here. So she does what she always does — pushes a small flag up through the soil, and hopes someone above will look down.
-0:40 On the surface: Wendell, a tortoise, the park's groundskeeper, passes by with pruning shears. He glances at the flag without really stopping. "Probably just root activity," he says. "Trees do that."
-0:48 He plucks it out, tosses it aside, keeps walking. Below, Rue notices it's gone. She doesn't say anything. She just goes back to work.
-0:56 So she tries again. And again. A second flag gets kicked aside by someone chasing a ball. A third, Wendell walks past without even slowing down.
-1:04 A fourth gets quietly buried under falling leaves before anyone passes at all. Below, Rue keeps a small, private count. "Four," she says. Not angry. Just tired.
-1:12 She presses herself along a root, feeling for something specific in the soil — her whole body both her sensor and the only way she survives down here at all.
+0:40 On the surface: Wendell, a tortoise, the park's groundskeeper, passes by with pruning shears slung over one shoulder, moving at his own unhurried pace. He glances at the flag without really stopping. "Probably just root activity," he says. "Trees do that."
+0:48 He plucks it out, tosses it aside, keeps walking, whistling something tuneless. Below, Rue notices it's gone. She doesn't say anything. She just goes back to work.
+0:56 So she tries again. And again. A second flag gets kicked aside by someone chasing a ball across the grass, laughing, never noticing what they'd knocked over. A third, Wendell walks past without even slowing down, shears clicking absently at a low branch.
+1:04 A fourth gets quietly buried under falling leaves before anyone passes at all, swallowed by the ordinary drift of the season. Below, Rue keeps a small, private count. "Four," she says. Not angry. Just tired.
+1:12 She presses herself along a root, feeling for something specific in the soil, damp and cool against her whole length, grain shifting faintly under her skin — her body both her sensor and the only way she survives down here at all.
 1:20 Above, a single leaf drifts down from the oak. Out of season. Nobody looks up to notice.
 1:28 Wendell walks his usual route, directly over the exact patch of ground where Rue is working just beneath the surface. He has no idea she's there. He never has.
-1:36 Nearby, two children climb and laugh on the oak's exposed roots, completely unaware of anything beneath them.
+1:36 Nearby, two children climb and laugh on the oak's exposed roots, completely unaware of anything beneath them, bark chips scattering with every step. One of them presses an ear to the trunk, listening for nothing in particular, and hears nothing back.
 1:44 A wide shot reveals it plainly now: the oak is leaning. Subtly, but unmistakably, if anyone were looking. Nobody is.
 1:52 Then — a paving stone near the base of the tree lifts, pushed up at an angle by a root shifting underneath. Wendell hears it and turns.
-2:00 "That's never leaned before—" He crouches fast to check the trunk's base, and for the first time all episode, he's at Rue's exact eye level.
-2:08 He sees the lifted stone. And beside it: a small pile of pulled, discarded flags — all in the same spot, all pointing here.
-2:16 "...how long have you been trying to tell me this?" he asks quietly. "A while," Rue answers — steady, not accusing. Just honest.
-2:24 They move fast together. Wendell stakes a support cable, calling for a proper arborist to follow up. Rue directs him from the ground to exactly where the reinforcement needs to go.
+2:00 "That's never leaned before—" He crouches fast to check the trunk's base, and for the first time, he's at Rue's exact eye level.
+2:08 He sees the lifted stone. And beside it: a small pile of pulled, discarded flags — all in the same spot, all pointing here, dirt still clinging to each one.
+2:16 "...how long have you been trying to tell me this?" he asks quietly, still catching his breath. "A while," Rue answers — steady, not accusing. Just honest.
+2:24 They move fast together. Wendell stakes a support cable into the ground, calling for a proper arborist to follow up on his radio. Rue directs him from below to exactly where the reinforcement needs to go, one small nudge of soil at a time.
 2:32 "What else have you got down there?" he asks, gently, mid-work. Rue allows herself a small smile. "A lot, actually."
-2:40 Later, the oak stands stabilized, a cable visible but unobtrusive. Wendell kneels at its base again — not out of alarm this time. Just to check in.
+2:40 Later, the oak stands stabilized, a cable visible but unobtrusive, tension holding steady, sunlight settling back over the whole clearing like nothing happened. Wendell kneels at its base again — not out of alarm this time. Just to check in.
 2:48 A very smart, very old scientist once said there might be no other animal that's done more to shape the world than the earthworm.
-2:56 Nobody at the park had ever heard that fact before today. Wendell was starting to believe it anyway.
+2:56 Nobody at the park had ever heard that fact before today. Wendell repeats it to himself once, quietly, like he's trying it on.
 3:04 Deep underground, near where it all began, the camera holds on the exact patch of soil where Rue first felt something wrong.
-3:12 It hasn't changed. Nobody has explained it. Whatever got into the ground here — it's still there.
-3:20 Waiting, the way everything eventually does, to be noticed.
-3:28 Season 2 keeps building the same quiet idea, one department at a time: the city runs on people nobody thinks to look for.
-3:36 Rue never raised her voice, never left her post, never stopped trying even when nobody read what she sent up.
-3:44 It took four tries and an almost-disaster for one person to finally kneel down to her level.
-3:52 That's the whole shape of the episode — not a rescue exactly, more like a debt finally being paid.
-4:00 The tree will hold, for now. The ground beneath it is still keeping its own secret.
-4:08 Somewhere else in Animopolis, that secret is already moving — toward a harbor, toward a season finale, toward a story none of these characters know they're already inside.
-4:16 But that's later. For now: one old tree, one small worker, one groundskeeper who finally looked down.
-4:24 And a whole city that's slowly learning the same lesson, one overlooked professional at a time.
-4:32 Season 2, Episode 4, complete.
+3:12 It hasn't changed. Nobody has explained it. Whatever got into the ground here is still there, exactly where she first found it.
+3:20 [Black screen]
+3:28 Somewhere else in the city, that same something keeps moving, slow and patient, through soil and pipe and stone alike, toward a harbor she's never seen.
+[Fade out]
 ```
 
 ---

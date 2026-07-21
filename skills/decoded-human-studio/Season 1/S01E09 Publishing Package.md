@@ -1,56 +1,79 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: Your Brain's Favorite Shortcut Is Also Its Biggest Trap | S01E09 (Anchor)
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace (narrator.txt
+was recently hand-edited by the user; this pass reflects what's currently
+on disk). Drift was severe and growing, mirroring the S01E01 bug — up to
+~70-77s of lag by the back half of the episode. No ordering bug found.
+Titles/thumbnails/SEO/engagement/short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E09 / The Mystery" | 8s | Easy | Cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:10 — On-screen data graphic: a word-list card, "K___" words vs. "_K_" words, side by side | 20s | Easy | Anchor asset, reused at Scene 13
+SCENE 02 | 0:10 — On-screen data graphic: a word-list card, "K___" words vs. "_K_" words, side by side | 22s | Easy | Anchor asset, reused at Scene 13. Lands on the opening hook question through "roughly twice as many words with K in the third position"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:35 — On-screen data graphic: same word-list card, continuing | 12s | Easy | Reused/continued from Scene 02
+SCENE 03 | 0:32 — On-screen data graphic: same word-list card, continuing | 23s | Easy | Reused/continued from Scene 02 — lands on "Nobody chose wrong because they're bad at English... one of the most famous demonstrations in psychology"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:00 — Higgsfield generation: a person visibly trying harder, furrowed brow, thinking carefully | 15s | Easy | None
+SCENE 04 | 0:55 — Higgsfield generation: a person visibly trying harder, furrowed brow, thinking carefully | 16s | Easy | Now lands on "the common assumption is that bad judgment calls come from not thinking hard enough"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:25 — Higgsfield generation: same person, still visibly getting it wrong despite the effort | 15s | Easy | None
+SCENE 05 | 1:11 — Higgsfield generation: same person, still visibly getting it wrong despite the effort | 17s | Easy | Now lands on "except in this case, thinking harder usually doesn't help"
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:55 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template
+SCENE 06 | 1:28 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands exactly on "In 1974, psychologists Amos Tversky and Daniel Kahneman"
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 1:55 (cont.) — On-screen data graphic: "ease of recall" mapped to "judged frequency" | Citation: "Tversky & Kahneman, 1974" | 25s | Easy | Citation card template
+SCENE 07 | 1:32 — On-screen data graphic: "ease of recall" mapped to "judged frequency" | Citation: "Tversky & Kahneman, 1974" | 32s | Easy | Citation card template — now lands on "the K-letter question demonstrates one called the availability heuristic" instead of arriving ~23s later
 CAMERA: Static, diagram builds | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 2:45 — Higgsfield generation + on-screen data graphic: a spinning wheel landing on a number, then a percentage-estimate question about Africa appearing | Citation: "Tversky & Kahneman, 1974" | 25s | Medium — needs the wheel-then-question sequence to read as clearly unconnected | Citation card template
+SCENE 08 | 2:04 — Higgsfield generation + on-screen data graphic: a spinning wheel landing on a number, then a percentage-estimate question about Africa appearing | Citation: "Tversky & Kahneman, 1974" | 42s | Medium — needs the wheel-then-question sequence to read as clearly unconnected | Citation card template — now lands on "a second shortcut, anchoring... people spun a wheel" instead of 41s after
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:35 — On-screen data graphic: simple split diagram, "System 1: fast" / "System 2: slow" | Citation: "Kahneman, 2011" | 15s | Easy | Citation card template
+SCENE 09 | 2:46 — On-screen data graphic: simple split diagram, "System 1: fast" / "System 2: slow" | Citation: "Kahneman, 2011" | 22s | Easy | Citation card template — now lands on "Daniel Kahneman later organized decades of this research into... System 1... System 2" instead of 49s after
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:00 — On-screen data graphic: a "fast and frugal" decision tree, arriving at a correct answer quickly | Citation: "Gigerenzer & Gaissmaier, 2011" | 20s | Easy | Citation card template
+SCENE 10 | 3:08 — On-screen data graphic: a "fast and frugal" decision tree, arriving at a correct answer quickly | Citation: "Gigerenzer & Gaissmaier, 2011" | 40s | Easy | Citation card template — now lands on "a different research tradition, led by psychologist Gerd Gigerenzer" instead of 52s after
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 4:55 — Higgsfield generation: quick sequence — a doctor's chart, a stock ticker | 15s | Easy | None
+SCENE 11 | 3:48 — Higgsfield generation: quick sequence — a doctor's chart, a stock ticker | 27s | Easy | Now lands on "the stakes version of this shows up in places like medical diagnosis and financial decisions" instead of 67s after
 CAMERA: Slow push on each | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 5:25 — On-screen data graphic: two research traditions represented as parallel tracks, not opposed | 20s | Easy | None
+SCENE 12 | 4:15 — On-screen data graphic: two research traditions represented as parallel tracks, not opposed | 36s | Easy | Now lands on "both camps have real evidence" instead of 70s after
 CAMERA: Static | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 6:00 — On-screen data graphic: same word-list card as Scene 02, unchanged | 15s | Easy | Reused directly from Scene 02
+SCENE 13 | 4:51 — On-screen data graphic: same word-list card as Scene 02, unchanged | 35s | Easy | Reused directly from Scene 02 — now lands on "so the shortcut that let you correctly guess a hundred things today," opening the What It Means section, instead of 69s after
 CAMERA: Static | TRANSITION: Cut → Scene 14
 
-SCENE 14 | 6:35 — Higgsfield generation: a hand pausing before answering, then checking a written number | 20s | Easy | None
+SCENE 14 | 5:26 — Higgsfield generation: a hand pausing before answering, then checking a written number | 63s | Easy | Now lands on "here's the practical version: you can't turn off heuristics," carrying through to the end of the actionable-insight beat, instead of 69s after
 CAMERA: Close, static | TRANSITION: Cut → Scene 15
 
-SCENE 15 | 7:20 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template
+SCENE 15 | 6:29 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template — now starts right as the narrator finishes speaking (821 words at ~130 wpm ≈ 6:29 of VO) instead of ~51s after
 CAMERA: Static | TRANSITION: Fade to black
 
-No Hard-rated scenes. No stock/archival needed — entirely abstract/scenario-based.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of the current narrator.txt (821 words at ~130
+wpm ≈ 6:29 of VO — note narrator.txt was recently hand-edited by the user
+for this episode; this pass measured what's currently on disk, not an
+older draft). Drift here was severe and growing across the runtime, the
+same shape of bug as S01E01: the System 1/System 2 citation card (old
+Scene 09) was landing 49s after Kahneman is actually introduced, the
+Gigerenzer "fast and frugal" citation card (old Scene 10) was landing 52s
+late, the reused word-list scene opening "What It Means" (old Scene 13)
+was landing 69s late, and the sign-off card was arriving roughly 51s
+after the narrator actually finishes speaking, leaving significant dead
+air. No content-order bug was found — the scene sequence already matched
+the narration's actual order (availability heuristic → anchoring →
+System 1/2 → Gigerenzer counter-view → stakes examples → synthesis →
+callback → actionable insight); only the clock times needed correcting.
+Total runtime is now ~6:39 (was falsely listed as 7:30, ~51s of which was
+dead air past the end of the VO). No Hard-rated scenes. No
+stock/archival needed — entirely abstract/scenario-based.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -126,12 +149,12 @@ SEO PACKAGE
   explained, behavioral economics, thinking fast and slow, Gerd Gigerenzer,
   judgment under uncertainty
 
-  CHAPTERS:
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
-  1:00 — What Everyone Believes
-  1:55 — What Research Actually Found
-  6:00 — What It Means
-  6:35 — One Actionable Insight
+  0:55 — What Everyone Believes
+  1:28 — What Research Actually Found
+  4:51 — What It Means
+  5:26 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "Be honest — did you guess 'starts with K'? You're not

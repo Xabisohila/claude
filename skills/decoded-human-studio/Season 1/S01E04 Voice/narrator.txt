@@ -1,97 +1,99 @@
-You closed your laptop an hour ago.
+[Timestamps are paced estimates at ~130 wpm — same basis as the Stage 1 re-sync in "S01E04 Publishing Package.md" (818 words ≈ 6:33). Re-sync against the actual VO recording once voiced; natural pauses between lines will drift these by a few seconds each.]
 
-The report is half-written.
+    0:00 You closed your laptop an hour ago.
 
-And somehow, it's still open — not on your screen, but in your head, interrupting dinner, interrupting a conversation, interrupting nothing in particular.
+    0:03 The report is half-written.
 
-It doesn't feel like procrastination guilt.
+    0:05 And somehow, it's still open — not on your screen, but in your head, interrupting dinner, interrupting a conversation, interrupting nothing in particular.
 
-It feels more like something unfinished, quietly waiting.
+    0:16 It doesn't feel like procrastination guilt.
 
-You didn't leave it unfinished because you're careless.
+    0:18 It feels more like something unfinished, quietly waiting.
 
-You left it unfinished because the day ran out before the report did.
+    0:22 You didn't leave it unfinished because you're careless.
 
-You may have heard of the Zeigarnik effect — a nearly hundred-year-old idea claiming your brain simply remembers unfinished tasks better than finished ones, as if incompleteness sharpens memory itself.
+    0:26 You left it unfinished because the day ran out before the report did.
 
-It's one of the most quoted findings in pop psychology.
+    0:32 You may have heard of the Zeigarnik effect — a nearly hundred-year-old idea claiming your brain simply remembers unfinished tasks better than finished ones, as if incompleteness sharpens memory itself.
 
-It's also, on closer inspection, a lot shakier than its reputation.
+    0:46 It's one of the most quoted findings in pop psychology.
 
-In 1927, psychologist Bluma Zeigarnik ran a study finding that people recalled interrupted tasks better than completed ones.
+    0:50 It's also, on closer inspection, a lot shakier than its reputation.
 
-It became a famous, sticky idea — cited constantly, in psychology classes and productivity books alike.
+    0:55 In 1927, psychologist Bluma Zeigarnik ran a study finding that people recalled interrupted tasks better than completed ones.
 
-Except later attempts to replicate it found the effect was inconsistent — sensitive to how invested someone felt in the task, how the interruption happened, even the researcher's own expectations.
+    1:04 It became a famous, sticky idea — cited constantly, in psychology classes and productivity books alike.
 
-Some later studies found the opposite pattern entirely — people recalling completed tasks just as well, or better — which is about as clear a sign as you can get that the original finding was never as stable as its reputation suggested.
+    1:11 Except later attempts to replicate it found the effect was inconsistent — sensitive to how invested someone felt in the task, how the interruption happened, even the researcher's own expectations.
 
-Under modern experimental controls, the original "better recall" claim doesn't hold up cleanly.
+    1:25 Some later studies found the opposite pattern entirely — people recalling completed tasks just as well, or better — which is about as clear a sign as you can get that the original finding was never as stable as its reputation suggested.
 
-This is exactly the kind of famous-but-fragile finding we flag rather than repeat as settled fact.
+    1:44 Under modern experimental controls, the original "better recall" claim doesn't hold up cleanly.
 
-A more recent and better-supported line of research shifts the claim.
+    1:50 This is exactly the kind of famous-but-fragile finding we flag rather than repeat as settled fact.
 
-It's not that your memory works better for unfinished things — it's that unfinished goals generate intrusive thoughts.
+    1:58 A more recent and better-supported line of research shifts the claim.
 
-Little unscheduled pings of "don't forget about that" that show up at random moments, whether or not you can recall the task in detail.
+    2:03 It's not that your memory works better for unfinished things — it's that unfinished goals generate intrusive thoughts.
 
-In one version of their research, participants were asked to list an important unfinished goal, then given an unrelated reading task while researchers tracked how often their mind wandered back to it.
+    2:11 Little unscheduled pings of "don't forget about that" that show up at random moments, whether or not you can recall the task in detail.
 
-The ones who'd been asked to write a specific plan — not to finish the goal, just to plan it — showed noticeably fewer intrusive thoughts during the unrelated task than those who hadn't made a plan at all.
+    2:22 In one version of their research, participants were asked to list an important unfinished goal, then given an unrelated reading task while researchers tracked how often their mind wandered back to it.
 
-And here's the finding that actually matters: those intrusive thoughts drop off once you make a specific plan for when and where you'll finish the task — not when you actually finish it.
+    2:37 The ones who'd been asked to write a specific plan — not to finish the goal, just to plan it — showed noticeably fewer intrusive thoughts during the unrelated task than those who hadn't made a plan at all.
 
-The plan itself is enough to quiet the ping.
+    2:55 And here's the finding that actually matters: those intrusive thoughts drop off once you make a specific plan for when and where you'll finish the task — not when you actually finish it.
 
-Once you know to look for it, the pattern shows up everywhere.
+    3:10 The plan itself is enough to quiet the ping.
 
-The online shopping cart you never checked out.
+    3:14 Once you know to look for it, the pattern shows up everywhere.
 
-The book with a bookmark permanently stuck halfway through.
+    3:20 The online shopping cart you never checked out.
 
-The text thread you meant to answer three days ago.
+    3:24 The book with a bookmark permanently stuck halfway through.
 
-The show you paused mid-episode and never went back to.
+    3:28 The text thread you meant to answer three days ago.
 
-None of these are forgotten.
+    3:32 The show you paused mid-episode and never went back to.
 
-They're just open.
+    3:37 None of these are forgotten.
 
-This is part of why unfinished tasks feel especially loud right before bed — lying still with nothing to distract you is exactly when a mind with no scheduled outlet for a thought starts running through it uninvited.
+    3:39 They're just open.
 
-It's not that nighttime makes the task more urgent.
+    3:41 This is part of why unfinished tasks feel especially loud right before bed — lying still with nothing to distract you is exactly when a mind with no scheduled outlet for a thought starts running through it uninvited.
 
-It's that daytime had a hundred more urgent-feeling distractions competing for the same attention, and now there aren't any.
+    3:58 It's not that nighttime makes the task more urgent.
 
-This is, not coincidentally, close to the exact principle behind "Getting Things Done," David Allen's widely used productivity methodology — the idea of capturing every open task into a trusted external system.
+    4:02 It's that daytime had a hundred more urgent-feeling distractions competing for the same attention, and now there aren't any.
 
-Not because the system finishes anything for you, but because writing it down convincingly enough that your brain believes it's handled is often all it takes to stop the pinging.
+    4:11 This is, not coincidentally, close to the exact principle behind "Getting Things Done," David Allen's widely used productivity methodology — the idea of capturing every open task into a trusted external system.
 
-So the report isn't interrupting your dinner because your brain has locked onto it with sharper memory.
+    4:26 Not because the system finishes anything for you, but because writing it down convincingly enough that your brain believes it's handled is often all it takes to stop the pinging.
 
-It's a low-level reminder system doing its job a little too well — pinging you because there's no plan yet for when it gets closed out.
+    4:40 So the report isn't interrupting your dinner because your brain has locked onto it with sharper memory.
 
-The ping was never asking you to actually finish.
+    4:48 It's a low-level reminder system doing its job a little too well — pinging you because there's no plan yet for when it gets closed out.
 
-It was asking whether you'd made a decision about when you would.
+    5:00 The ping was never asking you to actually finish.
 
-Next time something unfinished keeps interrupting you, don't try to push through and finish it out of guilt, and don't try to suppress the thought either.
+    5:04 It was asking whether you'd made a decision about when you would.
 
-Just write down exactly when and where you'll come back to it.
+    5:09 Next time something unfinished keeps interrupting you, don't try to push through and finish it out of guilt, and don't try to suppress the thought either.
 
-The ping isn't asking you to finish right now — it's asking for a plan.
+    5:21 Just write down exactly when and where you'll come back to it.
 
-And the plan doesn't need to be your best plan, or even a plan you're sure you'll keep.
+    5:27 The ping isn't asking you to finish right now — it's asking for a plan.
 
-It just needs to be specific enough that the part of your brain generating the reminders can file it as handled — a real time, a real place, nothing vague like "soon" or "later."
+    5:34 And the plan doesn't need to be your best plan, or even a plan you're sure you'll keep.
 
-"Finish the report" doesn't count.
+    5:42 It just needs to be specific enough that the part of your brain generating the reminders can file it as handled — a real time, a real place, nothing vague like "soon" or "later."
 
-"Finish the report tomorrow at 9am, at my desk" does.
+    5:58 "Finish the report" doesn't count.
 
-The report is still half-written.
+    6:00 "Finish the report tomorrow at 9am, at my desk" does.
 
-But it's stopped talking at dinner — because it finally knows when it's getting finished.
+    6:05 The report is still half-written.
 
-Once you see it, you'll notice it everywhere.
+    6:07 But it's stopped talking at dinner — because it finally knows when it's getting finished.
+
+    6:14 Once you see it, you'll notice it everywhere.

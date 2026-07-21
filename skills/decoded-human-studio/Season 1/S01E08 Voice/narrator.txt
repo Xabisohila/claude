@@ -1,97 +1,99 @@
-You've heard this one: a grocery store display with 24 kinds of jam gets more people stopping to look, but way fewer people actually buying, than a display with just 6.
+[Timestamps are paced estimates at ~130 wpm — same basis as the Stage 1 re-sync in "S01E08 Publishing Package.md" (832 words ≈ 6:34). Re-sync against the actual VO recording once voiced; natural pauses between lines will drift these by a few seconds each.]
 
-It's one of the most quoted findings in behavioral science — more choices, less action.
+0:00 You've heard this one: a grocery store display with 24 kinds of jam gets more people stopping to look, but way fewer people actually buying, than a display with just 6.
 
-Maybe you've felt this yourself, standing in front of a streaming menu for fifteen minutes without picking anything, or scrolling a dating app until every profile blurs into the last one.
+0:14 It's one of the most quoted findings in behavioral science — more choices, less action.
 
-There's just one problem with the famous version of this story.
+0:21 Maybe you've felt this yourself, standing in front of a streaming menu for fifteen minutes without picking anything, or scrolling a dating app until every profile blurs into the last one.
 
-It doesn't reliably happen.
+0:36 There's just one problem with the famous version of this story.
 
-The popular version, sometimes called the paradox of choice, says more options overwhelm your decision-making system and shut it down — whether you're picking a jam, a job, or a partner.
+0:41 It doesn't reliably happen.
 
-More choice, guaranteed less action.
+0:42 The popular version, sometimes called the paradox of choice, says more options overwhelm your decision-making system and shut it down — whether you're picking a jam, a job, or a partner.
 
-Part of why this became so famous is that it arrived alongside a broader cultural moment — psychologist Barry Schwartz's 2004 book "The Paradox of Choice" turned the finding into a sweeping claim about modern life: too many options, in everything, making us miserable.
+0:57 More choice, guaranteed less action.
 
-The book was compelling.
+0:59 Part of why this became so famous is that it arrived alongside a broader cultural moment — psychologist Barry Schwartz's 2004 book "The Paradox of Choice" turned the finding into a sweeping claim about modern life: too many options, in everything, making us miserable.
 
-The underlying research was thinner than the book implied.
+1:19 The book was compelling.
 
-That gap between a popularized claim and its actual evidentiary base is exactly the kind of thing this channel exists to catch.
+1:21 The underlying research was thinner than the book implied.
 
-The claim traces back to a study by Sheena Iyengar and Mark Lepper in 2000.
+1:25 That gap between a popularized claim and its actual evidentiary base is exactly the kind of thing this channel exists to catch.
 
-Researchers set up a jam-tasting table in a grocery store — sometimes stocked with 24 flavors, sometimes with just 6.
+1:36 The claim traces back to a study by Sheena Iyengar and Mark Lepper in 2000.
 
-The bigger display drew more browsers.
+1:42 Researchers set up a jam-tasting table in a grocery store — sometimes stocked with 24 flavors, sometimes with just 6.
 
-But only 3 percent of those browsers bought a jar, compared to 30 percent at the smaller display.
+1:52 The bigger display drew more browsers.
 
-It became one of the most cited findings in behavioral economics.
+1:54 But only 3 percent of those browsers bought a jar, compared to 30 percent at the smaller display.
 
-It also turned out to be much harder to reproduce than its fame suggests.
+2:03 It became one of the most cited findings in behavioral economics.
 
-In 2010, researchers Benjamin Scheibehenne, Rainer Greifeneder, and Peter Todd gathered every choice-overload study they could find and ran the numbers together.
+2:08 It also turned out to be much harder to reproduce than its fame suggests.
 
-Across the pooled data, the average effect size was close to zero.
+2:14 In 2010, researchers Benjamin Scheibehenne, Rainer Greifeneder, and Peter Todd gathered every choice-overload study they could find and ran the numbers together.
 
-Some studies found the original pattern.
+2:24 Across the pooled data, the average effect size was close to zero.
 
-A comparable number found the opposite — more choices, more satisfaction, more purchases.
+2:30 Some studies found the original pattern.
 
-The honest conclusion wasn't "the effect is fake."
+2:33 A comparable number found the opposite — more choices, more satisfaction, more purchases.
 
-It was "the effect is real sometimes, and we need to know when."
+2:39 The honest conclusion wasn't "the effect is fake."
 
-What they found is that choice overload reliably shows up under a specific combination of conditions: when the choice set is genuinely complex to compare, when you're under time pressure, when you don't already have a clear preference going in, and when you don't have much expertise in the category.
+2:42 It was "the effect is real sometimes, and we need to know when."
 
-Take away most of those conditions — say, you already know you like a sweet strawberry jam, and you have time to look — and more options stop being a problem.
+2:48 What they found is that choice overload reliably shows up under a specific combination of conditions: when the choice set is genuinely complex to compare, when you're under time pressure, when you don't already have a clear preference going in, and when you don't have much expertise in the category.
 
-They might even help.
+3:12 Take away most of those conditions — say, you already know you like a sweet strawberry jam, and you have time to look — and more options stop being a problem.
 
-None of those four conditions is exotic — most of us hit at least one of them on an ordinary day, which is part of why the popular version felt true even though the average effect doesn't hold up.
+3:26 They might even help.
 
-This is why it shows up unevenly in daily life too.
+3:28 None of those four conditions is exotic — most of us hit at least one of them on an ordinary day, which is part of why the popular version felt true even though the average effect doesn't hold up.
 
-A restaurant menu with forty dishes might genuinely stall you if you're starving and indecisive.
+3:46 This is why it shows up unevenly in daily life too.
 
-The same forty dishes barely register if you already know you're getting the same thing you always order.
+3:51 A restaurant menu with forty dishes might genuinely stall you if you're starving and indecisive.
 
-Same number of options, completely different experience, because the actual conditions were different.
+3:58 The same forty dishes barely register if you already know you're getting the same thing you always order.
 
-A sommelier choosing among forty wines isn't overwhelmed the way a first-time buyer is — expertise turns a complex choice into a fast, confident one, because there's already a clear internal ranking to lean on.
+4:06 Same number of options, completely different experience, because the actual conditions were different.
 
-So the paradox of choice isn't a paradox that governs every decision you make.
+4:12 A sommelier choosing among forty wines isn't overwhelmed the way a first-time buyer is — expertise turns a complex choice into a fast, confident one, because there's already a clear internal ranking to lean on.
 
-It's a specific failure mode that shows up when a decision is complicated, rushed, unfamiliar, and untethered from any preference you already have.
+4:28 So the paradox of choice isn't a paradox that governs every decision you make.
 
-Most of your decisions aren't all four of those things at once.
+4:35 It's a specific failure mode that shows up when a decision is complicated, rushed, unfamiliar, and untethered from any preference you already have.
 
-Which means the reason you talked yourself out of a good decision recently probably wasn't "too many options."
+4:45 Most of your decisions aren't all four of those things at once.
 
-It was some specific combination of pressure, unfamiliarity, and not knowing what you actually wanted.
+4:51 Which means the reason you talked yourself out of a good decision recently probably wasn't "too many options."
 
-The popular version blames the menu.
+4:59 It was some specific combination of pressure, unfamiliarity, and not knowing what you actually wanted.
 
-The real research blames the moment you sat down at it without a plan.
+5:06 The popular version blames the menu.
 
-Here's the practical version: next time a decision feels paralyzing, don't blame the number of options.
+5:09 The real research blames the moment you sat down at it without a plan.
 
-Check which of the four conditions is actually driving it.
+5:15 Here's the practical version: next time a decision feels paralyzing, don't blame the number of options.
 
-If it's unclear preferences, narrow the field yourself first — decide what you actually want before you look at what's available.
+5:23 Check which of the four conditions is actually driving it.
 
-If you're stuck picking a show, that's rarely about the catalog size — it's usually that you sat down without deciding what mood you were in first.
+5:27 If it's unclear preferences, narrow the field yourself first — decide what you actually want before you look at what's available.
 
-If it's time pressure, that's the real problem to solve, not the menu.
+5:37 If you're stuck picking a show, that's rarely about the catalog size — it's usually that you sat down without deciding what mood you were in first.
 
-And if it's genuine complexity, that's a sign to get expert input, not to wish the options away.
+5:49 If it's time pressure, that's the real problem to solve, not the menu.
 
-The fix matches the actual cause, not the popular headline.
+5:55 And if it's genuine complexity, that's a sign to get expert input, not to wish the options away.
 
-It was never really about how many jars were on the table.
+6:04 The fix matches the actual cause, not the popular headline.
 
-It was about which of four specific things was actually making the choice hard.
+6:08 It was never really about how many jars were on the table.
 
-Once you see it, you'll notice it everywhere.
+6:14 It was about which of four specific things was actually making the choice hard.
+
+6:20 Once you see it, you'll notice it everywhere.

@@ -61,7 +61,9 @@ Alternates: Constance's horrified recoil ("SHE'S NOT SUBTLE ABOUT IT") · the ne
 
 **SHORT-FORM:** 5 Shorts (ball-growth escalation loop; the near-miss; "vanishing behind the ball"; Milky Way fact; the jar tag) · 3 TikToks (strength-fact hook; "she was determined not to like him"; galaxy-navigation fact) · 3 Reels (Market establishing shot; the size-escalation montage; the closing jar exchange).
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime, 808 words)
+
+*Revised 2026-07-16 — "for the first time all episode" broke the fourth wall; the closing line summarized Dax's arc directly ("a job nobody else wanted, done by somebody who wouldn't trade it for anything") instead of trusting the episode's own repeated demonstrations of it. Fixed and trimmed to a forward-looking image instead. Expanded elsewhere with sensory detail to hold the 800-850 word target. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
 0:00 Morning at The Market, warm ochre light, stalls just opening. Dax — a Dung Beetle, Waste Recovery Officer — rolls a modest ball of reclaimed waste between stalls, greeting vendors warmly by name.
@@ -71,34 +73,34 @@ Alternates: Constance's horrified recoil ("SHE'S NOT SUBTLE ABOUT IT") · the ne
 0:32 At a small desk edge of the Market, Dax stamps and files a routine work order — collection volume increased, redirected toward park facilities citywide. He doesn't pause. He's already moving to the next stall.
 0:40 At her immaculate, obsessively arranged stall, Constance straightens a jar that's already straight. A vendor leans over: "You know he's the reason your stall doesn't smell like low tide by noon."
 0:48 "I'm sure I don't know what you mean," she says, prim. "I simply prefer things clean." She watches him roll past, and can't quite stop watching.
-0:56 Later in his route, the ball has grown — noticeably larger than the cold open. He rolls it with the same effortless cheer.
+0:56 Later in his route, the ball has grown — noticeably larger than the cold open, straw and peel visibly packed into its surface. He rolls it with the same effortless cheer.
 1:04 "And UP we go—" he says, straining slightly, still smiling. The ball is now taller than he is.
 1:12 Constance watches it roll past, wide-eyed, handkerchief pressed tighter. "That was NOT that size an hour ago," she says to herself, horrified.
-1:20 Midday. The ball is now genuinely enormous. Dax rolls it with total ease, whistling.
+1:20 Midday. The ball is now genuinely enormous, throwing a long shadow down the row. Dax rolls it with total ease, whistling.
 1:28 Some dung beetles can pull or roll over 1,000 times their own body weight — among the strongest animals on Earth relative to size. What looks like strain is, for Dax, well within normal effort.
-1:36 The ball's path drifts directly toward Constance's stall. She freezes, mid-gasp.
+1:36 The ball's path drifts directly toward Constance's stall. She freezes, mid-gasp, one wing half-raised.
 1:44 Dax, without breaking his cheerful stride, redirects it at the last possible second — a small, expert flick, sending it safely past. Every jar stays perfectly straight.
-1:52 "Morning, Constance!" he calls, not even looking back. She stares after him, speechless for the first time all episode.
-2:00 Afternoon. At the far end of the Market, Dax tackles his biggest pile yet.
+1:52 "Morning, Constance!" he calls, not even looking back. She stares after him, speechless for the first time.
+2:00 Afternoon. At the far end of the Market, Dax tackles his biggest pile yet, sleeves — such as he has — rolled up.
 2:08 The resulting ball is so large that Dax himself briefly vanishes from view behind it — the ball moving steadily down the row entirely on its own, from where we're standing.
 2:16 A market patron does a double-take. "Is anyone actually pushing that?"
 2:24 Dax pops back into view on the other side, cheerful, slightly out of breath. "Technically, yes!"
-2:32 Evening. Constance is closing up her stall as Dax passes by, winding down his route.
+2:32 Evening. Constance is closing up her stall as Dax passes by, winding down his route, the light gone amber and low.
 2:40 She stops him, almost against her own will. "Why are you always so... pleased. About this."
 2:48 He's genuinely surprised by the question, then warm. "Because nobody else is going to do it, and somebody has to, and it might as well be somebody who likes it."
 2:56 A beat. "Also I'm extremely good at it," he adds.
-3:04 Night falls. The Market empties, the sky fully visible, no moon.
+3:04 Night falls. The Market empties, the sky fully visible, no moon, stalls shuttered one by one.
 3:12 Dax rolls the day's final, enormous ball home, guided by the stars alone — small and glowing against the vast night sky.
 3:20 On moonless nights, some dung beetle species use the Milky Way itself as a compass to hold a straight line — the first documented case of any insect navigating by the galaxy.
 3:28 He holds his line all the way home, exactly the way he always does, exactly the way nothing about tonight needs to be different.
-3:36 The next morning, Dax arrives for his route. Constance is already at her stall.
+3:36 The next morning, Dax arrives for his route, ball freshly small again, the whole cycle starting over. Constance is already at her stall.
 3:44 She's set aside a small, carefully wrapped preserve jar at the edge of her counter, facing his usual path.
 3:52 "For the smell. Of success. Obviously," she says, not quite looking at him.
 4:00 "Obviously," he says, delighted. The jar clinks softly as it changes hands.
 4:08 At dawn, unseen by Dax, at the edge of a quiet garden across the city, a cart arrives and unloads compost at the boundary. No character reacts.
 4:16 Nothing marks the moment as significant. It's just background business — filed, forgotten, arriving exactly where it was always going to arrive.
 4:24 Somewhere, a soil health officer will feel this without ever knowing where it came from. Not today. Not yet.
-4:32 The Market keeps moving, the way it always does — one very happy day, in a job nobody else wanted, done by somebody who wouldn't trade it for anything.
+4:32 The Market keeps moving, the way it always does, Dax already rolling toward tomorrow's first stall.
 ```
 
 ---

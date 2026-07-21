@@ -1,60 +1,112 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: Your Brain Thinks It's Protecting You | S01E01
-(Refreshed 2026-07-14 — scene list and chapters updated for the runtime
-expansion pass; titles/thumbnails/SEO/engagement/short-form unchanged)
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace; the 2026-07-14
+pass had re-broken the scene count correctly but never re-derived the
+clock times, leaving a growing ~30-35s lag from the citation-card block
+onward and a two-scene ordering error. Titles/thumbnails/SEO/engagement/
+short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (updated)
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E01 / The Mystery" | 8s | Easy | Cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:15 — Higgsfield generation: calm documentary-style wide shot, person at a desk in soft window light, phone face-down, cursor blinking in an empty message box, muted desaturated grade | 15s | Easy | Anchor shot — reused at Scenes 12-13
+SCENE 02 | 0:15 — Higgsfield generation: calm documentary-style wide shot, person at a desk in soft window light, phone face-down, cursor blinking in an empty message box, muted desaturated grade | 32s | Easy | Anchor shot — reused at Scenes 22, 25, 26. Holds under the hook line and the "ask most people why they procrastinate" beat.
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:45 — Higgsfield generation: quick cinematic sequence — inbox on a screen, a paper to-do list, a wall clock, same muted grade | 12s | Easy | None
-CAMERA: Slow push on each element | TRANSITION: Cut → Scene 04
+SCENE 03 | 0:47 — Higgsfield generation: close on a screen showing an inbox icon, same muted grade | 4s | Easy | None
+CAMERA: Slow push | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:10 — Higgsfield generation + on-screen data graphic: overhead shot of a handwritten to-do list, every line crossed out except one | ON-SCREEN TEXT: subtle highlight ring around the uncrossed line | 12s | Easy | None
-CAMERA: Static overhead | TRANSITION: Cut → Scene 05
+SCENE 04 | 0:51 — Higgsfield generation: close on a handwritten paper to-do list, same muted grade | 4s | Easy | None
+CAMERA: Slow push | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:35 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template
-CAMERA: Static | TRANSITION: Cut → Scene 06
+SCENE 05 | 0:55 — Higgsfield generation: close on a wall clock, same muted grade | 10s | Easy | None
+CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:35 (cont.) — On-screen data graphic: loop diagram — Task → Feeling → Avoidance → Relief | Citation: "Mowrer, 1947" | 20s | Easy | Citation card template
-CAMERA: Static, diagram builds | TRANSITION: Dissolve → Scene 07
+SCENE 06 | 1:05 — Higgsfield generation: overhead shot of a handwritten to-do list, every line crossed out except one | 13s | Easy | Lands on "you're not avoiding effort, you're avoiding something specific"
+CAMERA: Static overhead | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:10 — On-screen data graphic: "Experiential avoidance: trying to make an unwanted feeling disappear, even at long-term cost" | Citation: "Hayes, Wilson, Gifford et al., 1996" | 15s | Easy | Citation card template
-CAMERA: Static | TRANSITION: Cut → Scene 08
+SCENE 07 | 1:18 — Higgsfield generation + on-screen data graphic: close-up on the one uncrossed line | ON-SCREEN TEXT: subtle highlight ring around the uncrossed line | 6s | Easy | None
+CAMERA: Static overhead, closer crop | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 2:35 — NEW: On-screen data graphic — quick montage of two review-citation cards | ON-SCREEN TEXT: "Chawla & Ostafin, 2007" then "Kashdan, Barrios, Forsyth & Steger, 2006" | 20s | Easy | Citation card template, reused twice in sequence
+SCENE 08 | 1:24 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands exactly on "In the 1940s, psychologist O.H. Mowrer..."
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:00 — Higgsfield generation: close on hands, repeatedly unlocking a phone and checking an inbox app without opening any message, muted grade | Citation: "Salkovskis, 1991" | 15s | Medium — repeated small hand motion needs to read clearly at a glance | None
-CAMERA: Static, close crop | TRANSITION: Cut → Scene 10
+SCENE 09 | 1:28 — On-screen data graphic: loop diagram, stage 1 — TASK and FEELING boxes appear | 2s | Easy | Citation card template — lands on "first, something triggers an uncomfortable feeling"
+CAMERA: Static, diagram builds | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 3:35 — NEW: Higgsfield generation — quick sequence: a gym bag by a door, an unopened bank statement on a counter, a phone showing a rescheduled call, same muted grade | 20s | Easy | None
-CAMERA: Slow push on each | TRANSITION: Cut → Scene 11
+SCENE 10 | 1:30 — On-screen data graphic: loop diagram, stage 2 — AVOIDANCE and RELIEF boxes appear | 3s | Easy | Citation card template — lands on "Second, avoiding it makes that feeling disappear"
+CAMERA: Static, diagram builds | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 4:05 — Higgsfield generation: wide, calm shot — a person pausing and stepping back at a curb as traffic passes, documentary tone, no danger exaggerated | 15s | Easy | None
-CAMERA: Static | TRANSITION: Cut → Scene 12
+SCENE 11 | 1:33 — On-screen data graphic: loop diagram, stage 3 — loop closes, arrow returns from RELIEF to TASK | Citation: "Mowrer, 1947" | 4s | Easy | Citation card template — loop closes right as "that relief is what gets learned" is spoken
+CAMERA: Static, diagram completes | TRANSITION: Dissolve → Scene 12
 
-SCENE 12 | 4:40 — Higgsfield generation: same desk shot as Scene 02, unchanged | ON-SCREEN TEXT: "You're not bad at your to-do list. You're just really good at avoiding one specific feeling on it." | 20s | Easy | Reused directly from Scene 02
+SCENE 12 | 1:37 — On-screen data graphic: "Experiential avoidance: trying to make an unwanted feeling disappear, even at long-term cost" | Citation: "Hayes, Wilson, Gifford et al., 1996" | 23s | Easy | Citation card template — now lands on the actual line naming "experiential avoidance" instead of arriving 30+s after it
 CAMERA: Static | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 5:35 — Higgsfield generation: same desk shot as Scene 02/12, hand now moving toward the keyboard | 25s | Easy | Reused desk asset, new subtle motion only
-CAMERA: Slow push in on the hand | TRANSITION: Cut → Scene 14
+SCENE 13 | 2:00 — On-screen data graphic: review-citation card | ON-SCREEN TEXT: "Chawla & Ostafin, 2007" | 21s | Easy | Citation card template — now lands on "Reviews pulling together dozens of these studies... Chawla and Ostafin in 2007"
+CAMERA: Static | TRANSITION: Cut → Scene 14
 
-SCENE 14 | 6:35 — Structure marker card (Template): sign-off card — "That's one more piece of being human — decoded." | 10s | Easy | Permanent sign-off template
+SCENE 14 | 2:21 — On-screen data graphic: review-citation card | ON-SCREEN TEXT: "Kashdan, Barrios, Forsyth & Steger, 2006" | 18s | Easy | Citation card template — now lands on "a separate review, by Kashdan and colleagues"
+CAMERA: Static | TRANSITION: Cut → Scene 15
+
+SCENE 15 | 2:39 — Higgsfield generation: close on hands, unlocking a phone and checking an inbox app without opening any message, muted grade | 11s | Medium | Lands on "here's the trap... you check the inbox obsessively without answering"
+CAMERA: Static, close crop | TRANSITION: Cut → Scene 16
+
+SCENE 16 | 2:50 — Higgsfield generation: same close crop, repeated check | Citation: "Salkovskis, 1991" | 16s | Medium — repeated small hand motion needs to read clearly at a glance | Lands on "Psychologists call these safety behaviors"
+CAMERA: Static, close crop | TRANSITION: Cut → Scene 17
+
+SCENE 17 | 3:16 — Higgsfield generation: a gym bag by a door, same muted grade | 6s | Easy | Lands on "the gym bag that's been packed and sitting by the door"
+CAMERA: Slow push | TRANSITION: Cut → Scene 18
+
+SCENE 18 | 3:22 — Higgsfield generation: an unopened bank statement on a counter, same muted grade | 8s | Easy | Lands on "the bank statement you haven't opened"
+CAMERA: Slow push | TRANSITION: Cut → Scene 19
+
+SCENE 19 | 3:30 — Higgsfield generation: a phone showing a rescheduled call, same muted grade | 15s | Easy | Lands on "the conversation with a friend... gently rescheduled for the third time"
+CAMERA: Slow push | TRANSITION: Cut → Scene 20
+
+SCENE 20 | 3:45 — Higgsfield generation: wide, calm shot — a person approaching a curb as traffic passes, documentary tone | 7s | Easy | Lands on "to be fair, avoidance isn't always the villain"
+CAMERA: Static | TRANSITION: Cut → Scene 21
+
+SCENE 21 | 3:52 — Higgsfield generation: same wide shot, person paused and stepping back, no danger exaggerated | 25s | Easy | Holds through "what's well-established is the mechanism... so here's what it means"
+CAMERA: Static | TRANSITION: Cut → Scene 22
+
+SCENE 22 | 4:17 — Higgsfield generation: same desk shot as Scene 02, unchanged | 21s | Easy | Reused directly from Scene 02 — holds under "you're avoiding whatever feeling writing it produces... the feeling was"
+CAMERA: Static | TRANSITION: Cut → Scene 23
+
+SCENE 23 | 4:38 — Higgsfield generation — same desk continuity, subtle close beat on the person's face/hands: the flicker-of-discomfort moment | 25s | Easy | REORDERED: this beat comes before the "you're not bad" line in the script, not after — lands on "think about the actual moment you decide not to do it... a flicker of discomfort"
+CAMERA: Slow push in | TRANSITION: Cut → Scene 24
+
+SCENE 24 | 5:03 — Higgsfield generation: same desk shot as Scene 02/22 | ON-SCREEN TEXT: "You're not bad at your to-do list. You're just really good at avoiding one specific feeling on it." | 8s | Easy | REORDERED: this now closes the "What It Means" section instead of preceding the flicker beat, matching script order
+CAMERA: Static | TRANSITION: Cut → Scene 25
+
+SCENE 25 | 5:11 — Higgsfield generation: same desk shot, hand beginning to move toward the keyboard | 21s | Easy | Reused desk asset, new subtle motion only — lands on "next time you catch yourself avoiding something small, try two things"
+CAMERA: Slow push in on the hand | TRANSITION: Cut → Scene 26
+
+SCENE 26 | 5:32 — Higgsfield generation: same desk shot, hand now on the keyboard, closer push-in | 41s | Easy | Reused desk asset, new subtle motion only — slow continuous push-in carries through the rest of the actionable-insight beat to "maybe write the first line"
+CAMERA: Slow push in on the hand | TRANSITION: Cut → Scene 27
+
+SCENE 27 | 6:13 — Structure marker card (Template): sign-off card — "That's one more piece of being human — decoded." | 8s | Easy | Permanent sign-off template — now starts right as the narrator finishes speaking (narration ends ~6:02-6:17 at this VO's actual length) instead of 30+s after
 CAMERA: Static | TRANSITION: Fade to black
 
-Changes from the original cut: added Scenes 08 and 10 (two new beats, ~35s
-combined) to cover the citations and "where else this shows up" montage
-newly surfaced in the runtime expansion pass. All other scenes unchanged in
-content, renumbered and retimed to match the revised script. No Hard-rated
-scenes. No stock/archival needed — entirely abstract/scenario-based, no real
-named events.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of narrator.txt (786 words at ~130 wpm ≈ 6:02 of
+VO), not estimated. The 2026-07-14 pass re-broke the scene count correctly
+but left the clock times unsynced, producing a systematic ~30-35s lag from
+the first citation card onward (e.g., the "Mowrer, 1947" card was landing
+44s after Mowrer is actually named, and the sign-off card was arriving 33s
+after the narrator finishes) plus a real ordering bug: the "you're not bad
+at your to-do list" line (old Scene 22) was placed BEFORE the
+flicker-of-discomfort beat (old Scene 23) even though the script says the
+flicker-of-discomfort line comes first and "you're not bad..." closes it —
+those two scenes are swapped back into script order here (now Scenes 23→24).
+Total runtime is now ~6:21 (was falsely listed as 6:45, ~24s of which was
+dead air past the end of the VO). No narration, citation, or evidence
+content changed. No Hard-rated scenes. No stock/archival needed — entirely
+abstract/scenario-based, no real named events.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -133,12 +185,12 @@ SEO PACKAGE
   safety behaviors, negative reinforcement, why we avoid things, psychology
   of avoidance, cognitive behavioral psychology, mental health psychology
 
-  CHAPTERS (updated for new timestamps):
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
-  0:45 — What Everyone Believes
-  1:35 — What Research Actually Found
-  4:40 — What It Means
-  5:35 — One Actionable Insight
+  0:47 — What Everyone Believes
+  1:24 — What Research Actually Found
+  4:17 — What It Means
+  5:11 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "What's the one thing you've been avoiding for way longer

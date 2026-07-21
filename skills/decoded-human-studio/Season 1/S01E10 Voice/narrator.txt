@@ -1,81 +1,83 @@
-Two people get the exact same injection, from the exact same nurse, in the exact same room.
+[Timestamps are paced estimates at ~130 wpm — same basis as the Stage 1 re-sync in "S01E10 Publishing Package.md" (806 words ≈ 6:22). Re-sync against the actual VO recording once voiced; natural pauses between lines will drift these by a few seconds each.]
 
-One is alone.
+0:00 Two people get the exact same injection, from the exact same nurse, in the exact same room.
 
-The other has their partner sitting beside them, holding their hand.
+0:08 One is alone.
 
-If you asked them to rate the pain from one to ten, the second person would very likely give a lower number.
+0:09 The other has their partner sitting beside them, holding their hand.
 
-Not because the needle was different.
+0:14 If you asked them to rate the pain from one to ten, the second person would very likely give a lower number.
 
-Because someone was in the room.
+0:24 Not because the needle was different.
 
-That sounds like something you'd expect — comfort, distraction, feeling cared for.
+0:27 Because someone was in the room.
 
-What's stranger is that researchers can now show this happening at the level of the brain and the nervous system, not just self-report.
+0:30 That sounds like something you'd expect — comfort, distraction, feeling cared for.
 
-The common assumption is that having someone with you just makes pain more bearable psychologically — a comfort effect, a distraction, maybe some polite underreporting to seem tough in front of someone.
+0:36 What's stranger is that researchers can now show this happening at the level of the brain and the nervous system, not just self-report.
 
-Nothing physical really changes.
+0:46 The common assumption is that having someone with you just makes pain more bearable psychologically — a comfort effect, a distraction, maybe some polite underreporting to seem tough in front of someone.
 
-There's also a cultural assumption running underneath that: that toughing it out alone is somehow more mature, more capable, and that needing someone there is a kind of weakness layered on top of whatever hurts in the first place.
+1:01 Nothing physical really changes.
 
-Except when researchers looked past what people said and measured what their bodies and brains were actually doing, the effect turned out to be real, not just polite.
+1:03 There's also a cultural assumption running underneath that: that toughing it out alone is somehow more mature, more capable, and that needing someone there is a kind of weakness layered on top of whatever hurts in the first place.
 
-In 2003, researchers Jill Brown, David Sheffield, Mark Leary, and Michael Robinson ran a study putting people through an experimental pain task — alone, with a supportive companion present, or with a stranger present.
+1:21 Except when researchers looked past what people said and measured what their bodies and brains were actually doing, the effect turned out to be real, not just polite.
 
-People with a supportive companion present reported less pain and showed reduced physiological stress responses compared to being alone or with a stranger.
+1:34 In 2003, researchers Jill Brown, David Sheffield, Mark Leary, and Michael Robinson ran a study putting people through an experimental pain task — alone, with a supportive companion present, or with a stranger present.
 
-A stranger's presence didn't reliably help.
+1:49 People with a supportive companion present reported less pain and showed reduced physiological stress responses compared to being alone or with a stranger.
 
-It had to be someone who actually felt supportive.
+2:00 A stranger's presence didn't reliably help.
 
-In a 2009 study, researchers found that simply looking at a photograph of a romantic partner — no touching, no talking, just a photo — measurably reduced experimentally induced pain, compared to looking at a photo of a stranger or an object.
+2:03 It had to be someone who actually felt supportive.
 
-The partner didn't even have to be in the room.
+2:07 In a 2009 study, researchers found that simply looking at a photograph of a romantic partner — no touching, no talking, just a photo — measurably reduced experimentally induced pain, compared to looking at a photo of a stranger or an object.
 
-Just the image of someone you're close to was enough to shift how much a real physical pain signal registered.
+2:26 The partner didn't even have to be in the room.
 
-The researchers ruled out simple distraction as the explanation, since a neutral pleasant photo didn't produce the same reduction — it specifically had to be the partner.
+2:31 Just the image of someone you're close to was enough to shift how much a real physical pain signal registered.
 
-Perhaps the clearest demonstration comes from a 2006 study by James Coan, Hillary Schaefer, and Richard Davidson.
+2:40 The researchers ruled out simple distraction as the explanation, since a neutral pleasant photo didn't produce the same reduction — it specifically had to be the partner.
 
-Married women underwent brain scans while anticipating a mild electric shock, either alone, holding a stranger's hand, or holding their husband's hand.
+2:53 Perhaps the clearest demonstration comes from a 2006 study by James Coan, Hillary Schaefer, and Richard Davidson.
 
-Holding the husband's hand measurably reduced activation in threat-related brain regions — and the effect was strongest in women who rated their marriages as the highest quality.
+3:00 Married women underwent brain scans while anticipating a mild electric shock, either alone, holding a stranger's hand, or holding their husband's hand.
 
-The closer the relationship, the bigger the reduction in the brain's own threat response.
+3:11 Holding the husband's hand measurably reduced activation in threat-related brain regions — and the effect was strongest in women who rated their marriages as the highest quality.
 
-This isn't unconditional.
+3:23 The closer the relationship, the bigger the reduction in the brain's own threat response.
 
-A stranger's presence, across these studies, didn't reliably produce the same effect, and in some cases helped a little or not at all.
+3:30 This isn't unconditional.
 
-The buffering effect tracks relationship quality and trust specifically — it's not simply "having another human nearby," it's "having a specific kind of relationship nearby."
+3:31 A stranger's presence, across these studies, didn't reliably produce the same effect, and in some cases helped a little or not at all.
 
-It also doesn't mean any companion will do in a pinch, or that presence alone is a substitute for actual pain treatment — it's a real, measurable modifier, not a replacement.
+3:42 The buffering effect tracks relationship quality and trust specifically — it's not simply "having another human nearby," it's "having a specific kind of relationship nearby."
 
-This is part of why having a support person during childbirth is consistently linked to better reported pain outcomes, why some people specifically request a friend accompany them to a dentist appointment, and why chronic pain patients who feel socially isolated often report their pain as more intense and harder to manage than patients with strong support networks, even when the underlying physical condition is comparable.
+3:53 It also doesn't mean any companion will do in a pinch, or that presence alone is a substitute for actual pain treatment — it's a real, measurable modifier, not a replacement.
 
-So pain isn't a fixed readout your body sends up regardless of context.
+4:07 This is part of why having a support person during childbirth is consistently linked to better reported pain outcomes, why some people specifically request a friend accompany them to a dentist appointment, and why chronic pain patients who feel socially isolated often report their pain as more intense and harder to manage than patients with strong support networks, even when the underlying physical condition is comparable.
 
-It's processed through the same neural circuitry that also tracks safety and threat — and the presence of someone you trust appears to tell that circuitry the situation is safer than it would otherwise register.
+4:38 So pain isn't a fixed readout your body sends up regardless of context.
 
-The same procedure, the same nerve endings, a measurably different experience, depending on who is or isn't nearby.
+4:44 It's processed through the same neural circuitry that also tracks safety and threat — and the presence of someone you trust appears to tell that circuitry the situation is safer than it would otherwise register.
 
-The practical version is almost embarrassingly simple: if you or someone you care about is facing something painful — a medical procedure, a hard physical moment — don't treat having someone present as just emotional support on the side.
+5:00 The same procedure, the same nerve endings, a measurably different experience, depending on who is or isn't nearby.
 
-Treat it as a legitimate part of the pain management itself.
+5:08 The practical version is almost embarrassingly simple: if you or someone you care about is facing something painful — a medical procedure, a hard physical moment — don't treat having someone present as just emotional support on the side.
 
-Bring the person you trust most into the room if you can, or even just keep a photo of them nearby if you can't.
+5:26 Treat it as a legitimate part of the pain management itself.
 
-This also reframes something people often feel guilty about — wanting someone there for a scary appointment isn't neediness.
+5:31 Bring the person you trust most into the room if you can, or even just keep a photo of them nearby if you can't.
 
-Based on this research, it's closer to bringing along a second, non-pharmacological tool that measurably works.
+5:42 This also reframes something people often feel guilty about — wanting someone there for a scary appointment isn't neediness.
 
-The needle was the same.
+5:51 Based on this research, it's closer to bringing along a second, non-pharmacological tool that measurably works.
 
-The nurse was the same.
+5:59 The needle was the same.
 
-The only thing that changed was who was standing there.
+6:01 The nurse was the same.
 
-That's one more piece of being human — decoded.
+6:03 The only thing that changed was who was standing there.
+
+6:08 That's one more piece of being human — decoded.

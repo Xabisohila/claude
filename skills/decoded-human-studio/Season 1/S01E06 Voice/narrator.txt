@@ -1,105 +1,107 @@
-You're on a work call, replying to a text at the same time.
+[Timestamps are paced estimates at ~130 wpm — same basis as the Stage 1 re-sync in "S01E06 Publishing Package.md" (823 words ≈ 6:20). Re-sync against the actual VO recording once voiced; natural pauses between lines will drift these by a few seconds each.]
 
-It feels smooth — like your brain is running two lanes at once.
+0:00 You're on a work call, replying to a text at the same time.
 
-But ask yourself honestly: what did the person on the call just say?
+0:06 It feels smooth — like your brain is running two lanes at once.
 
-There's a good chance you couldn't repeat it back to save your life.
+0:12 But ask yourself honestly: what did the person on the call just say?
 
-You'll swear you caught every word.
+0:18 There's a good chance you couldn't repeat it back to save your life.
 
-The transcript, if there were one, would disagree with you.
+0:24 You'll swear you caught every word.
 
-This isn't really about phone calls.
+0:27 The transcript, if there were one, would disagree with you.
 
-It's about every moment you assume you're doing two things simultaneously — texting and driving, watching TV and working, listening and scrolling.
+0:31 This isn't really about phone calls.
 
-Your brain has a very specific answer for what's actually happening, and it's not what it feels like.
+0:34 It's about every moment you assume you're doing two things simultaneously — texting and driving, watching TV and working, listening and scrolling.
 
-The common assumption is that multitasking is a skill — some people are naturally better at it, and with enough practice, you could get better too.
+0:44 Your brain has a very specific answer for what's actually happening, and it's not what it feels like.
 
-Split your attention across two demanding things often enough, and you'll get faster at running both at once.
+0:53 The common assumption is that multitasking is a skill — some people are naturally better at it, and with enough practice, you could get better too.
 
-Except that's not how attention actually works.
+1:05 Split your attention across two demanding things often enough, and you'll get faster at running both at once.
 
-There's a hard limit built into the system, and no amount of practice removes it — because the limit isn't about skill.
+1:13 Except that's not how attention actually works.
 
-It's about a bottleneck.
+1:16 There's a hard limit built into the system, and no amount of practice removes it — because the limit isn't about skill.
 
-In the 1990s, psychologist Harold Pashler demonstrated a central bottleneck in attention: when two tasks each require a decision, the brain can't process both decisions at the same instant.
+1:26 It's about a bottleneck.
 
-It has to queue them — finish deciding on one before it can start deciding on the other.
+1:28 In the 1990s, psychologist Harold Pashler demonstrated a central bottleneck in attention: when two tasks each require a decision, the brain can't process both decisions at the same instant.
 
-That queue is invisible to you.
+1:42 It has to queue them — finish deciding on one before it can start deciding on the other.
 
-It just feels like a very short pause.
+1:50 That queue is invisible to you.
 
-But it's there, every single time.
+1:53 It just feels like a very short pause.
 
-A few years later, researchers Robert Rogers and Stephen Monsell measured exactly how much that queue costs.
+1:56 But it's there, every single time.
 
-Even when people knew exactly when a switch was coming, switching between two simple tasks made them slower and more error-prone than doing either task alone, repeatedly.
+1:59 A few years later, researchers Robert Rogers and Stephen Monsell measured exactly how much that queue costs.
 
-Being ready for the switch didn't eliminate the cost.
+2:07 Even when people knew exactly when a switch was coming, switching between two simple tasks made them slower and more error-prone than doing either task alone, repeatedly.
 
-It just meant you paid it predictably instead of by surprise.
+2:19 Being ready for the switch didn't eliminate the cost.
 
-Later work found the cost scales with how complex or unfamiliar the tasks are — the harder or newer either task is, the more expensive every switch between them becomes.
+2:24 It just meant you paid it predictably instead of by surprise.
 
-Simple, well-practiced tasks cost less to switch between.
+2:29 Later work found the cost scales with how complex or unfamiliar the tasks are — the harder or newer either task is, the more expensive every switch between them becomes.
 
-Two genuinely demanding tasks cost the most.
+2:42 Simple, well-practiced tasks cost less to switch between.
 
-Here's the part that surprises people: in 2009, researchers at Stanford tested people who described themselves as heavy media multitaskers — the ones constantly juggling texts, tabs, and notifications — against people who rarely did.
+2:46 Two genuinely demanding tasks cost the most.
 
-If practice made multitasking easier, the heavy multitaskers should have performed better on tests of switching and filtering out irrelevant information.
+2:49 Here's the part that surprises people: in 2009, researchers at Stanford tested people who described themselves as heavy media multitaskers — the ones constantly juggling texts, tabs, and notifications — against people who rarely did.
 
-They didn't.
+3:06 If practice made multitasking easier, the heavy multitaskers should have performed better on tests of switching and filtering out irrelevant information.
 
-They performed worse.
+3:15 They didn't.
 
-The people who multitasked the most were measurably less able to ignore distractions and switch efficiently than the people who multitasked the least.
+3:16 They performed worse.
 
-This isn't confined to a lab task.
+3:18 The people who multitasked the most were measurably less able to ignore distractions and switch efficiently than the people who multitasked the least.
 
-It's the meeting where you're typing an email while someone asks you a question, and you have to ask them to repeat it. Ask someone to repeat something twice in the same call, and the problem was never your hearing.
+3:28 This isn't confined to a lab task.
 
-It's the driving-while-on-a-call research showing reaction times drop to levels comparable to legally impaired driving, even hands-free.
+3:31 It's the meeting where you're typing an email while someone asks you a question, and you have to ask them to repeat it. Ask someone to repeat something twice in the same call, and the problem was never your hearing.
 
-Same bottleneck, different context every time.
+3:50 It's the driving-while-on-a-call research showing reaction times drop to levels comparable to legally impaired driving, even hands-free.
 
-To be fair, not everything you do at once counts as multitasking in this sense.
+3:58 Same bottleneck, different context every time.
 
-Walking while talking works fine, because walking doesn't require the same kind of moment-to-moment decision-making once it's automatic.
+4:00 To be fair, not everything you do at once counts as multitasking in this sense.
 
-The bottleneck applies specifically to two tasks that both demand your active attention — not to one demanding task paired with something you could do half-asleep.
+4:07 Walking while talking works fine, because walking doesn't require the same kind of moment-to-moment decision-making once it's automatic.
 
-So the smooth feeling of doing two things at once is exactly that — a feeling, not a measurement.
+4:16 The bottleneck applies specifically to two tasks that both demand your active attention — not to one demanding task paired with something you could do half-asleep.
 
-Underneath it, your brain is running a fast, invisible queue, and every item in that queue costs a little time and a little accuracy, whether or not you notice paying it.
+4:28 So the smooth feeling of doing two things at once is exactly that — a feeling, not a measurement.
 
-The people who feel most confident about their multitasking are often the ones with the least accurate sense of what it's actually costing them.
+4:36 Underneath it, your brain is running a fast, invisible queue, and every item in that queue costs a little time and a little accuracy, whether or not you notice paying it.
 
-None of this makes you bad at your job.
+4:51 The people who feel most confident about their multitasking are often the ones with the least accurate sense of what it's actually costing them.
 
-It makes you human, running exactly the hardware you were given.
+5:02 None of this makes you bad at your job.
 
-So here's the practical version.
+5:06 It makes you human, running exactly the hardware you were given.
 
-For anything that actually matters — a conversation, a piece of writing, a decision — don't interleave it with something else that also demands attention.
+5:11 So here's the practical version.
 
-Do them in sequence instead, even if it feels slower.
+5:13 For anything that actually matters — a conversation, a piece of writing, a decision — don't interleave it with something else that also demands attention.
 
-It usually isn't; you're just no longer hiding the cost of switching.
+5:25 Do them in sequence instead, even if it feels slower.
 
-Folding laundry while listening to a podcast: fine, laundry is automatic.
+5:30 It usually isn't; you're just no longer hiding the cost of switching.
 
-Answering emails while on a video call: not fine, both are demanding the same kind of attention.
+5:35 Folding laundry while listening to a podcast: fine, laundry is automatic.
 
-And if a switch is genuinely unavoidable, build in a few seconds of slack right after it — that's roughly how long the queue takes to clear, and it's the difference between switching and switching well.
+5:40 Answering emails while on a video call: not fine, both are demanding the same kind of attention.
 
-You weren't doing two things at once back there.
+5:48 And if a switch is genuinely unavoidable, build in a few seconds of slack right after it — that's roughly how long the queue takes to clear, and it's the difference between switching and switching well.
 
-You were doing one thing, then the other, very fast, and paying for it quietly.
+6:05 You weren't doing two things at once back there.
 
-That's one more piece of being human — decoded.
+6:09 You were doing one thing, then the other, very fast, and paying for it quietly.
+
+6:16 That's one more piece of being human — decoded.

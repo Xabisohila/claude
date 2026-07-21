@@ -1,56 +1,76 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: Why Multitasking Is a Myth Your Brain Tells Itself | S01E06
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace; the original cut
+had never been checked against real VO length and had drifted up to ~57s
+per scene by the second half, plus a ~30s dead-air gap after the sign-off
+card cut in past the end of the actual narration. Titles/thumbnails/SEO/
+engagement/short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E06 / The Mystery" | 8s | Easy | Cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:05 — Higgsfield generation: a person on a phone call, replying to a text at the same time, calm documentary tone, muted grade | 20s | Easy | Anchor asset, reused at Scene 13
+SCENE 02 | 0:05 — Higgsfield generation: a person on a phone call, replying to a text at the same time, calm documentary tone, muted grade | 40s | Easy | Anchor asset, reused at Scene 13 — now holds under the full opening stretch (the call, the missed words, "your brain has a very specific answer") instead of cutting away after 20s
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:25 — Higgsfield generation: quick split-frame — texting while watching TV, scrolling while listening | 15s | Medium — needs both panels to read clearly at a glance | None
+SCENE 03 | 0:45 — Higgsfield generation: quick split-frame — texting while watching TV, scrolling while listening | 25s | Medium — needs both panels to read clearly at a glance | Now lands on "texting and driving, watching TV and working, listening and scrolling," 20s later than the old timestamp
 CAMERA: Static split-frame | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 0:50 — Higgsfield generation: a person visibly juggling several open screens/apps at once | 15s | Easy | None
+SCENE 04 | 1:10 — Higgsfield generation: a person visibly juggling several open screens/apps at once | 12s | Easy | Now lands on "split your attention across two demanding things often enough, and you'll get faster"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:15 — On-screen data graphic: a simple wall, unmoved despite repeated pushing (bottleneck metaphor) | 12s | Easy | None
+SCENE 05 | 1:22 — On-screen data graphic: a simple wall, unmoved despite repeated pushing (bottleneck metaphor) | 11s | Easy | Now lands on "there's a hard limit built into the system, and no amount of practice removes it"
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:40 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template
+SCENE 06 | 1:33 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — now lands exactly on "In the 1990s, psychologist Harold Pashler..."
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 1:40 (cont.) — On-screen data graphic: two decision streams narrowing into a single queue | Citation: "Pashler, 1994" | 20s | Easy | Citation card template
+SCENE 07 | 1:37 — On-screen data graphic: two decision streams narrowing into a single queue | Citation: "Pashler, 1994" | 29s | Easy | Citation card template — covers the bottleneck/queue explanation through the next citation
 CAMERA: Static, diagram builds | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 2:25 — On-screen data graphic: a stopwatch-style comparison, switch time vs. no-switch time | Citation: "Rogers & Monsell, 1995" | 20s | Easy | Citation card template
+SCENE 08 | 2:06 — On-screen data graphic: a stopwatch-style comparison, switch time vs. no-switch time | Citation: "Rogers & Monsell, 1995" | 29s | Easy | Citation card template — now lands on "researchers Robert Rogers and Stephen Monsell measured exactly how much that queue costs," 19s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:05 — On-screen data graphic: a dial, cost rising alongside task complexity | Citation: "Rubinstein, Meyer & Evans, 2001" | 15s | Easy | Citation card template
+SCENE 09 | 2:35 — On-screen data graphic: a dial, cost rising alongside task complexity | Citation: "Rubinstein, Meyer & Evans, 2001" | 23s | Easy | Citation card template — now lands on "the cost scales with how complex or unfamiliar the tasks are," 30s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 3:35 — On-screen data graphic + Higgsfield generation: two groups compared — "heavy multitaskers" vs. "light multitaskers" — a filtering test visualized | Citation: "Ophir, Nass & Wagner, 2009, PNAS" | 25s | Medium — needs the counterintuitive result (heavy group scoring worse) to read clearly | Citation card template
+SCENE 10 | 2:58 — On-screen data graphic + Higgsfield generation: two groups compared — "heavy multitaskers" vs. "light multitaskers" — a filtering test visualized | Citation: "Ophir, Nass & Wagner, 2009, PNAS" | 41s | Medium — needs the counterintuitive result (heavy group scoring worse) to read clearly | Citation card template — now lands on "researchers at Stanford tested people who described themselves as heavy media multitaskers," 37s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 4:20 — Higgsfield generation: quick sequence — a meeting with someone typing while being asked a question, a hands-free call while driving | 18s | Easy | None
+SCENE 11 | 3:39 — Higgsfield generation: quick sequence — a meeting with someone typing while being asked a question, a hands-free call while driving | 33s | Easy | Now lands on the meeting/driving examples, 41s later than the old timestamp
 CAMERA: Slow push on each | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 4:55 — Higgsfield generation: split contrast — a person walking and talking easily, vs. a person typing and talking, visibly straining | 15s | Easy | None
+SCENE 12 | 4:12 — Higgsfield generation: split contrast — a person walking and talking easily, vs. a person typing and talking, visibly straining | 21s | Easy | Now lands on "walking while talking works fine, because walking doesn't require the same kind of moment-to-moment decision-making," 43s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 5:30 — Higgsfield generation: same call/text scene as Scene 02, unchanged | 15s | Easy | Reused directly from Scene 02
+SCENE 13 | 4:33 — Higgsfield generation: same call/text scene as Scene 02, unchanged | 52s | Easy | Reused directly from Scene 02 — now lands on "the smooth feeling of doing two things at once is exactly that — a feeling, not a measurement," opening the What It Means section 57s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 14
 
-SCENE 14 | 6:05 — Higgsfield generation: a hand closing one browser tab before opening another | 20s | Easy | None
+SCENE 14 | 5:25 — Higgsfield generation: a hand closing one browser tab before opening another | 60s | Easy | Now lands on "don't interleave it with something else that also demands attention" and holds through the rest of the actionable-insight beat
 CAMERA: Close, static | TRANSITION: Cut → Scene 15
 
-SCENE 15 | 6:55 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template
+SCENE 15 | 6:25 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template — now starts right as the narrator finishes (823 words at ~130 wpm ≈ 6:20 of VO, plus the 0:05 offset ≈ 6:25) instead of arriving 30s after the VO actually ends
 CAMERA: Static | TRANSITION: Fade to black
 
-No Hard-rated scenes. No stock/archival needed — entirely abstract/scenario-based.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of narrator.txt (823 words at ~130 wpm ≈ 6:20 of
+VO, plus the 0:05 pre-narration offset ≈ 6:25 total). The original cut had
+never been checked against the real VO: drift was mild early (Scene 03, the
+texting/TV/scrolling montage, was landing 20s ahead of its line) but grew
+steadily worse through the citation block and into the back half, reaching
+57s late by the "What It Means" transition (old Scene 13 was landing at
+5:30, a full 57s after "the smooth feeling of doing two things at once" is
+actually said at 4:33) — and the sign-off card was arriving at 6:55, about
+30s after the narrator's actual last word at 6:25, leaving 30s of dead air.
+No content order was reversed in this episode — every beat already landed
+in the order the script delivers it, this was a pure timing drift, not an
+ordering bug. No narration, citation, or evidence content changed. No
+Hard-rated scenes. No stock/archival needed — entirely abstract/
+scenario-based.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -125,12 +145,12 @@ SEO PACKAGE
   science, behavioral psychology, focus and attention, brain science,
   attentional bottleneck, media multitasking study
 
-  CHAPTERS:
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
-  0:50 — What Everyone Believes
-  1:40 — What Research Actually Found
-  5:30 — What It Means
-  6:05 — One Actionable Insight
+  1:10 — What Everyone Believes
+  1:33 — What Research Actually Found
+  4:33 — What It Means
+  5:25 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "Do you consider yourself a 'good multitasker'? This

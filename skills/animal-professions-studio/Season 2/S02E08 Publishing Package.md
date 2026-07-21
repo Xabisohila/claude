@@ -46,8 +46,8 @@ Scene 14 (8:20) — Easy — POST-CREDIT, interference log insert, extended stat
 
 ## PART 2 — YOUTUBE PACKAGE
 
-**TITLES (20)** — ★ TOP PICK: *"She Was Blamed First. She Was Right the Whole Time."*
-Full list: **She Was Blamed First. She Was Right the Whole Time.** ★ · The Message Was Perfect. It Just Arrived in the Wrong Light. · Real Science: Firefly Flashes Are a Decoded Language · This Cartoon Bug Solves Her Own Case Like a Detective · Twenty-Two Minutes. Not Her Fault. She Proves It Anyway. · Why Does Everyone Assume the Messenger Broke It? · A Kids Cartoon About Being Blamed by Default · The Telephone Game Gag That Goes Too Far (On Purpose) · Firefly Facts That Will Change How You See Fireflies · She Fixed the Mystery. Nobody Apologized Right. · Season 2's Funniest Mystery Episode · "You Just Assumed It Was Mine to Fix" — The Line That Hits Different · Meet Ember: The City's Signal Officer · This Animal Communicates in Perfect Morse-Code-Like Flashes · The Clue Was on the Map the Whole Time · Vindication That Still Costs Something · Season 2 Episode 8: The Space Between Flashes · Something's Filed in the Post-Credit Scene. Watch Closely. · Why Was the Signal Really Late? · The Firefly Who Never Gets the Benefit of the Doubt
+**TITLES (20)** — ★ TOP PICK: *"Why Do Fireflies Flash?"* — WHY: "why do fireflies flash" is an established high-volume search query; grounding the answer in Ember's actual signal-timing case gives YouTube a real topic match instead of relying on a blame narrative alone. The case's twist still delivers the CTR curiosity gap on click.
+Full list: **Why Do Fireflies Flash?** ★ · How Do Fireflies Communicate With Light? · Why Are Firefly Flashes Like Morse Code? · She Was Blamed First. She Was Right the Whole Time. · The Message Was Perfect. It Just Arrived in the Wrong Light. · This Cartoon Bug Solves Her Own Case Like a Detective · Twenty-Two Minutes. Not Her Fault. She Proves It Anyway. · Why Does Everyone Assume the Messenger Broke It? · The Telephone Game Gag That Goes Too Far (On Purpose) · Firefly Facts That Will Change How You See Fireflies · She Fixed the Mystery. Nobody Apologized Right. · Season 2's Funniest Mystery Episode · "You Just Assumed It Was Mine to Fix" — The Line That Hits Different · Meet Ember: The City's Signal Officer · This Animal Communicates in Perfect Morse-Code-Like Flashes · The Clue Was on the Map the Whole Time · Vindication That Still Costs Something · Something's Filed in the Post-Credit Scene. Watch Closely. · Why Was the Signal Really Late? · The Firefly Who Never Gets the Benefit of the Doubt
 
 **THUMBNAILS (10)** — ★ TOP PICK: Ember mid-translation, a flood of light-pulses around her | "TWENTY-TWO MINUTES. NOT HER FAULT." | tension/mystery
 Alternates: Vex slamming the timestamp down ("SHE'S FURIOUS. SHE'S WRONG.") · the construction marker on the map ("THAT WASN'T THERE BEFORE") · Priya and Ember relieved together ("NEITHER OF US DROPPED IT") · the garbled message chain ("MEETING MOOD IS FREE?") · Vex's grudging concession ("...YOU'RE RIGHT. I DID.") · Ember filing the odd log without reacting ("THIS FEELS LIKE NOTHING") · wide Wire establishing shot ("MEET THE WIRE") · the interference log post-credit close-up ("IS THIS NOTHING? OR ISN'T IT?") · Ember's practiced-speed translation cycle ("THIS IS A REAL LANGUAGE").
@@ -62,43 +62,45 @@ Alternates: Vex slamming the timestamp down ("SHE'S FURIOUS. SHE'S WRONG.") · t
 
 **SHORT-FORM:** 5 Shorts (the flash-translation cold open; the telephone-game gag escalation; the map discovery; "you just assumed it was mine to fix"; the post-credit log hold) · 3 TikToks (firefly-flash-language fact hook; the vindication-that-still-costs-something beat; "meeting mood is free" gag) · 3 Reels (Wire establishing shot; the map-tracing montage; the Priya/Ember tag scene).
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime, 802 words)
+
+*Revised 2026-07-16 — "This is background dressing. Or it isn't" named a production term and broke the fourth wall directly; "being cleared doesn't erase having been assumed guilty first" and "has earned the right to not notice" both stated the episode's emotional takeaway instead of showing it. Cut/replaced with grounded action and image. Expanded elsewhere with sensory detail to hold the 800-850 word target. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
 0:00 The Wire, night. Deep violet, pulsing light accents, signal towers visible through the window. Every message that crosses the city passes through hands like hers first.
-0:08 Ember — a Firefly, Communications/Signal Officer — translates a flood of incoming light-pulses at practiced speed, relaying each outward without missing a beat.
+0:08 Ember — a Firefly, Communications/Signal Officer — translates a flood of incoming light-pulses at practiced speed, wings flickering in perfect rhythm, relaying each outward without missing a beat.
 0:16 Firefly flash patterns are species-specific codes carried primarily through timing — duration and interval — closer in principle to Morse code than to a simple visual signal.
 0:24 Vex — a Mongoose, Watch dispatcher — bursts in, slams a timestamp down on Ember's desk. "Twenty-two minutes. That's how late your emergency relay was."
 0:32 "That signal left my station on time," Ember says, steady, already checking her own log. "Then where did twenty-two minutes go?" Vex demands, not buying it.
-0:40 Ember pulls her transmission log, methodical, unhurried despite Vex hovering. "Sent on time. Confirmed received on time at Relay Two. So it's somewhere between Two and Three."
+0:40 Ember pulls her transmission log, methodical, unhurried despite Vex hovering close over her shoulder. "Sent on time. Confirmed received on time at Relay Two. So it's somewhere between Two and Three."
 0:48 Elsewhere in The Wire, a junior signal-reader guesses at a message's timing. "MEETING MOVED TO THREE" comes out the other end as "MEETING MOOD IS FREE."
-0:56 "What does that even—" the receiving clerk mutters, baffled, reading it aloud.
-1:04 Back at her station, Ember traces the signal's path on a city relay map, tower by tower, methodically ruling out each leg.
-1:12 Close on the map — Relay Two and Relay Three. A construction marker, drawn between them, new since a prior update.
+0:56 "What does that even—" the receiving clerk mutters, baffled, reading it aloud twice.
+1:04 Back at her station, Ember traces the signal's path on a city relay map pinned to the wall, tower by tower, methodically ruling out each leg one at a time.
+1:12 Close on the map — Relay Two and Relay Three. A construction marker, drawn between them, new since a prior update, ink slightly different from the rest.
 1:20 Ember stops. Stares at it. "That wasn't there before," she says, quiet.
-1:28 "The reroute back in the spring broke the direct line between Two and Three," she tells Vex, steady. "No sightline, no flash relay. Someone had to carry it the last leg. On foot."
+1:28 "The reroute back in the spring broke the direct line between Two and Three," she tells Vex, steady, tracing the gap on the map with one wingtip. "No sightline, no flash relay. Someone had to carry it the last leg. On foot."
 1:36 "Carry it? That's not — that's not how the system works," Vex says, processing. "It is now," Ember says, level. "Nobody updated the map."
-1:44 Priya arrives mid-route. "That's my leg. Relay Two to Three. Have been for months. Nobody told me it used to be automatic."
+1:44 Priya arrives mid-route, wings dusty from the day's flying. "That's my leg. Relay Two to Three. Have been for months. Nobody told me it used to be automatic."
 1:52 "It wasn't your fault," Ember says, relieved, almost laughing. "It was never your fault. It wasn't mine either."
 2:00 Vex looks between them, the fight going out of her posture. "...Twenty-two minutes is about right, for a flight on foot across that stretch."
 2:08 "It always was," Ember says, not gloating, just tired. She doesn't move to leave yet.
-2:16 "Nobody asked me first. You just assumed it was mine to fix," she says, quiet, not accusing, just true.
+2:16 "Nobody asked me first. You just assumed it was mine to fix," she says, quiet, not accusing, just true, still looking at her own log.
 2:24 A real pause. This lands. "...You're right. I did," Vex admits. No apology follows. None is needed.
-2:32 Elsewhere, the garbled message chain reaches its final recipient. "Meat and moods are freed? I don't— I'm just going to go to the meeting," they say, baffled.
-2:40 Back at Ember's station, evening. A stack of routine interference logs waits to be cleared.
+2:32 Elsewhere, the garbled message chain reaches its final recipient, who reads it three times over. "Meat and moods are freed? I don't— I'm just going to go to the meeting," they say, baffled.
+2:40 Back at Ember's station, evening, the violet light dimmer now, most of The Wire already quiet for the night. A stack of routine interference logs waits to be cleared.
 2:48 Relieved and a little worn out, Ember clears the backlog quickly. One entry shows a genuinely odd garbled pattern.
 2:56 She glances at it, files it under "interference," moves to the next. This feels like nothing.
 3:04 Priya, still there, packing up alongside her. "You carried it. I carried it. Neither of us dropped it," Priya says, genuine.
 3:12 "No," Ember says, a small, real smile. "We didn't."
-3:20 The Wire, empty now. The message had been perfect the whole time.
+3:20 The Wire, empty now, towers still pulsing faintly against the dark outside. The message had been perfect the whole time.
 3:28 It just arrived in the wrong light — carried, instead of sent, for a stretch nobody had thought to update.
 3:36 Close insert: the interference log Ember filed earlier, sitting in a routine stack.
 3:44 The camera holds on it a beat longer than the scene requires. Nothing happens.
-3:52 This is background dressing. Or it isn't.
-4:00 She proved it wasn't her fault. The relief is real.
-4:08 But being cleared doesn't erase having been assumed guilty first — that part just gets carried quietly, the way Priya carries everything else.
+3:52 The stack sits exactly where she left it, unremarkable, ordinary, one page slightly out of line with the rest.
+4:00 She proved it wasn't her fault. She sets Vex's timestamp aside, face down, without quite throwing it away.
+4:08 She packs up slowly, checking the relay board one last time before dimming the lamp, the towers outside still blinking their steady rhythm.
 4:16 Somewhere in that stack, something is still waiting to be understood.
-4:24 Not tonight. Ember has earned the right to not notice, just this once.
+4:24 Not tonight, though. She turns off the last light and heads out into the dark.
 4:32 The Wire keeps humming after she's gone, translating a city's worth of messages that mostly, almost always, arrive exactly as they were sent.
 ```
 

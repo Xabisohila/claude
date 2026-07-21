@@ -1,99 +1,101 @@
-You're waiting to hear back after the interview.
+[Timestamps are paced estimates at ~130 wpm — same basis as the Stage 1 re-sync in "S01E05 Publishing Package.md" (838 words ≈ 6:27). Re-sync against the actual VO recording once voiced; natural pauses between lines will drift these by a few seconds each.]
 
-No news yet.
+0:00 You're waiting to hear back after the interview.
 
-And somehow, the silence feels worse than a straight-up "no" would.
+0:04 No news yet.
 
-You've checked your phone four times in the last ten minutes, and nothing has changed each time.
+0:05 And somehow, the silence feels worse than a straight-up "no" would.
 
-By the time this is over, you'll have checked more times than you can count, and every single check will have told you nothing.
+0:10 You've checked your phone four times in the last ten minutes, and nothing has changed each time.
 
-The obvious assumption is that bad news is the thing to dread — the silence beforehand is just a neutral waiting room you sit in before the real stress arrives.
+0:18 By the time this is over, you'll have checked more times than you can count, and every single check will have told you nothing.
 
-Except people often describe relief the moment a rejection finally lands.
+0:29 The obvious assumption is that bad news is the thing to dread — the silence beforehand is just a neutral waiting room you sit in before the real stress arrives.
 
-Not happiness — relief.
+0:43 Except people often describe relief the moment a rejection finally lands.
 
-Which is strange, if bad news was supposed to be the scary part all along.
+0:48 Not happiness — relief.
 
-In a 2016 study, researchers had people play a simple game — guessing where a hidden reward might be — while a shock was possible depending on the outcome.
+0:50 Which is strange, if bad news was supposed to be the scary part all along.
 
-Using a computational model that tracked exactly how uncertain each person's guess was on a moment-by-moment basis, they measured stress through pupil dilation and skin response.
+0:57 In a 2016 study, researchers had people play a simple game — guessing where a hidden reward might be — while a shock was possible depending on the outcome.
 
-Stress peaked not during the certain shock, but during the moments of highest modeled uncertainty — even before either outcome had happened.
+1:10 Using a computational model that tracked exactly how uncertain each person's guess was on a moment-by-moment basis, they measured stress through pupil dilation and skin response.
 
-The moment the outcome was announced — good or bad — that simulation could finally shut down.
+1:22 Stress peaked not during the certain shock, but during the moments of highest modeled uncertainty — even before either outcome had happened.
 
-That's often what relief actually is: not happiness about the news, but the sheer stop of the simulating.
+1:32 The moment the outcome was announced — good or bad — that simulation could finally shut down.
 
-Here's the mechanism: a certain bad outcome gives your brain exactly one problem to solve.
+1:40 That's often what relief actually is: not happiness about the news, but the sheer stop of the simulating.
 
-An uncertain one forces it to simulate every possible outcome at once, with no way to commit to a plan for any of them.
+1:48 Here's the mechanism: a certain bad outcome gives your brain exactly one problem to solve.
 
-That constant, unresolved simulation is its own kind of exhausting — even before anything bad has actually happened.
+1:55 An uncertain one forces it to simulate every possible outcome at once, with no way to commit to a plan for any of them.
 
-Psychologists call the broader trait intolerance of uncertainty, and it shows up as a common thread across anxiety — the waiting room, the unanswered message, the test result still processing.
+2:06 That constant, unresolved simulation is its own kind of exhausting — even before anything bad has actually happened.
 
-In each case, it's not the possible bad outcome doing most of the damage.
+2:15 Psychologists call the broader trait intolerance of uncertainty, and it shows up as a common thread across anxiety — the waiting room, the unanswered message, the test result still processing.
 
-It's the not-knowing.
+2:29 In each case, it's not the possible bad outcome doing most of the damage.
 
-Clinical psychologists even have a name and a measurement for how much this varies from person to person — the Intolerance of Uncertainty Scale, developed in the 1990s, which reliably predicts anxiety levels across completely different kinds of worry, from health to relationships to money.
+2:35 It's the not-knowing.
 
-And once you notice it, it shows up everywhere waiting has a shape.
+2:36 Clinical psychologists even have a name and a measurement for how much this varies from person to person — the Intolerance of Uncertainty Scale, developed in the 1990s, which reliably predicts anxiety levels across completely different kinds of worry, from health to relationships to money.
 
-The test results still processing.
+2:57 And once you notice it, it shows up everywhere waiting has a shape.
 
-The flight delayed with no announced reason.
+3:03 The test results still processing.
 
-The message you sent that hasn't been read yet.
+3:06 The flight delayed with no announced reason.
 
-The jury still deliberating.
+3:09 The message you sent that hasn't been read yet.
 
-In every case, the actual outcome, once it arrives, is often easier to sit with than the stretch of time before it did.
+3:13 The jury still deliberating.
 
-One caveat worth being precise about: this effect is clearest when the bad outcome is roughly as serious as the uncertain one.
+3:15 In every case, the actual outcome, once it arrives, is often easier to sit with than the stretch of time before it did.
 
-It doesn't mean any bad news is easier than any uncertainty — a truly severe certain outcome isn't something people prefer over ambiguity.
+3:25 One caveat worth being precise about: this effect is clearest when the bad outcome is roughly as serious as the uncertain one.
 
-The finding is about moderate stakes, not a universal rule that clarity always wins no matter how bad the clarity is.
+3:36 It doesn't mean any bad news is easier than any uncertainty — a truly severe certain outcome isn't something people prefer over ambiguity.
 
-Waiting to hear whether a minor scrape needs stitches is worse than just being told it does.
+3:46 The finding is about moderate stakes, not a universal rule that clarity always wins no matter how bad the clarity is.
 
-Waiting to hear a life-changing diagnosis is a different category entirely — nobody is claiming otherwise.
+3:56 Waiting to hear whether a minor scrape needs stitches is worse than just being told it does.
 
-So the dread you feel refreshing your inbox isn't really about what the email might say.
+4:04 Waiting to hear a life-changing diagnosis is a different category entirely — nobody is claiming otherwise.
 
-It's your brain running every version of that email at once, with nowhere to put any of that energy down.
+4:11 So the dread you feel refreshing your inbox isn't really about what the email might say.
 
-A "no" would at least give it somewhere to land.
+4:18 It's your brain running every version of that email at once, with nowhere to put any of that energy down.
 
-The waiting itself isn't a warm-up to the stress.
+4:28 A "no" would at least give it somewhere to land.
 
-For your brain, the waiting is the stress.
+4:32 The waiting itself isn't a warm-up to the stress.
 
-If you can't get the answer any faster, you can still take away some of what makes waiting so hard: give your brain a plan for each realistic outcome in advance.
+4:36 For your brain, the waiting is the stress.
 
-Not to predict which one happens — just so it has somewhere to put the energy it's currently spending on simulating everything at once.
+4:40 If you can't get the answer any faster, you can still take away some of what makes waiting so hard: give your brain a plan for each realistic outcome in advance.
 
-A plan for a bad outcome isn't pessimism here.
+4:54 Not to predict which one happens — just so it has somewhere to put the energy it's currently spending on simulating everything at once.
 
-It's relief, borrowed early.
+5:06 A plan for a bad outcome isn't pessimism here.
 
-If the interview goes well, you already know your first move — a thank-you note, maybe a start date.
+5:10 It's relief, borrowed early.
 
-If it doesn't, you already know that too — which job board you'll check first, who you'll tell, what you'll do this weekend instead.
+5:12 If the interview goes well, you already know your first move — a thank-you note, maybe a start date.
 
-Either way, there's now a next step waiting, instead of a blank space.
+5:20 If it doesn't, you already know that too — which job board you'll check first, who you'll tell, what you'll do this weekend instead.
 
-There's a second technique worth pairing with that: give the uncertainty a deadline.
+5:31 Either way, there's now a next step waiting, instead of a blank space.
 
-Pick a specific time you'll allow yourself to actively worry about it — ten minutes, once a day — and when the thought shows up outside that window, remind yourself it already has an appointment.
+5:37 There's a second technique worth pairing with that: give the uncertainty a deadline.
 
-This is a real technique used in anxiety treatment, and it works for the same reason the plan does: it gives the open simulation somewhere to go, instead of running continuously in the background.
+5:43 Pick a specific time you'll allow yourself to actively worry about it — ten minutes, once a day — and when the thought shows up outside that window, remind yourself it already has an appointment.
 
-The interview result was never really the scary part.
+6:00 This is a real technique used in anxiety treatment, and it works for the same reason the plan does: it gives the open simulation somewhere to go, instead of running continuously in the background.
 
-The not-knowing was doing all the work.
+6:15 The interview result was never really the scary part.
 
-That's one more piece of being human — decoded.
+6:19 The not-knowing was doing all the work.
+
+6:23 That's one more piece of being human — decoded.

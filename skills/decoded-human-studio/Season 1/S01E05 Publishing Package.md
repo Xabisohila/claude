@@ -1,56 +1,74 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: Your Brain Hates Uncertainty More Than Bad News | S01E05
-(Refreshed 2026-07-14 — scene list and chapters updated for the 800-850 word
-runtime expansion pass; titles/thumbnails/SEO/engagement/short-form unchanged)
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace; the 2026-07-14
+runtime-expansion pass added the right new scenes but never re-derived the
+clock times, leaving drift of up to ~40s per scene, a section that ran 40s
+past its last defined visual, and a sign-off card that cut in before the
+narrator's last line. Titles/thumbnails/SEO/engagement/short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (updated)
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E05 / The Mystery" | 8s | Easy | Cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:25 — Higgsfield generation: a phone screen, no notifications, refreshed repeatedly | 18s | Easy | Anchor asset, reused at Scene 11
+SCENE 02 | 0:25 — Higgsfield generation: a phone screen, no notifications, refreshed repeatedly | 45s | Easy | Anchor asset, reused at Scene 11 — now holds under the full opening stretch (checking the phone through "relief" being named) instead of cutting away after 18s
 CAMERA: Static, close | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:50 — Higgsfield generation: a person visibly relaxing the moment a rejection email finally arrives | 15s | Medium — the relief needs to read clearly, not as happiness | None
+SCENE 03 | 1:10 — Higgsfield generation: a person visibly relaxing the moment a rejection email finally arrives | 12s | Medium — the relief needs to read clearly, not as happiness | Now lands on "people often describe relief the moment a rejection finally lands," 20s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:15 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template
+SCENE 04 | 1:22 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — now lands exactly on "In a 2016 study..."
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:15 (cont.) — On-screen data graphic: two stress-graph lines, "certain bad outcome" vs. "uncertain outcome," uncertain one peaking higher | Citation: "de Berker, Rutledge, Mathys et al., 2016" | 25s | Easy | Citation card template
+SCENE 05 | 1:26 — On-screen data graphic: two stress-graph lines, "certain bad outcome" vs. "uncertain outcome," uncertain one peaking higher | Citation: "de Berker, Rutledge, Mathys et al., 2016" | 49s | Easy | Citation card template — now covers the full study description (pupil dilation, stress peaking on uncertainty, relief as the simulation stopping)
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:00 — On-screen data graphic: a single path forming toward one outcome, vs. dozens of branching paths at once | Citation: "Grupe & Nitschke, 2013" | 20s | Easy | Citation card template
+SCENE 06 | 2:15 — On-screen data graphic: a single path forming toward one outcome, vs. dozens of branching paths at once | Citation: "Grupe & Nitschke, 2013" | 34s | Easy | Citation card template — now lands on "Here's the mechanism: a certain bad outcome gives your brain exactly one problem to solve"
 CAMERA: Static, animated build | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:40 — Higgsfield generation: quick sequence — a waiting room, an unanswered text thread, a pending medical result | 18s | Easy | None
+SCENE 07 | 2:49 — Higgsfield generation: quick sequence — a waiting room, an unanswered text thread, a pending medical result | 22s | Easy | Now lands on "the waiting room, the unanswered message, the test result still processing"
 CAMERA: Slow push on each | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:10 — NEW: On-screen data graphic — a simple scale/questionnaire card | Citation: "Freeston et al., 1994" | 18s | Easy | Citation card template
+SCENE 08 | 3:11 — On-screen data graphic — a simple scale/questionnaire card | Citation: "Freeston et al., 1994" | 20s | Easy | Citation card template — now lands on "the Intolerance of Uncertainty Scale, developed in the 1990s"
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:45 — NEW: Higgsfield generation: quick sequence — a departures board with an unexplained delay, a "read" receipt with no reply, an empty jury box | 20s | Easy | None
+SCENE 09 | 3:31 — Higgsfield generation: quick sequence — a departures board with an unexplained delay, a "read" receipt with no reply, an empty jury box | 26s | Easy | Now lands on "the flight delayed with no announced reason... the jury still deliberating"
 CAMERA: Slow push on each | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:20 — On-screen data graphic: a scale tipping, moderate bad news vs. uncertainty, roughly balanced | 20s | Easy | None
+SCENE 10 | 3:57 — On-screen data graphic: a scale tipping, moderate bad news vs. uncertainty, roughly balanced | 40s | Easy | Now lands on the caveat, "this effect is clearest when the bad outcome is roughly as serious as the uncertain one"
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 4:55 — Higgsfield generation: same phone screen as Scene 02 | 15s | Easy | Reused from Scene 02
+SCENE 11 | 4:37 — Higgsfield generation: same phone screen as Scene 02 | 39s | Easy | Reused from Scene 02 — now lands on "the dread you feel refreshing your inbox," opening the What It Means section
 CAMERA: Static | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 5:30 — Higgsfield generation: a person writing two short plans on a notepad, "if yes" and "if no" | 25s | Easy | None
+SCENE 12 | 5:16 — Higgsfield generation: a person writing two short plans on a notepad, "if yes" and "if no" | 96s | Easy | Now holds through both actionable techniques — the plan-for-each-outcome beat and the give-the-uncertainty-a-deadline beat — closing a ~40s stretch of narration that previously had no defined visual at all
 CAMERA: Slow push | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 6:35 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template
+SCENE 13 | 6:52 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template — now starts right as the narrator finishes (838 words at ~130 wpm ≈ 6:27 of VO, plus the 0:25 offset ≈ 6:52) instead of cutting in 17s before the narrator's actual last line
 CAMERA: Static | TRANSITION: Fade to black
 
-Changes from the original cut: added Scenes 08 and 09 (the Intolerance of
-Uncertainty Scale citation card and the "waiting has a shape" real-world
-montage) to cover the new content from the runtime expansion pass. All other
-scenes unchanged in content, renumbered and retimed. No Hard-rated scenes.
-No stock/archival needed.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of narrator.txt (838 words at ~130 wpm ≈ 6:27 of
+VO, plus the 0:25 pre-narration offset ≈ 6:52 total runtime for the VO). The
+2026-07-14 runtime-expansion pass added the right new scenes (old 08, 09)
+but never re-derived the clock times: early scenes were running up to 20s
+ahead of the line they illustrate (the rejection-relief shot, old Scene 03,
+was landing at 0:50, a full 20s before "relief" is actually said at 1:10),
+while scenes from the second citation block onward drifted the other way,
+landing up to 23s late (the moderate-stakes caveat scale, old Scene 10, was
+landing at 4:20, 23s after its line is spoken). Worse, the actionable-
+insight scene (old Scene 12) ran out at 5:55 while the narrator was still
+delivering the second technique (the "give the uncertainty a deadline"
+beat), leaving roughly 40s of active narration with no defined visual,
+before the sign-off card cut in at 6:35 — 17s before the narrator's actual
+last word. Scene 12 now holds through both techniques and the sign-off card
+is retimed to 6:52. No content order was reversed in this episode — every
+beat already landed in the order the script delivers it, this was a pure
+timing/gap problem, not an ordering one. No narration, citation, or
+evidence content changed. No Hard-rated scenes. No stock/archival needed.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -126,12 +144,12 @@ SEO PACKAGE
   hard, stress research, psychology explained, anticipatory anxiety, coping
   with uncertainty, mental health psychology
 
-  CHAPTERS (updated for new timestamps):
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
   0:25 — What Everyone Believes
-  1:15 — What Research Actually Found
-  4:55 — What It Means
-  5:30 — One Actionable Insight
+  1:22 — What Research Actually Found
+  4:37 — What It Means
+  5:16 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "What's something you're waiting to hear back on right now?

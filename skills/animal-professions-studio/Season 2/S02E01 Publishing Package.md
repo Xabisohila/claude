@@ -419,44 +419,46 @@ Season 2 of Animal Professions begins exactly where Season 1 ended — a sealed 
 - 3 TikTok scripts: "POV: you're the only person who remembers what actually happened" (25s) · "This cartoon made a filing cabinet emotional" (30s) · "This animal is basically blind and never gets lost" (25s)
 - 3 Instagram Reels: archive pull-back (ambient audio) · Renner's chaos scene (comedic trend audio) · the closing "seven years" beat (minimal piano)
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime, 820 words)
+
+*Revised 2026-07-16 — three "for the first time all episode" phrasings broke the fourth wall by naming the episode as a construct; one line ("something in the stillness tells you this matters more than the words do") told the audience how to feel instead of showing it; the closing line ("Season 2 has begun exactly where it was always going to") was narrator-as-showrunner commentary and has been cut. General padding trimmed alongside these fixes to land the script back in the 800-850 word range. See `feedback_narration_voice_restraint` memory.*
 
 ```
-0:00 Deep night, an unfamiliar municipal district. A tall dark building looms over wet, empty pavement. One streetlamp works. A small, damp figure stands alone at its base — Priya, still catching her breath from a journey that started at a hospital she knows by heart.
+0:00 Deep night, an unfamiliar municipal district. A tall dark building looms over wet, empty pavement. One streetlamp works. A small, damp figure stands alone at its base — Priya, catching her breath after a long flight.
 0:08 She scans the façade. No front desk. No bell. A crooked sign reads "OFFICE HOURS: WHEN NEEDED." "Of course," she mutters, and starts searching along the foundation.
-0:16 Low on the wall, she finds it — a narrow brass slot, worn letters spelling OFFICIAL SUBMISSIONS ONLY. It was clearly never built with a bird in mind.
-0:24 She kneels all the way down to reach it. The envelope she's carried this whole way — Elspeth's report — is pressed tight in her wings. "Get read," she whispers. "Please."
-0:32 She feeds it through. It vanishes into total darkness. She holds still a moment, watching the slot, before finally turning to go.
-0:40 Inside, the envelope is already falling — down a long black chute carved straight through the building's foundation, tumbling end over end into nothing we can see.
-0:48 Just before it hits the ground, something catches it. A small, calloused paw, closing clean around the envelope in absolute darkness. No fumbling. No hesitation.
-0:56 Warm light rises slowly, revealing where we are: a vast underground archive, shelving disappearing into the dark in every direction, and one small lit desk at the very edge of it.
+0:16 Low on the wall, she finds it — a narrow brass slot, worn letters spelling OFFICIAL SUBMISSIONS ONLY. Clearly never built with a bird in mind.
+0:24 She kneels down to reach it. The envelope — Elspeth's report — is pressed tight in her wings. "Get read," she whispers. "Please."
+0:32 She feeds it through. It vanishes into darkness. She watches the slot a moment before finally turning to go.
+0:40 Inside, the envelope is already falling — down a long black chute, tumbling into the dark.
+0:48 Just before it lands, something catches it. A small, calloused paw, closing clean around the envelope in total darkness. No fumbling. No hesitation.
+0:56 Warm light rises, revealing a vast underground archive — shelving disappearing into the dark in every direction, one small lit desk at the very edge of it.
 1:04 Grum sits there — a naked mole rat in a cardigan two sizes too practical to compliment. He sets the envelope down without opening it and straightens an unrelated stack of paperwork first. "Tuesday," he says, to no one.
 1:12 The camera pulls back, and back, and back — Grum's desk shrinking to a single point of light against an archive that seems to have no edge at all.
 1:20 He finally opens the envelope. Official letterhead. A signature at the bottom, firm and familiar.
-1:28 His eyes — small, nearly useless for seeing — move down the page anyway, the way they always do. Something shifts in him. Not shock. Recognition. "That's not a new signature," he says quietly.
+1:28 His eyes move down the page. Something shifts in him. Not shock. Recognition. "That's not a new signature," he says quietly.
 1:36 He stands and walks straight into the dark shelving, no hesitation in his steps at all.
 1:44 His paw goes directly to one folder, on one shelf, among thousands, without pausing to search. He pulls it free.
 1:52 Back at his desk, he sets both documents down side by side — the new notice, and a file seven years old. He doesn't move. He just looks between them.
-2:00 "I logged this the first time, too," he says, very quietly, and something in the stillness tells you this matters more than the words do.
+2:00 "I logged this the first time, too," he says, very quietly.
 2:08 He gathers both documents and heads up, out of the dark, into a brighter administrative corridor above the archive.
-2:16 Along the way, background business nobody notices: a clerk stamps a routine maintenance permit without looking up and slides it into a tray that's already three feet deep. It looks like nothing.
+2:16 Along the way, a clerk stamps a routine maintenance permit without looking up and slides it into a tray that's already three feet deep.
 2:24 Grum reaches Deputy Director Renner's office — small, overstuffed, three trays deep in her own paperwork. She's mid-juggle: phone at her shoulder, another ringing, stamping something one-handed without looking.
 2:32 He sets both documents on her desk. "Noted. I'll flag it," she says, barely glancing over.
 2:40 "It's the same signature as seven years ago," Grum says, level. "Then it's already flagged," Renner answers. "Twice as flagged."
-2:48 She reaches for a fourth thing to hold, runs out of hands, and wedges a folder under her chin instead — entirely unbothered by how absurd this is.
+2:48 She reaches for a fourth thing to hold, runs out of hands, and wedges a folder under her chin instead.
 2:56 "I don't have a drawer for 'twice as flagged' either," Grum says dryly, mostly to himself. A third phone starts ringing. Somewhere behind her, a tray finally tips, papers cascading. She doesn't even look.
-3:04 Alone in the corridor now, Grum stands still, the documents back in his own paws — and for the first time all episode, he looks genuinely unsure what to do next.
-3:12 "Noted. Twice as flagged," he repeats to himself, dry and a little tired, and glances toward a drawer in his memory labeled for things that don't have names yet. This doesn't have one either.
-3:20 Back at his desk, he begins writing — not a form this time. Something of his own. His paw moves steady and sure across the page, the same quiet confidence we saw in the dark shelving, now applied to memory instead of location.
+3:04 Alone in the corridor now, Grum stands still, the documents back in his own paws — and for the first time, he looks genuinely unsure what to do next.
+3:12 "Noted. Twice as flagged," he repeats to himself, dry and a little tired, and glances toward a drawer in his memory for things that don't have names yet. This doesn't have one either.
+3:20 Back at his desk, he begins writing — not a form this time. Something of his own. His paw moves steady and sure across the page.
 3:28 He clips the finished page to both documents and heads back out, this time with purpose instead of uncertainty.
 3:36 Renner's office again, later — quieter now, her desk a little less chaotic. Grum sets the full stack down. This time, he doesn't leave.
-3:44 "You don't have to flag it a third time," he says. "You just have to read the part I added." A beat. She actually stops, picks up his handwritten page, and reads it properly — for the first time all episode.
-3:52 She sets the page down and looks at him — really looks — maybe for the first time in years. "You were here," she says quietly. "Seven years ago. What actually happened?"
+3:44 "You don't have to flag it a third time," he says. "You just have to read the part I added." A beat. She stops, picks up his handwritten page, and reads it properly.
+3:52 She sets the page down and looks at him. "You were here," she says quietly. "Seven years ago. What actually happened?"
 4:00 The camera holds on Grum's face a beat longer than expected. His posture straightens, just slightly.
-4:08 "I've been ready to answer that for seven years," he says, steady, almost surprised by his own readiness. The scene holds in silence before it fades.
+4:08 "I've been ready to answer that for seven years," he says, steady. The scene holds in silence before it fades.
 4:16 Later, back at his desk in the archive, Grum stamps the file — properly escalated this time — and files it correctly, exactly where it belongs.
-4:24 He pauses. For the first time all episode, he doesn't immediately move to the next task. He just sits, in his own small light, in the middle of everything he keeps.
-4:32 Across the city, in a small office at night, Detective Crow sits at his desk. A new notebook lies open in front of him — heavier than the last one. He writes a single line by hand, and doesn't look up. Season 2 has begun exactly where it was always going to.
+4:24 He pauses. For the first time, he doesn't immediately move to the next task. He just sits, in his own small light.
+4:32 Across the city, in a small office at night, Detective Crow sits at his desk. A new notebook lies open in front of him — heavier than the last one. He writes a single line by hand, and doesn't look up.
 ```
 
 ---

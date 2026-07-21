@@ -362,44 +362,70 @@ Oscar the beaver dives underwater before every shift — not because the job req
 - 3 TikTok scripts: "This animal has built-in swimming goggles" (25s) · "POV: you're right but you can't prove it" (25s) · "Watch this cartoon plant a mystery in plain sight" (30s)
 - 3 Instagram Reels: underwater cold open ("He can see perfectly down here.") · build montage ("The work itself was beautiful.") · the closing wide shot ("Look closely.")
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 29 timestamps, ~3:52 runtime)
+
+*Revised 2026-07-16 — the original draft mixed the narrator's voice with the showrunner's (season-theme commentary, cross-episode character recaps, moral adjudication between Oscar and Petra, and a YouTube-essay-style closing recap). Cut entirely per the narrator-restraint rule: the narrator only knows what belongs in this scene. Expanded 2026-07-16 to an 800-850 word target using additional sensory/visual detail and dialogue staging — not additional commentary. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
-0:00 Pre-dawn, the river near the new construction site. Before anyone needs anything from him, Oscar goes underwater — not because the job requires it, but because he wants to see for himself.
-0:08 He glides through clear water, calm and unhurried, examining the riverbed directly. His eyes stay open and unclouded beneath the surface — a beaver's version of built-in swimming goggles.
-0:16 He pauses near a patch of silt. The texture is subtly different from everything around it. He doesn't understand what it means. He just sees it.
-0:24 He surfaces at dawn, drying off, flipping through his field book. "That's not what the survey says," he says quietly, to no one.
-0:32 At the site office, Petra reviews paperwork, cheerful and busy. "Pilings are ahead of schedule," she says. "You should be thrilled." "I am," Oscar says. "Mostly."
-0:40 "Mostly?" she asks. "The riverbed by the east pilings," he says. "It didn't look right. Different silt pattern than the rest."
-0:48 "Different how? Numbers?" Petra asks, practical, not dismissive. "No numbers," Oscar admits. "Just... different."
-0:56 "Oscar, I'd reopen the whole survey for you if you had numbers," Petra says, gently. "I can't reopen it for a feeling." "I know," he says. He's not wrong to accept it. She's not wrong to say it.
-1:04 That afternoon, he dives a third time. Same patch. Same nothing new. He surfaces to Petra, waiting on the bank, checking her watch.
-1:12 "Find anything new?" she asks, dry. "The same thing I found the last two times," he admits, sheepish. "Third time's not the charm, apparently."
-1:20 The build begins — pilings driven, framing rising, genuine engineering mastery on full display. Whatever else is true, the work itself is beautiful.
-1:28 Through every stage of construction, his field book stays visible — tucked in his pocket, set on a beam, glimpsed in frame even when nobody's looking at it directly.
-1:36 That evening, alone in the site office, he writes something into his own personal field book. Not the official record. Something of his own.
-1:44 "East pilings. Riverbed texture inconsistent with survey. No measurable deviation found on recheck. Noting anyway."
-1:52 Later, the certification form sits ready. Oscar looks at it a long moment, pen in hand.
-2:00 He signs it, steady. "Certified sound. Per survey data." A pause. "For the record."
-2:08 The structure is completed — ahead of schedule, under budget, the crew celebrating around him. "Not bad, Beaver," Petra says.
-2:16 "Let's just say the ground cooperated," Oscar answers, and he means it, mostly, the way he's meant everything today.
-2:24 That evening, packing up, he believes in the work. He always has. That part hasn't changed.
-2:32 What's changed is how loudly he now listens to the part of him that still weighs the numbers against what his own eyes saw.
-2:40 In the final wide shot, across the water, small and easy to miss: another familiar building. A water treatment station. He doesn't look at it. He never has reason to.
-2:48 We do, though. The camera holds a beat longer than the scene requires.
-2:56 Later, at home, his field book sits closed on a shelf. The note stays exactly where he left it.
-3:04 Nobody has asked to see it. Not yet.
-3:12 Season 2 keeps building the same idea from a new angle each time: competence isn't always enough on its own.
-3:20 Grum remembered something nobody asked about. Nadia gave directions to everyone but herself. Fen wrote a warning and waited. Rue sent four flags before anyone looked down.
-3:28 Oscar saw something real, with his own eyes, and built anyway — because that's what the job asked of him, and there was nothing else to do.
-3:36 Whether he was right stays open. That's not a loose end. That's the season doing exactly what it said it would.
-3:44 Somewhere in this city, pieces are quietly connecting themselves, one department at a time, whether or not anyone's watching for it yet.
-3:52 The tree is holding. The water is being monitored. And now, somewhere under a beautiful new piece of infrastructure, a note sits in a closed book.
-4:00 Waiting, the way everything in this city seems to, to be noticed eventually.
-4:08 Next: the city keeps moving, one profession at a time, one piece of the picture at a time.
-4:16 Nobody has the whole shape yet. Not even the audience. Not completely.
-4:24 But we're the only ones who've seen every piece so far.
-4:32 Season 2, Episode 5, complete.
+0:00 Pre-dawn. The construction site sits quiet — no trucks yet, no crew, just the sound of the river moving past dark equipment under tarps. Oscar steps to the edge of the bank, sets down his field book, and goes under.
+
+0:08 Below the surface, the water is unusually clear this early — pale blue-grey light filtering down through the current. He glides low, close to the riverbed, unhurried, eyes open the whole way down.
+
+0:16 He slows near a patch of silt just past where the first pilings will go. The grain is finer here, almost powdery, a different color than the coarse riverbed around it. He runs a hand across it once.
+
+0:24 He surfaces into full daylight, water sheeting off his fur, and climbs onto the bank. Sitting on a flat rock, he flips open his field book, past page after page of clean survey data. "That's not what the survey says," he says quietly, to no one.
+
+0:32 The site office is already busy — coffee cups, blueprints pinned to a board, a radio crackling somewhere. Petra looks up from a stack of paperwork as Oscar walks in, still faintly damp. "Pilings are ahead of schedule," she says, not looking up. "You should be thrilled." "I am," Oscar says, setting his field book on the desk. "Mostly."
+
+0:40 Petra finally looks up. "Mostly?" Oscar taps a spot on the survey map. "The riverbed by the east pilings. It didn't look right. Different silt pattern than the rest."
+
+0:48 Petra leans in, studying the same map. "Different how? Numbers?" Oscar hesitates. "No numbers," he admits. "Just... different."
+
+0:56 Petra sets down her pen. "Oscar, I'd reopen the whole survey for you if you had numbers. I can't reopen it for a feeling." Oscar nods slowly. "I know."
+
+1:04 That afternoon, he's back in the water — a third dive, same stretch of riverbed. He runs his hand across the same patch again. Nothing new. He surfaces to find Petra on the bank, clipboard under one arm, checking her watch.
+
+1:12 "Find anything new?" she asks, dry. Oscar wrings water from his tail. "The same thing I found the last two times." "Third time's not the charm, apparently," he adds, half to himself, and Petra almost smiles despite herself.
+
+1:20 The build begins. The first pilings go in, driven deep against the current, the whole crew moving in practiced rhythm. Oscar directs from the water's edge, calling adjustments, hands steady.
+
+1:28 By midday the framing is rising — beams locking into place, the skeleton of the structure taking shape against the sky. Oscar climbs a scaffold to check a joint, his field book still tucked into his breast pocket, exactly where it's been all day.
+
+1:36 By late afternoon the structure is nearly complete, the last cross-beams going in as the light turns gold. In every shot, without anyone remarking on it, the field book is visible — on a beam, in a pocket, set down and picked back up.
+
+1:44 That evening, alone in the site office, Oscar takes out a second book — smaller, older, clearly his own. He opens it to a blank page.
+
+1:52 He writes slowly, choosing the words. "East pilings. Riverbed texture inconsistent with survey. No measurable deviation found on recheck. Noting anyway."
+
+2:00 Later, the certification form sits on the desk under the lamp, already filled out, waiting only for a signature. Oscar picks up the pen and holds it there a moment.
+
+2:08 He signs it. "Certified sound. Per survey data." A pause, pen still touching the page. "For the record."
+
+2:16 The next morning the structure stands finished — clean lines, solid joints, the river running steady beneath it. The crew gathers around it, someone passing out drinks, someone else taking a photo. "Not bad, Beaver," Petra says, arms crossed, looking genuinely pleased.
+
+2:24 "Let's just say the ground cooperated," Oscar answers, and the crew laughs.
+
+2:32 That evening, the site empties out one truck at a time. Oscar stays behind to gather his tools, the structure behind him catching the last of the light.
+
+2:40 As he packs up, the camera drifts wide — across the water, small and easy to miss, another familiar building sits on the far bank.
+
+2:48 Oscar doesn't look at it. He shoulders his bag and starts walking.
+
+2:56 The shot holds a beat longer than the scene requires, the building across the water still visible in frame long after Oscar has looked away.
+
+3:04 That night, at home, his field book sits closed on a shelf between other books just like it. The note stays exactly where he left it, on the page he wrote it on.
+
+3:12 Nobody has asked to read it. Not yet.
+
+3:20 [Black screen] The river keeps moving past the new structure, past the old one, the same current carrying past both.
+
+3:28 The river has been trying to say something for a while now.
+
+3:36 Somewhere, across the water, a light is still on.
+
+3:44 Somewhere... someone is finally listening.
+
+[Fade out]
 ```
 
 ---

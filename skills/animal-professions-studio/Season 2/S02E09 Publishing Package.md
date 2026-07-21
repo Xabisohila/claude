@@ -45,8 +45,8 @@ Scene 12 (8:30) — Medium — POST-CREDIT, gauge reading slightly high, require
 
 ## PART 2 — YOUTUBE PACKAGE
 
-**TITLES (20)** — ★ TOP PICK: *"Nine Years, He Never Needed Help. Then the City Called."*
-Full list: **Nine Years, He Never Needed Help. Then the City Called.** ★ · The Hospital Electrician Who Feels the Whole Grid at Once (Or Tries To) · Real Science: Electric Eels Coordinate Group Behavior · "Your Node, Watts" — The Running Gag Everyone's Quoting · He Learned His Job Was Never the Whole Job · This Animal Generates Enough Power to Map an Entire City · Season 2's Biggest Location Yet: The Grid · Nine Years of Solitary Mastery Meets a Scale He Wasn't Built For · Electric Eel Facts That Will Shock You (Sorry) · He Kept Reaching for the Wrong Node. On Purpose, Almost. · Two Logbooks, One Desk — What It Means · The Quiet Cost of Doing Everything Yourself · Season 2 Episode 9: Borrowed Light · Meet Finn: The Otter Who Runs the Grid · He Wasn't Leaving. He Also Wasn't Only Staying. · What Happens When the Best Person for the Job Has Never Had to Share It? · This Kids Cartoon Understands Team Coordination Better Than Most Workplaces · The Gauge Nobody's Watching (Post-Credit) · From One Building to an Entire City's Power · Watts Gets Loaned Out. It Changes Him.
+**TITLES (20)** — ★ TOP PICK: *"Why Do Electric Eels Hunt in Packs?"* — WHY: matches real, recent search demand around the 2021 discovery that electric eels coordinate group hunting — a topic query the prior character-driven narrative pick has zero overlap with. "Nine years, never needed help" still lands as the CTR hook once the click happens.
+Full list: **Why Do Electric Eels Hunt in Packs?** ★ · How Strong Is an Electric Eel's Shock? · Nine Years, He Never Needed Help. Then the City Called. · The Hospital Electrician Who Feels the Whole Grid at Once (Or Tries To) · "Your Node, Watts" — The Running Gag Everyone's Quoting · He Learned His Job Was Never the Whole Job · This Animal Generates Enough Power to Map an Entire City · Season 2's Biggest Location Yet: The Grid · Nine Years of Solitary Mastery Meets a Scale He Wasn't Built For · Electric Eel Facts That Will Shock You (Sorry) · He Kept Reaching for the Wrong Node. On Purpose, Almost. · Two Logbooks, One Desk — What It Means · The Quiet Cost of Doing Everything Yourself · Meet Finn: The Otter Who Runs the Grid · He Wasn't Leaving. He Also Wasn't Only Staying. · What Happens When the Best Person for the Job Has Never Had to Share It? · This Kids Cartoon Understands Team Coordination Better Than Most Workplaces · The Gauge Nobody's Watching (Post-Credit) · From One Building to an Entire City's Power · Watts Gets Loaned Out. It Changes Him.
 
 **THUMBNAILS (10)** — ★ TOP PICK: Watts straining against a vast substation, dwarfed by scale | "NINE YEARS. ONE BUILDING. NOW THIS." | wonder/overwhelm
 Alternates: Finn redirecting his paw ("YOUR NODE, WATTS") · the coordination room wide reveal ("NOT ONE EXPERT. MANY.") · Watts and Marco reunited ("WE MANAGED. IT WASN'T THE SAME.") · the two logbooks side by side ("HE WASN'T ONLY STAYING") · the load-balancing decision close-up ("THAT FELT LIKE NOTHING") · Watts's sheepish withdrawal ("...I WASN'T GOING TO TOUCH IT.") · wide Grid establishing shot ("MEET THE GRID") · the gauge reading high, post-credit ("NOBODY'S WATCHING THIS ONE") · Watts's overwhelmed first-contact expression ("TOO MUCH. ALL AT ONCE.").
@@ -61,44 +61,43 @@ Alternates: Finn redirecting his paw ("YOUR NODE, WATTS") · the coordination ro
 
 **SHORT-FORM:** 5 Shorts (the overwhelmed-at-scale cold open; the "your node, Watts" gag escalation across all three beats; the coordination room reveal; the two-logbooks tag; the post-credit gauge hold) · 3 TikToks (electric eel coordination fact hook; "nine years, never the whole job"; the hand-reach running gag supercut) · 3 Reels (Grid establishing shot; the load-balancing decision scene; the hospital reunion).
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 32 timestamps, ~4:00 runtime, 797 words)
+
+*Revised 2026-07-16 — the closing four beats (4:00-4:32) narrated the episode's lesson directly ("Nine years of one building taught him everything except how small one building actually is," "the way everyone eventually does," "that felt like relief instead of loss") instead of trusting the scenes already shown to carry it. Cut and replaced with a single grounded closing image. Expanded elsewhere with sensory/staging detail to hold the 800-850 word target. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
-0:00 The hospital basement, Watts's established domain. Warm instrument glow, familiar cable runs. Nine years, and he's never once needed to leave this room to know everything happening inside it.
-0:08 Watts reviews his maintenance log, unhurried. A knock — Marco, holding a formal request.
+0:00 The hospital basement, Watts's established domain. Warm instrument glow, familiar cable runs, the low steady hum of machines he could name blindfolded. Nine years, and he's never once needed to leave this room to know everything happening inside it.
+0:08 Watts reviews his maintenance log, unhurried, pen moving in small precise strokes. A knock — Marco, holding a formal request.
 0:16 "The Grid needs someone who can actually feel a power system, not just read one. They asked for you. Specifically," Marco says, apologetic.
 0:24 "For how long?" Watts asks, still, considering. "However long it takes," Marco says, gently.
-0:32 At a new, unfamiliar substation — vast, industrial, nothing like the hospital basement — Watts arrives.
+0:32 At a new, unfamiliar substation — vast, industrial, nothing like the hospital basement, cables running in every direction, the hum of transformers far louder than anything he's used to — Watts arrives.
 0:40 He instinctively tries to electrolocate the entire facility at once, the way he'd map the hospital. The effort visibly overwhelms him — too much space, too many signals at once.
 0:48 Electric organs make up roughly four-fifths of an electric eel's body length — Watts's whole body is built for exactly this kind of large-scale electrical work, even if his method isn't, yet.
-0:56 Finn, an Otter, Senior Grid Engineer, approaches, amused, not unkind. "You're trying to feel the whole grid at once, aren't you."
+0:56 Finn, an Otter, Senior Grid Engineer, approaches at an easy pace, amused, not unkind. "You're trying to feel the whole grid at once, aren't you."
 1:04 "It's how I work," Watts says, still recovering. "It's how you worked on one building," Finn says, gesturing him over. "Come here. Let me show you how the rest of us do it."
-1:12 At The Grid's central coordination room — dozens of monitored nodes, each assigned to a different engineer, all timed together.
+1:12 At The Grid's central coordination room — dozens of monitored nodes, each assigned to a different engineer, all timed together, screens glowing in neat rows, quiet chatter passing between stations.
 1:20 Watts takes in the scale of it — not one expert doing everything, but many, each holding one piece, synchronized.
-1:28 Electric eels have been documented coordinating group behavior, synchronizing their electrical discharges together for a greater collective effect than any one eel produces alone — overturning the long-held assumption that they're purely solitary.
+1:28 Electric eels have been documented coordinating group behavior in the wild, synchronizing their electrical discharges together for a greater collective effect than any one eel produces alone — overturning the long-held assumption that they're purely solitary.
 1:36 Something in him is recalculating. Back at the hospital, without Watts, a minor electrical flicker appears in the corridor above.
-1:44 A staff member fumbles with an unfamiliar panel, eventually gets the flicker to stop — slower, rougher than it should have been. Marco watches a beat too long before moving on.
+1:44 A staff member fumbles with an unfamiliar panel, checking a manual twice, eventually gets the flicker to stop — slower, rougher than it should have been. Marco watches a beat too long before moving on.
 1:52 Back at the Grid, Watts is working a single assigned node, Finn nearby. Still visibly wanting to check every node himself, he catches his own paw reaching too far.
 2:00 Finn gently redirects him without a word. "Your node, Watts," he says, not looking up. "...Right," Watts says, catching himself, sheepish.
-2:08 At the coordination board, Finn points: "We shift another five percent onto the older substations here and here — they've got headroom, the newer ones don't."
+2:08 At the coordination board, Finn points, tapping two spots on the map in quick succession: "We shift another five percent onto the older substations here and here — they've got headroom, the newer ones don't."
 2:16 "That holds. Good call. Also that one's reading slightly—" Watts says, checking the numbers, then reaching toward a completely unrelated node.
 2:24 "Your node, Watts," Finn says, flat, not even looking. "...I wasn't going to touch it. I was going to look at it," Watts says, withdrawing his paw, defeated.
 2:32 "Sure you were," Finn says, already moving on. They make the load-balancing adjustment together, calmly, correctly.
-2:40 That felt like nothing. End of shift, The Grid, Watts and Finn alone.
+2:40 That felt like nothing. End of shift, The Grid, Watts and Finn alone, the coordination room emptying out around them, screens dimming one by one as other engineers clock off.
 2:48 "Nine years, I thought the job was knowing everything myself," Watts says, quiet. "Turns out it was never the whole job."
-2:56 "Nobody's is," Finn says, simply. "You just hadn't needed to find that out yet."
-3:04 Back at the hospital basement, Watts returns briefly to check on things. "We managed. It wasn't the same," Marco says, genuinely relieved to see him.
+2:56 "Nobody's is," Finn says, simply, still watching the board. "You just hadn't needed to find that out yet."
+3:04 Back at the hospital basement, Watts returns briefly to check on things, instruments humming familiar around him. "We managed. It wasn't the same," Marco says, genuinely relieved to see him.
 3:12 "I know the feeling," Watts says, taking that in, warmly.
-3:20 That evening, at his desk, Watts pulls out a second logbook — new, for the Grid — and sets it beside his nine-year-old hospital log.
-3:28 He wasn't leaving. He also wasn't only staying.
-3:36 Both logs open side by side on the desk, lamp between them.
-3:44 At the older substation from earlier, quiet, unremarkable at night — a gauge sits slightly higher than the others around it.
-3:52 Nobody is here to notice.
-4:00 The decision that put it there was correct. Reasonable. Made calmly, by two people who know exactly what they're doing.
-4:08 That's exactly why nobody's watching this particular number tonight.
-4:16 Nine years of one building taught him everything except how small one building actually is.
-4:24 Tonight he learned the rest of it, the hard way, the way everyone eventually does.
-4:32 Two logbooks. One desk. A city that's bigger than any one person's reach — and, for the first time, that felt like relief instead of loss.
+3:20 That evening, at his desk, Watts pulls out a second logbook — new, for the Grid, cover still stiff and unmarked — and sets it beside his nine-year-old hospital log, worn soft at the corners, pages permanently curled from years of handling.
+3:28 He wasn't leaving. He also wasn't only staying. Both logs stay open, side by side.
+3:36 At the older substation from earlier, quiet, unremarkable at night, no one on shift nearby — a gauge sits slightly higher than the others around it.
+3:44 Nobody is here to notice.
+3:52 [Black screen]
+4:00 Back at the desk, both logbooks lie open side by side, lamp between them, one nine years old, one brand new, the same steady handwriting running through both.
+[Fade out]
 ```
 
 ---

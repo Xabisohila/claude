@@ -1,81 +1,83 @@
-Quick — is it more likely that a word picked at random from English starts with the letter K, or has K as its third letter?
+[Timestamps are paced estimates at ~130 wpm — same basis as the Stage 1 re-sync in "S01E09 Publishing Package.md" (821 words ≈ 6:29). Re-sync against the actual VO recording once voiced; natural pauses between lines will drift these by a few seconds each.]
 
-Take a second, actually answer it in your head.
+0:00 Quick — is it more likely that a word picked at random from English starts with the letter K, or has K as its third letter?
 
-Most people say "starts with K."
+0:12 Take a second, actually answer it in your head.
 
-It's not even close.
+0:16 Most people say "starts with K."
 
-There are roughly twice as many words with K in the third position.
+0:19 It's not even close.
 
-Nobody chose wrong because they're bad at English.
+0:21 There are roughly twice as many words with K in the third position.
 
-They chose wrong because of exactly how their brain estimates likelihood.
+0:27 Nobody chose wrong because they're bad at English.
 
-That's one of the most famous demonstrations in psychology, and it reveals something running underneath almost every quick judgment you make.
+0:30 They chose wrong because of exactly how their brain estimates likelihood.
 
-The common assumption is that bad judgment calls come from not thinking hard enough — that if you just slowed down and reasoned more carefully, you'd get it right.
+0:36 That's one of the most famous demonstrations in psychology, and it reveals something running underneath almost every quick judgment you make.
 
-Reasoning harder is always the fix.
+0:45 The common assumption is that bad judgment calls come from not thinking hard enough — that if you just slowed down and reasoned more carefully, you'd get it right.
 
-Except in this case, thinking harder usually doesn't help, because the error isn't a reasoning failure.
+0:59 Reasoning harder is always the fix.
 
-It's a byproduct of a shortcut your brain uses on purpose, thousands of times a day, because it usually works.
+1:01 Except in this case, thinking harder usually doesn't help, because the error isn't a reasoning failure.
 
-In 1974, psychologists Amos Tversky and Daniel Kahneman published foundational work identifying a handful of mental shortcuts — heuristics — the brain uses to make fast judgments under uncertainty.
+1:09 It's a byproduct of a shortcut your brain uses on purpose, thousands of times a day, because it usually works.
 
-The K-letter question demonstrates one called the availability heuristic: you judge how common something is by how easily examples come to mind.
+1:18 In 1974, psychologists Amos Tversky and Daniel Kahneman published foundational work identifying a handful of mental shortcuts — heuristics — the brain uses to make fast judgments under uncertainty.
 
-Words starting with K are just easier to recall than words with K in third position, so "starts with K" feels more frequent, even though it isn't.
+1:31 The K-letter question demonstrates one called the availability heuristic: you judge how common something is by how easily examples come to mind.
 
-A second shortcut, anchoring, shows up just as reliably.
+1:42 Words starting with K are just easier to recall than words with K in third position, so "starts with K" feels more frequent, even though it isn't.
 
-In one classic experiment, people spun a wheel rigged to land on either a low or a high number, then were asked to estimate what percentage of United Nations countries are in Africa.
+1:54 A second shortcut, anchoring, shows up just as reliably.
 
-People who'd just seen a low number guessed lower.
+1:58 In one classic experiment, people spun a wheel rigged to land on either a low or a high number, then were asked to estimate what percentage of United Nations countries are in Africa.
 
-People who'd seen a high number guessed higher — even though the wheel had nothing to do with Africa, the UN, or anything else in the question.
+2:13 People who'd just seen a low number guessed lower.
 
-An irrelevant number, just seen moments earlier, quietly pulled the estimate toward it.
+2:18 People who'd seen a high number guessed higher — even though the wheel had nothing to do with Africa, the UN, or anything else in the question.
 
-Daniel Kahneman later organized decades of this research into a simple framework: a fast, automatic "System 1" that makes these snap judgments, and a slower, effortful "System 2" that can override them, but usually doesn't bother to.
+2:30 An irrelevant number, just seen moments earlier, quietly pulled the estimate toward it.
 
-Here's where it gets more interesting than "your brain is broken."
+2:36 Daniel Kahneman later organized decades of this research into a simple framework: a fast, automatic "System 1" that makes these snap judgments, and a slower, effortful "System 2" that can override them, but usually doesn't bother to.
 
-A different research tradition, led by psychologist Gerd Gigerenzer, argues these same shortcuts are often adaptively smart, not flawed — what he calls "fast and frugal" strategies that perform remarkably well using very little information, in the actual environments people live in.
+2:53 Here's where it gets more interesting than "your brain is broken."
 
-His argument is that the errors Tversky and Kahneman elicited often come from artificial lab questions built specifically to expose the shortcut's blind spot — not from how heuristics perform out in the real world, where they usually get you to a good-enough answer fast.
+2:58 A different research tradition, led by psychologist Gerd Gigerenzer, argues these same shortcuts are often adaptively smart, not flawed — what he calls "fast and frugal" strategies that perform remarkably well using very little information, in the actual environments people live in.
 
-The stakes version of this shows up in places like medical diagnosis and financial decisions, where a doctor's or investor's fast, experience-based intuition is usually remarkably accurate — right up until a rare, unfamiliar case arrives that looks similar to a common one, and the same shortcut that normally saves time quietly produces a confident, wrong answer.
+3:18 His argument is that the errors Tversky and Kahneman elicited often come from artificial lab questions built specifically to expose the shortcut's blind spot — not from how heuristics perform out in the real world, where they usually get you to a good-enough answer fast.
 
-Both camps have real evidence.
+3:38 The stakes version of this shows up in places like medical diagnosis and financial decisions, where a doctor's or investor's fast, experience-based intuition is usually remarkably accurate — right up until a rare, unfamiliar case arrives that looks similar to a common one, and the same shortcut that normally saves time quietly produces a confident, wrong answer.
 
-The heuristics-and-biases tradition can reliably produce the error in a lab, over and over.
+4:05 Both camps have real evidence.
 
-The ecological-rationality tradition can point to real-world domains where the same shortcut performs better than slower, more careful reasoning.
+4:07 The heuristics-and-biases tradition can reliably produce the error in a lab, over and over.
 
-Treating heuristics as purely broken ignores how well they usually serve you.
+4:13 The ecological-rationality tradition can point to real-world domains where the same shortcut performs better than slower, more careful reasoning.
 
-Treating them as infallible ignores exactly why this channel exists.
+4:22 Treating heuristics as purely broken ignores how well they usually serve you.
 
-The honest picture is that the same shortcut can be either, depending entirely on the situation it's used in.
+4:28 Treating them as infallible ignores exactly why this channel exists.
 
-So the shortcut that let you correctly guess a hundred things today without effort is running on the exact same machinery that will make you confidently wrong about the one thing where the fast answer and the correct answer don't line up.
+4:32 The honest picture is that the same shortcut can be either, depending entirely on the situation it's used in.
 
-It's not a flaw you can reason your way around by trying harder in the moment — because in the moment, it doesn't feel like a shortcut.
+4:41 So the shortcut that let you correctly guess a hundred things today without effort is running on the exact same machinery that will make you confidently wrong about the one thing where the fast answer and the correct answer don't line up.
 
-It feels like an obvious answer.
+5:00 It's not a flaw you can reason your way around by trying harder in the moment — because in the moment, it doesn't feel like a shortcut.
 
-Here's the practical version: you can't turn off heuristics, and you shouldn't want to — they're doing real work, correctly, most of the time.
+5:13 It feels like an obvious answer.
 
-What you can do is learn to recognize the specific situations where they reliably fail: unfamiliar categories, high stakes, and anything involving probability or rare events.
+5:16 Here's the practical version: you can't turn off heuristics, and you shouldn't want to — they're doing real work, correctly, most of the time.
 
-If you're estimating how risky a rare event is — a plane crash, a specific disease, a specific investment losing money — that's exactly the availability heuristic's blind spot, because vivid, memorable examples get overweighted regardless of actual frequency.
+5:27 What you can do is learn to recognize the specific situations where they reliably fail: unfamiliar categories, high stakes, and anything involving probability or rare events.
 
-In exactly those situations, slow down deliberately and check the numbers.
+5:39 If you're estimating how risky a rare event is — a plane crash, a specific disease, a specific investment losing money — that's exactly the availability heuristic's blind spot, because vivid, memorable examples get overweighted regardless of actual frequency.
 
-Your brain guessed "starts with K" with total confidence.
+5:57 In exactly those situations, slow down deliberately and check the numbers.
 
-It'll do the same thing again tomorrow, on something that actually matters, unless you know exactly when to check it.
+6:02 Your brain guessed "starts with K" with total confidence.
 
-Once you see it, you'll notice it everywhere.
+6:06 It'll do the same thing again tomorrow, on something that actually matters, unless you know exactly when to check it.
+
+6:15 Once you see it, you'll notice it everywhere.

@@ -328,44 +328,40 @@ Fen the freshwater mussel filters every drop of water passing through her distri
 - 3 TikTok scripts: "This animal has never moved from one spot in 50 years" (25s) · "POV: you did everything right and still had to wait" (25s) · "Real science: why this animal can't escape bad water" (25s)
 - 3 Instagram Reels: Water Station establishing shot (ambient water audio) · the calendar-tear time-passage sequence (minimal score) · the closing "she never needed to move" beat (quiet piano)
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 31 timestamps, ~3:44 runtime, 805 words)
+
+*Revised 2026-07-16 — the entire closing third (3:04 through 4:32) stated the episode's theme directly ("That's the whole shape of this episode — not a rescue, not a crisis"), addressed the audience ("Neither do we"), and closed with season-teaser/sign-off commentary ("Season 2 keeps building its quiet threads," "Season 2, Episode 3, complete"). Cut entirely and replaced with a short, grounded close using only what the scene itself set up. Expanded elsewhere with sensory/staging/dialogue detail to hold the 800-850 word target. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
-0:00 Dawn at the Water Station — cool blue-green light, glass and steel, a treatment platform built directly over open water. Fen is already working. She has been for longer than the pipework above her.
+0:00 Dawn at the Water Station — cool blue-green light, glass and steel, a treatment platform built directly over open water, the hum of pumps steady beneath everything. Fen is already working. She has been for longer than the pipework above her.
 0:08 Water draws in through one siphon, passes through her, exits clean through the other. Continuous. To her, this isn't a task — it's simply how she eats, how she exists.
 0:16 A visitor arrives and walks straight to an empty counter set apart from her actual station. "Hello? Inspector?" "Here," Fen answers, from further back. "I don't come to the counter. Bring it to me."
-0:24 The visitor corrects course, a little embarrassed. "Nobody does," Fen says, not unkindly. "The first time."
-0:32 A wide shot reveals the full platform — the fixed nature of her position made unmistakably clear. Every drop that passes through this district passes through her first.
-0:40 Close on the filtration, water moving steadily through her — until something changes. A shift in texture, in color. Subtle. Wrong.
-0:48 "That's not right," she says quietly, to herself. She logs it exactly by the book: "Unfamiliar sediment. Elevated turbidity. Status: monitoring."
-0:56 The entry slides into a stack of identical-looking prior reports. Nobody reacts. This is correct procedure. It's also, somehow, exactly how something can matter and still go unnoticed.
-1:04 Later, in a quieter hour, a different visitor passes through and makes small talk. "Must get lonely out here," they say.
-1:12 "I see everyone eventually," Fen answers, without looking up, practiced and even. "Everyone comes through the water." The line costs her more than she lets on.
-1:20 That evening, she writes a second note — not procedure this time. Something of her own. Folds it. Sets it apart. No address yet.
-1:28 Priya lands at the station, mid-route, businesslike. "Delivery for Water Quality. Weekly samples pickup." "Bottom shelf," Fen says. "Marked."
-1:36 Priya gathers the sample vials — and notices the folded, unaddressed note sitting apart from everything else.
-1:44 She picks that up too, without asking. "This one too?" A beat. Fen hadn't fully decided to send it. This decides it for her.
-1:52 "...Yes," Fen says quietly. "Please."
-2:00 Days pass, compressed into one long held breath — a small wall calendar at the edge of frame torn once per beat, counting.
-2:08 A new visitor, who hasn't heard the rule yet either, calls out to the empty counter. "Inspector?" "Here," Fen answers, worn smooth by repetition now. "I don't come to the counter."
-2:16 "...does anyone tell people that in advance?" the visitor mutters. "No," Fen says, flat, almost amused. The calendar tears another page. Time keeps moving. She keeps working.
-2:24 Then, one morning: a reply arrives, set before her. She reads it, steady. "Escalating for full assessment. Thank you for the detail."
-2:32 She sets it down. No fanfare. Just the quiet fact of having been heard, finally, because she did everything exactly right.
-2:40 She returns to her work — filtering, steady, exactly as she was at dawn. The station hasn't changed at all. Something else has.
-2:48 A close insert, later: the original sediment sample, still sitting in its tray, undisturbed. The camera holds a moment longer than the scene requires.
-2:56 Nothing happens. Nobody is here. Whatever this is, it isn't finished.
-3:04 Across Animopolis, a city is slowly learning to notice its own quiet signals — the ones that don't announce themselves, that just keep filtering, keep counting, keep waiting to be read.
-3:12 Fen never raised her voice. She never left her post. She didn't have to.
-3:20 She just kept doing the job exactly right, for as long as it took someone to finally look.
-3:28 That's the whole shape of this episode — not a rescue, not a crisis. Just competence, finally witnessed.
-3:36 Somewhere far from here, that same sediment is already moving through water Fen will never see.
-3:44 She doesn't know that yet. Neither do we — not really. Not for a while.
-3:52 For now, the water keeps running through her, clean on the way out, exactly as it always has.
-4:00 Season 2 keeps building its quiet threads — one department, one post, one small act of being noticed at a time.
-4:08 Next: the ground itself has something to say, and it's been trying to say it for longer than anyone realizes.
-4:16 But that's a different post, a different silence, a different kind of waiting.
-4:24 For now: the water remembers. And so, now, does the city.
-4:32 Season 2, Episode 3, complete.
+0:24 The visitor corrects course, a little embarrassed, glancing between the empty counter and the platform, a permit application still in hand. "Nobody does," Fen says, not unkindly. "The first time."
+0:32 A wide shot reveals the full platform — pipes, gauges, catwalks, and, small and easy to miss, a single potted plant on the corner of her desk. Every drop that passes through this district passes through her first.
+0:40 Close on the filtration, water moving steadily through her — until something changes. A shift in texture, in color, fine grit catching the light where there should be none at all. Subtle. Wrong.
+0:48 "That's not right," she says quietly, to herself. She logs it exactly by the book, pen unhurried: "Unfamiliar sediment. Elevated turbidity. Status: monitoring."
+0:56 The entry slides into a stack of identical-looking prior reports, dozens deep, ink fading on the oldest ones. Nobody reacts. This is correct procedure. It's also, somehow, exactly how something can matter and still go unnoticed.
+1:04 Midday, a small queue forms at the platform's edge — three visitors waiting their turn, none of them at the counter this time, one absently reading the same permit sign twice. Word travels slowly here, but it travels.
+1:12 Later, in a quieter hour, a different visitor passes through and makes small talk while waiting on a form. "Must get lonely out here," they say.
+1:20 "I see everyone eventually," Fen answers, without looking up, practiced and even. "Everyone comes through the water." The line costs her more than she lets on.
+1:28 A third visitor, later still, forgets the rule too and drifts toward the empty counter before catching themselves. "Sorry — right. Bring it to you."
+1:36 In a lull between visitors, Fen eats lunch standing at her station, plain and quick, eyes still on the gauges the whole time. The potted plant on the desk corner gets a splash of water from the same hand, without her looking down.
+1:44 That evening, alone, she writes a second note — not procedure this time. Something of her own. Folds it carefully. Sets it apart from the stack. No address yet.
+1:52 Priya lands at the station, mid-route, businesslike, already checking her satchel. "Delivery for Water Quality. Weekly samples pickup." "Bottom shelf," Fen says. "Marked."
+2:00 Priya gathers the sample vials one by one — and notices the folded, unaddressed note sitting apart from everything else on the desk.
+2:08 She picks that up too, without asking. "This one too?" A beat. Fen hadn't fully decided to send it. This decides it for her.
+2:16 "...Yes," Fen says quietly. "Please."
+2:24 Days pass, compressed into one long held breath — a small wall calendar at the edge of frame torn once per beat, counting.
+2:32 A new visitor, who hasn't heard the rule yet either, calls out to the empty counter, papers already balanced on it. "Inspector?" "Here," Fen answers, worn smooth by repetition now. "I don't come to the counter."
+2:40 "...does anyone tell people that in advance?" the visitor mutters. "No," Fen says, flat, almost amused. The calendar tears another page. Time keeps moving. She keeps working.
+2:48 Then, one morning: a reply arrives, set before her, official stamp still fresh, the ink barely dry. She reads it, steady. "Escalating for full assessment. Thank you for the detail."
+2:56 She sets it down carefully, beside the calendar. No fanfare. Just the quiet fact of having been heard, finally, because she did everything exactly right.
+3:04 She returns to her work — filtering, steady, exactly as she was at dawn. The station hasn't changed at all. Something else has.
+3:12 A close insert, later: the original sediment sample, still sitting in its tray, undisturbed, a small label curling at one corner, dust settling faintly on the glass beside it.
+3:20 The camera holds a moment longer than the scene requires. Nothing happens. Nobody is here. It isn't finished yet.
+3:28 [Black screen]
+3:36 Somewhere else in the city, that same sediment keeps moving through water she'll never see, drifting past docks and drainage grates and quiet pipes just like her own, toward a district she's never visited.
+[Fade out]
 ```
 
 ---

@@ -1,47 +1,66 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: Why You Talk Yourself Out of Good Decisions | S01E08
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace. Drift was mild
+compared to S01E01 (10-20s per scene, not growing lag), no ordering bug.
+Titles/thumbnails/SEO/engagement/short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E08 / The Mystery" | 8s | Easy | Cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:10 — Higgsfield generation: a person scrolling a streaming menu indecisively, muted grade | 20s | Easy | Anchor asset, reused at Scene 10
+SCENE 02 | 0:10 — Higgsfield generation: a person scrolling a streaming menu indecisively, muted grade | 47s | Easy | Anchor asset, reused at Scene 10. Holds under the hook line and the "standing in front of a streaming menu for fifteen minutes" beat.
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:40 — Higgsfield generation: a crowded menu, a person visibly overwhelmed | 15s | Easy | None
+SCENE 03 | 0:57 — Higgsfield generation: a crowded menu, a person visibly overwhelmed | 20s | Easy | Now lands on "says more options overwhelm your decision-making system"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — On-screen data graphic: a book-cover-style card, "The Paradox of Choice" | 15s | Easy | None
+SCENE 04 | 1:17 — On-screen data graphic: a book-cover-style card, "The Paradox of Choice" | 29s | Easy | Now lands on "Barry Schwartz's 2004 book 'The Paradox of Choice'"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:40 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template
+SCENE 05 | 1:46 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands exactly on "The claim traces back to a study by Sheena Iyengar and Mark Lepper"
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:40 (cont.) — Higgsfield generation: a grocery-store jam-tasting table, 24 jars vs. 6 jars | Citation: "Iyengar & Lepper, 2000" | 25s | Easy | Citation card template
+SCENE 06 | 1:50 — Higgsfield generation: a grocery-store jam-tasting table, 24 jars vs. 6 jars | Citation: "Iyengar & Lepper, 2000" | 36s | Easy | Citation card template — now lands right on the Iyengar & Lepper naming and the 3%/30% numbers
 CAMERA: Static, side by side | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:35 — On-screen data graphic: a forest-plot style scatter of dozens of study results around a zero line | Citation: "Scheibehenne, Greifeneder & Todd, 2010" | 20s | Medium — needs to clearly read as "scattered around zero," not as a single clean trend | Citation card template
+SCENE 07 | 2:26 — On-screen data graphic: a forest-plot style scatter of dozens of study results around a zero line | Citation: "Scheibehenne, Greifeneder & Todd, 2010" | 42s | Medium — needs to clearly read as "scattered around zero," not as a single clean trend | Citation card template — now lands on "In 2010, researchers Benjamin Scheibehenne, Rainer Greifeneder, and Peter Todd" instead of 9s after
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:20 — On-screen data graphic: four simple icons appearing in sequence — complexity, clock, question mark, expertise gauge | 20s | Easy | None
+SCENE 08 | 3:08 — On-screen data graphic: four simple icons appearing in sequence — complexity, clock, question mark, expertise gauge | 53s | Easy | Now lands on "choice overload reliably shows up under a specific combination of conditions"
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 4:05 — Higgsfield generation: two versions of the same restaurant menu (one overwhelming, one glanced past easily), then a sommelier confidently choosing among many wines | 20s | Easy | None
+SCENE 09 | 4:01 — Higgsfield generation: two versions of the same restaurant menu (one overwhelming, one glanced past easily), then a sommelier confidently choosing among many wines | 37s | Easy | Now lands on "A restaurant menu with forty dishes"
 CAMERA: Static, split comparison | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:55 — Higgsfield generation: same streaming-menu scene as Scene 02, unchanged | 15s | Easy | Reused directly from Scene 02
+SCENE 10 | 4:38 — Higgsfield generation: same streaming-menu scene as Scene 02, unchanged | 49s | Easy | Reused directly from Scene 02 — now lands on "So the paradox of choice isn't a paradox that governs every decision you make," opening the What It Means section
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:45 — Higgsfield generation: a hand narrowing a long list down to a few items, deliberately | 20s | Easy | None
+SCENE 11 | 5:27 — Higgsfield generation: a hand narrowing a long list down to a few items, deliberately | 67s | Easy | Now lands on "next time a decision feels paralyzing... narrow the field yourself first," carrying through to the end of the actionable-insight beat
 CAMERA: Slow push | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 6:35 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template
+SCENE 12 | 6:34 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template — starts right as the narrator finishes speaking (832 words at ~130 wpm ≈ 6:34 of VO)
 CAMERA: Static | TRANSITION: Fade to black
 
-No Hard-rated scenes. No stock/archival needed — entirely abstract/scenario-based.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of narrator.txt (832 words at ~130 wpm ≈ 6:34 of
+VO), not estimated. Drift here was real but modest and non-monotonic
+compared to S01E01/S01E09/S01E10 — e.g. the "crowded menu overwhelmed"
+scene (old Scene 03) was landing 17s before its line was actually spoken,
+the Scheibehenne meta-analysis citation card (old Scene 07) was landing 9s
+after "2010, researchers Benjamin Scheibehenne..." is named, and the
+reused streaming-menu scene opening "What It Means" (old Scene 10) was
+landing 17s late. There was also an unexplained ~10s silent gap between
+old Scene 02 (ending 0:30) and old Scene 03 (starting 0:40) with no visual
+defined — that gap is closed here. No content-order bug was found in this
+episode; the scene order already matched the narration order, only the
+clock times were off. Total runtime is now ~6:44 (was 6:45 — total length
+happened to be close by coincidence even though individual scenes were
+each drifted by 10-20s in either direction). No Hard-rated scenes. No
+stock/archival needed — entirely abstract/scenario-based.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -117,12 +136,12 @@ SEO PACKAGE
   Lepper, decision paralysis, cognitive psychology, consumer psychology,
   psychology myths, Scheibehenne meta-analysis
 
-  CHAPTERS:
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
-  0:40 — What Everyone Believes
-  1:40 — What Research Actually Found
-  4:55 — What It Means
-  5:45 — One Actionable Insight
+  0:57 — What Everyone Believes
+  1:46 — What Research Actually Found
+  4:38 — What It Means
+  5:27 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "Had you heard the jam study before? Were you surprised

@@ -339,44 +339,43 @@ Nadia the honeybee can give a perfect route to anywhere in Animopolis — encode
 - 3 TikTok scripts: "This cartoon bee's dance is scientifically real" (25s) · "POV: you're amazing at helping everyone except yourself" (25s) · "Real honeybees literally dance directions to each other" (25s)
 - 3 Instagram Reels: Junction wide reveal ("Season 2's biggest new set 🏙️") · montage escalation clip ("They just kept asking her...") · closing lake beat ("Sometimes the answer is closer than you think.")
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 34 timestamps, ~4:32 runtime, 826 words)
+
+*Revised 2026-07-16 — "the first time all episode" and "but us" broke the fourth wall; the closing three beats ("Season 2 keeps moving...," "That's the whole job, really...," "learning... that you're allowed to ask the same question of yourself") stated the episode's theme and moral directly instead of letting the lake beat carry it. Cut and replaced with a grounded, silent close. Expanded elsewhere with sensory/staging detail to hold the 800-850 word target. See `feedback_narration_voice_restraint` memory.*
 
 ```
-0:00 Morning rush at Animopolis Central Junction — amber light, hazard stripes, the low constant hum of couriers moving in every direction. At one station, a small courier waits.
+0:00 Morning rush at Animopolis Central Junction — amber light, hazard stripes, the low constant hum of couriers moving in every direction, the smell of fresh polish drifting off the dispatch floor. At one station, a small courier waits, foot tapping.
 0:08 Nadia — a honeybee, brisk and warm — rattles off directions almost before she's finished thinking them. "Two blocks, slight correction past the fountain, mind the cart at the corner."
 0:16 Then she dances. A full, elaborate waggle dance, precise and total — for a trip that couldn't take more than two minutes on foot.
-0:24 The courier watches, understanding none of it, and walks off in exactly the right direction anyway.
-0:32 Behind her station: a wall of hand-drawn charts, years of attempts to translate what she does into something anyone else could read. Every single one is crossed out.
-0:40 The camera pulls back, and back, revealing the full scale of Animopolis Central Junction for the first time — platforms below, courier rooftops above, a dispatch floor at the center of it all.
-0:48 Every route in the city passes through here, whether or not your story does. The camera finally settles back on Nadia, small within it all.
-0:56 Priya lands at Nadia's station, a little worn down. "My old routes don't hold anymore," she says. "Not since the disruption. I need this rebuilt properly."
-1:04 "Where do you need to go?" Nadia asks, already pulling a massive, color-coded city reference board. "Everywhere," Priya says flatly. "That's sort of the job."
-1:12 Nadia dances the full city grid, longer and more elaborate than before. Priya doesn't write anything down.
+0:24 The courier watches, understanding none of it, and walks off in exactly the right direction anyway, not once looking back to check.
+0:32 Behind her station: a wall of hand-drawn charts, years of attempts to translate what she does into something anyone else could read. Every single one is crossed out, corners curling with age, each attempt more detailed than the last, all equally useless.
+0:40 The camera pulls back, and back, revealing the full scale of Animopolis Central Junction for the first time — platforms below, courier rooftops above, a dispatch floor at the center of it all, moving like a hive.
+0:48 Every route in the city passes through here. The camera finally settles back on Nadia, small within all of it.
+0:56 Priya lands at Nadia's station, wings a little worn down. "My old routes don't hold anymore," she says. "Not since the disruption. I need this rebuilt properly."
+1:04 "Where do you need to go?" Nadia asks, already pulling a massive, color-coded city reference board off the wall, wingspan wide enough to cover the whole desk. "Everywhere," Priya says flatly. "That's sort of the job."
+1:12 Nadia dances the full city grid, longer and more elaborate than before, wingbeats precise. Priya doesn't write anything down.
 1:20 She just watches — and something in her posture quietly shifts, clicking into place, the way a compass settles.
-1:28 Elsewhere on the floor, unnoticed by anyone: a transport worker reroutes a delivery corridor around some construction, stamps the form, files it. It looks like absolutely nothing.
+1:28 Elsewhere on the floor, unnoticed by anyone: a transport worker reroutes a delivery corridor around some construction, stamps the form, files it without a second glance.
 1:36 Back at the station, a passing courier calls out without thinking. "Hey Nadia — you heading anywhere fun after shift?"
 1:44 Nadia opens her mouth to answer instantly, the way she always does. Nothing comes out.
 1:52 "...I'll get back to you," she says, and for the first time all day, she doesn't sound completely sure of herself.
 2:00 Alone a moment later, she tries to dance a route for herself. She starts. Stops. Realizes she has no destination in mind at all.
 2:08 She tries again — and ends up turning in a small, confused circle. "Where am I even—" she mutters, "—what's the bearing on 'I don't know'?"
-2:16 The day speeds up. Courier after courier arrives, and Nadia nails every single request instantly, perfectly, without missing a beat.
+2:16 The day speeds up. Courier after courier arrives — a squirrel with an urgent parcel, a delivery beetle running late, a lost first-timer clutching the wrong map — and Nadia nails every single request instantly, perfectly, without missing a beat.
 2:24 But the question keeps finding her anyway. "You ever go anywhere yourself?" one asks. "Working on it!" she says, already mid-dance for someone else.
-2:32 "That's what you said last week!" calls another, already walking off. "Progress is progress!" Nadia answers — but the smile is a little tighter now.
+2:32 "That's what you said last week!" calls another, already walking off. "Progress is progress!" Nadia answers — the smile a little tighter now.
 2:40 "Nadia. Seriously," says a third, not even looking back. "Where do YOU want to go?"
-2:48 For just one beat, her dance falters — a tiny break nobody notices but us. She corrects instantly and keeps working.
-2:56 The Junction empties out slowly as evening comes. Priya returns, unhurried, clearly just off a delivery that went exactly right.
+2:48 For just one beat, her dance falters — a tiny break, quickly corrected. She keeps working.
+2:56 The Junction empties out slowly as evening comes. Priya returns, unhurried, wings loose at her sides, clearly just off a delivery that went exactly right.
 3:04 "Route held," she says. "Every bearing." "Told you," Nadia says, genuinely proud.
 3:12 Priya studies her for a moment — notices something underneath the pride. "You gave me the way to everywhere in this city today," she says gently. "Where do you actually want to go?"
-3:20 Nadia doesn't have an instant answer this time — the first time all episode. But she finds one anyway.
+3:20 Nadia doesn't have an instant answer this time. She hesitates, searching for a bearing that isn't already mapped.
 3:28 "The lake," she says quietly. "I've never been. It's only four thousand wingbeats from here." "That's not far," Priya says. "No," Nadia answers. "It really isn't."
-3:36 Later, alone, the Junction nearly empty and lit gold with evening light, Nadia performs one small, private dance — pointing toward the lake.
-3:44 No one is here to read it. She stops. Looks at the direction she's just given herself, for herself, for the first time.
-3:52 Across the city, the rerouted delivery corridor from earlier sits quiet and empty, construction signage still standing in the evening light.
-4:00 Nothing happens. Nobody is here. The camera holds a moment longer than the scene requires.
-4:08 As if something about this is worth remembering later.
-4:16 Season 2 keeps moving through a city that runs on a thousand small, perfect corrections nobody quite notices until they add up.
-4:24 That's the whole job, really — knowing exactly where everyone else needs to go.
-4:32 And learning, maybe for the first time, that you're allowed to ask the same question of yourself.
+3:36 Later, alone, the Junction nearly empty, the desk lamps already off, just the last of the sun coming through the high windows, Nadia performs one small, private dance — pointing toward the lake.
+3:44 No one is here to read it. She stops, looking at the direction she's just given herself.
+3:52 Across the city, the rerouted delivery corridor from earlier sits quiet, construction signage still standing in the evening light.
+4:00 Nothing happens. Nobody is here. The camera holds a moment longer than the scene requires, the whole Junction quiet around it.
+4:08 Back at the Junction, Nadia's dance — the one pointing toward the lake — is still holding, exactly where she left it.
 ```
 
 ---

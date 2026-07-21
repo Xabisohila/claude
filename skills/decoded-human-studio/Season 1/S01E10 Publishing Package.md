@@ -1,53 +1,74 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: Why Pain Feels Worse When You're Alone | S01E10
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace. Drift was
+severe and growing, mirroring the S01E01 bug — up to ~70-77s of lag by
+the back half of the episode. No ordering bug found. Titles/thumbnails/
+SEO/engagement/short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E10 / The Mystery" | 8s | Easy | Cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:10 — Higgsfield generation: two patients getting the same injection scenario, one alone, one with a partner holding their hand, calm clinical tone | 20s | Easy | Anchor asset, reused at Scene 12
+SCENE 02 | 0:10 — Higgsfield generation: two patients getting the same injection scenario, one alone, one with a partner holding their hand, calm clinical tone | 30s | Easy | Anchor asset, reused at Scene 12. Holds under the hook through "the second person would very likely give a lower number"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:35 — On-screen data graphic: a brain/nervous-system graphic alongside a self-report pain scale | 15s | Easy | None
+SCENE 03 | 0:40 — On-screen data graphic: a brain/nervous-system graphic alongside a self-report pain scale | 16s | Easy | Now lands on "researchers can now show this happening at the level of the brain and the nervous system, not just self-report"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:00 — Higgsfield generation: a person sitting stoically alone in a waiting room | 15s | Easy | None
+SCENE 04 | 0:56 — Higgsfield generation: a person sitting stoically alone in a waiting room | 35s | Easy | Now lands on "the common assumption is that having someone with you just makes pain more bearable psychologically"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:45 — Higgsfield generation + data graphic: a physiological monitor, heart-rate line steadying | 12s | Easy | None
+SCENE 05 | 1:31 — Higgsfield generation + data graphic: a physiological monitor, heart-rate line steadying | 13s | Easy | Now lands on "researchers looked past what people said and measured what their bodies and brains were actually doing"
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:10 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template
+SCENE 06 | 1:44 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands exactly on "In 2003, researchers Jill Brown, David Sheffield, Mark Leary, and Michael Robinson"
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:10 (cont.) — Higgsfield generation: three conditions side by side — alone, with a stranger, with a supportive companion | Citation: "Brown, Sheffield, Leary & Robinson, 2003" | 25s | Easy | Citation card template
+SCENE 07 | 1:48 — Higgsfield generation: three conditions side by side — alone, with a stranger, with a supportive companion | Citation: "Brown, Sheffield, Leary & Robinson, 2003" | 29s | Easy | Citation card template — now lands right on the 2003 study naming and "a stranger's presence didn't reliably help"
 CAMERA: Static, three-panel | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:00 — Higgsfield generation: a hand holding a phone showing a partner's photo, beside a neutral object photo | Citation: "Master et al., 2009" | 20s | Easy | Citation card template
+SCENE 08 | 2:17 — Higgsfield generation: a hand holding a phone showing a partner's photo, beside a neutral object photo | Citation: "Master et al., 2009" | 46s | Easy | Citation card template — now lands on "in a 2009 study, researchers found that simply looking at a photograph of a romantic partner" instead of 43s after
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:55 — On-screen data graphic: a clean fMRI-style brain graphic, activation dimming in a threat-related region | Citation: "Coan, Schaefer & Davidson, 2006" | 20s | Easy | Citation card template
+SCENE 09 | 3:03 — On-screen data graphic: a clean fMRI-style brain graphic, activation dimming in a threat-related region | Citation: "Coan, Schaefer & Davidson, 2006" | 24s | Easy | Citation card template — now lands on "a 2006 study by James Coan, Hillary Schaefer, and Richard Davidson" instead of 52s after
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:40 — On-screen data graphic: a dial showing the effect strengthening with relationship closeness | 15s | Easy | None
+SCENE 10 | 3:27 — On-screen data graphic: a dial showing the effect strengthening with relationship closeness | 50s | Easy | Now lands on "the effect was strongest in women who rated their marriages as the highest quality" instead of 73s after
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:20 — Higgsfield generation: quick sequence — a delivery room, a dental waiting room, someone alone at home | 18s | Easy | None
+SCENE 11 | 4:17 — Higgsfield generation: quick sequence — a delivery room, a dental waiting room, someone alone at home | 31s | Easy | Now lands on "this is part of why having a support person during childbirth is consistently linked to better reported pain outcomes" instead of 63s after
 CAMERA: Slow push on each | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 6:00 — Higgsfield generation: same two-patient scene as Scene 02, unchanged | 15s | Easy | Reused directly from Scene 02
+SCENE 12 | 4:48 — Higgsfield generation: same two-patient scene as Scene 02, unchanged | 30s | Easy | Reused directly from Scene 02 — now lands on "so pain isn't a fixed readout your body sends up regardless of context," opening the What It Means section, instead of 72s after
 CAMERA: Static | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 6:35 — Higgsfield generation: a hand holding another hand in a clinical setting | 20s | Easy | None
+SCENE 13 | 5:18 — Higgsfield generation: a hand holding another hand in a clinical setting | 60s | Easy | Now lands on "the practical version is almost embarrassingly simple," carrying through to the end of the actionable-insight beat, instead of 77s after
 CAMERA: Close, static | TRANSITION: Cut → Scene 14
 
-SCENE 14 | 7:15 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template
+SCENE 14 | 6:18 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template — now starts right as the narrator actually speaks the sign-off line, "That's one more piece of being human — decoded" (806 words at ~130 wpm ≈ 6:22 of VO), instead of ~57s after
 CAMERA: Static | TRANSITION: Fade to black
 
-No Hard-rated scenes. No stock/archival needed — entirely abstract/scenario-based.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of narrator.txt (806 words at ~130 wpm ≈ 6:22 of
+VO), not estimated. Drift here was severe and growing across the runtime,
+the same shape of bug as S01E01: the Master et al. 2009 photo-citation
+card (old Scene 08) was landing 43s after that study is actually named,
+the Coan et al. 2006 fMRI citation card (old Scene 09) was landing 52s
+late, the reused two-patient scene opening "What It Means" (old Scene 12)
+was landing 72s late, and the sign-off card was arriving roughly 57s
+after the narrator actually speaks the sign-off line itself, leaving
+significant dead air. No content-order bug was found — the scene sequence
+already matched the narration's actual order (2003 companion study → 2009
+photo study → 2006 hand-holding fMRI study → closeness dial → real-world
+examples → synthesis → actionable insight); only the clock times needed
+correcting. Total runtime is now ~6:28 (was falsely listed as 7:25, ~57s
+of which was dead air past the point the sign-off line is spoken). No
+Hard-rated scenes. No stock/archival needed — entirely abstract/
+scenario-based.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -123,12 +144,12 @@ SEO PACKAGE
   pain management, Coan hand-holding study, behavioral neuroscience, health
   psychology, social support research
 
-  CHAPTERS:
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
-  1:00 — What Everyone Believes
-  2:10 — What Research Actually Found
-  6:00 — What It Means
-  6:35 — One Actionable Insight
+  0:56 — What Everyone Believes
+  1:44 — What Research Actually Found
+  4:48 — What It Means
+  5:18 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "Has having someone with you ever noticeably changed how

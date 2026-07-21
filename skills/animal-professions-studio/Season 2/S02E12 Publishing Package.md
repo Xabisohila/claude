@@ -52,8 +52,8 @@ Scene 17 (10:30) — Medium — POST-CREDIT, Archive, the mystery folder with a 
 
 ## PART 2 — YOUTUBE PACKAGE
 
-**TITLES (20)** — ★ TOP PICK: *"One Light Flickered. Then the Whole City Had to Show Up."*
-Full list: **One Light Flickered. Then the Whole City Had to Show Up.** ★ · Every Character From Season 2 Returns for This · Real Science: Why Systems Fail Even When Everyone Does Their Job Right · Nobody Built This to Fail. It Failed Anyway. · The Smallest and Largest Characters Solve It Together · Season 2's Biggest Episode Is Here · Five Departments. Five Correct Decisions. One Converging Crisis. · This Kids Cartoon Explains the Swiss Cheese Model of Accident Causation · The Corkboard Is Finally Fully Lit · Watch Every Season 2 Character Team Up · "Couldn't Have Done That Without You" · No Villain. Just a System Under Pressure. · Season 2 Episode 12: All Systems · The First Time the Whole Cast Is in One Frame · What Happens When Five Reasonable Choices Line Up Wrong · This Animated Series Understands Cascading Failure Better Than Most Disaster Movies · One Gap Left on the Corkboard. What Is It? · The Mystery Folder in the Post-Credit Scene · Everybody's Season 2 Arc Pays Off at Once · Managed, Not Solved By One Hero
+**TITLES (20)** — ★ TOP PICK: *"What Is the Swiss Cheese Model?"* — WHY: "Swiss Cheese Model explained" is an established search query (safety/aviation education audiences), and this episode dramatizes it exactly. The ensemble crisis narrative still delivers the CTR curiosity gap once the impression lands.
+Full list: **What Is the Swiss Cheese Model?** ★ · Why Do Well-Run Systems Still Fail? · One Light Flickered. Then the Whole City Had to Show Up. · Every Character From Season 2 Returns for This · Why Do Systems Fail Even When Everyone Does Their Job Right? · Nobody Built This to Fail. It Failed Anyway. · The Smallest and Largest Characters Solve It Together · Season 2's Biggest Episode Is Here · Five Departments. Five Correct Decisions. One Converging Crisis. · This Kids Cartoon Explains the Swiss Cheese Model of Accident Causation · The Corkboard Is Finally Fully Lit · "Couldn't Have Done That Without You" · No Villain. Just a System Under Pressure. · The First Time the Whole Cast Is in One Frame · What Happens When Five Reasonable Choices Line Up Wrong · This Animated Series Understands Cascading Failure Better Than Most Disaster Movies · One Gap Left on the Corkboard. What Is It? · The Mystery Folder in the Post-Credit Scene · Everybody's Season 2 Arc Pays Off at Once · Managed, Not Solved By One Hero
 
 **THUMBNAILS (10)** — ★ TOP PICK: The full cast gathered at Infrastructure, exhausted, together | "NOBODY DID THIS ALONE" | epic/collective
 Alternates: the flickering skyline light, cold open ("IT STARTS HERE") · Oscar feeling the ground shift ("HE'S BEEN WAITING FOR THIS SINCE EP05") · Nadia's dance mid-crisis ("STILL CAN'T READ IT, SAME AS ALWAYS") · Dax and Oscar digging the channel together ("THE SMALLEST AND THE LARGEST") · Crow's fully-lit corkboard ("EVERY PIN. ALMOST EVERY CONNECTION.") · the multi-thread climax collage · Crow turning toward the door, corkboard behind him ("HE'S NOT SOLVING IT. HE'S POINTING.") · the corkboard's one remaining gap ("ONE CONNECTION LEFT") · the post-credit mystery folder, signature just out of frame ("WHO SIGNED THIS?").
@@ -68,7 +68,9 @@ Alternates: the flickering skyline light, cold open ("IT STARTS HERE") · Oscar 
 
 **SHORT-FORM:** 5 Shorts (the flickering-light cold open; Nadia's crisis-dance payoff; Oscar and Dax digging the channel; the full corkboard reveal; the full-cast tag scene) · 3 TikToks (Swiss Cheese Model fact hook explained simply; "nobody built this to fail" recap; the multi-thread climax montage) · 3 Reels (wide skyline establishing shot; the five-department response montage; the post-credit mystery folder).
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime, 812 words)
+
+*Revised 2026-07-16 — "still lost after eleven episodes" and "for the first time all season" both named the show's episode/season structure directly; "we still don't know" addressed the audience directly; the closing line ("everyone the season has introduced... because nobody built this to fail, and everybody showed up anyway") named the season and delivered an explicit moral. All fixed to stay inside the story. Expanded elsewhere with sensory detail to hold the 800-850 word target. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
 0:00 Wide shot, Animopolis skyline at dusk. Nobody built this to fail. Five people built it to work — separately, correctly, without ever once talking to each other.
@@ -79,7 +81,7 @@ Alternates: the flickering skyline light, cold open ("IT STARTS HERE") · Oscar 
 0:40 At The Wire, Ember tries to push an emergency alert out — the same interference she dismissed weeks ago chokes the signal. "That's not routine interference. That's not routine ANYTHING—"
 0:48 At the Archive, a runner arrives out of breath. "Emergency shutoff records — the one tied to the old permit — they need it NOW—" Grum is already moving, paw going directly to the exact shelf.
 0:56 At Central Junction, chaos. Nadia dances route after route, sending couriers, engineers, and responders toward Infrastructure from every direction at once.
-1:04 "Is she— what is she telling them?" a staffer asks, still lost after eleven episodes. "The fastest route! Same as always! Still can't read it, same as always!" Nadia calls back, mid-dance.
+1:04 "Is she— what is she telling them?" a staffer asks, completely lost. "The fastest route! Same as always! Still can't read it, same as always!" Nadia calls back, mid-dance.
 1:12 At The Water Station, Fen can't leave — but her data is exactly what the response team needs. Priya lands, mid-route, already knowing what to grab.
 1:20 "Pressure's climbing faster than the old projections. Tell them the margin's thinner than they think," Fen says, handing off readings. "Telling them now," Priya says, already airborne.
 1:28 At The Garden, Rue feels the same pressure Fen's tracking, from underground, and sends her own reading up through a flag — old habit, still working, this time actually read within seconds.
@@ -99,13 +101,13 @@ Alternates: the flickering skyline light, cold open ("IT STARTS HERE") · Oscar 
 3:20 No grand speech. Just people who worked together, tired, present. "Couldn't have done that without you," Oscar tells Dax, quiet.
 3:28 "Nobody ever thinks they'll need me. Then they do," Dax says, genuine.
 3:36 That night, at Crow's office, the corkboard — nearly every point connected now. One gap remains.
-3:44 It wasn't finished. It was close enough to see the shape of finished — for the first time all season.
+3:44 It wasn't finished. It was close enough, for the first time, to see the shape of finished.
 3:52 Crow looks at the one remaining gap. Doesn't touch it yet.
 4:00 At the Archive, later, Grum sorts through the emergency records pulled earlier.
 4:08 One folder, older than the rest, sits half-open — a signature line visible at the bottom, still angled just out of full frame.
 4:16 Grum doesn't open it further tonight. Sets it aside. Files it exactly where he'll be able to find it again.
-4:24 Whoever signed that — we still don't know. Not yet.
-4:32 Five reasonable decisions. Five departments that never spoke to each other. One converging failure, managed by everyone the season has introduced, together — because nobody built this to fail, and everybody showed up anyway.
+4:24 Whoever signed that still isn't known. Not yet.
+4:32 Five reasonable decisions. Five departments that never spoke to each other. One converging failure, managed by everyone who happened to be close enough to help.
 ```
 
 ---

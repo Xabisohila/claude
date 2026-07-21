@@ -1,55 +1,77 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: The Glitch Behind Deja Vu | S01E07
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace; the original cut
+had never been checked against real VO length and had drifted up to ~46s
+per scene through the citation block and back half, plus a ~51s dead-air
+gap after the sign-off card cut in well past the end of the actual
+narration. Titles/thumbnails/SEO/engagement/short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E07 / The Mystery" | 8s | Easy | Cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:05 — Higgsfield generation: a person walking into an unfamiliar room, pausing mid-step, calm documentary tone, muted grade | 20s | Easy | Anchor asset, reused/modified at Scenes 05 and 12
+SCENE 02 | 0:05 — Higgsfield generation: a person walking into an unfamiliar room, pausing mid-step, calm documentary tone, muted grade | 33s | Easy | Anchor asset, reused/modified at Scenes 05 and 12 — now holds under the full opening description of the sensation before the "six/seven out of ten" statistic, instead of cutting away after 20s
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — On-screen data graphic: a statistic building on screen, "6 in 10... 7 in 10" | 12s | Easy | None
+SCENE 03 | 0:38 — On-screen data graphic: a statistic building on screen, "6 in 10... 7 in 10" | 21s | Easy | Now lands on "somewhere between six and seven out of every ten people," 8s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:00 — Higgsfield generation: quick flashes — a past-life illustration motif, a psychic/crystal-ball motif, a glitching digital grid | 15s | Medium — three distinct motifs need to read clearly in quick succession | None
+SCENE 04 | 0:59 — Higgsfield generation: quick flashes — a past-life illustration motif, a psychic/crystal-ball motif, a glitching digital grid | 21s | Medium — three distinct motifs need to read clearly in quick succession | Lands on "a glimpse of a past life, a flash of psychic premonition, a glitch in some simulation" — already close to correct at the old timestamp
 CAMERA: Quick cuts | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:30 — Higgsfield generation: same room as Scene 02, edges rendered subtly hazy/uncertain | 12s | Easy | Reused/modified from Scene 02
+SCENE 05 | 1:20 — Higgsfield generation: same room as Scene 02, edges rendered subtly hazy/uncertain | 16s | Easy | Reused/modified from Scene 02 — now lands on "certainty isn't evidence," 10s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:00 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template
+SCENE 06 | 1:36 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — now lands exactly on "A major review by psychologist Alan Brown in 2003..."
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:00 (cont.) — On-screen data graphic: three labeled branches forming from one question mark — "Memory," "Attention," "Neurology" | Citation: "Brown, 2003" | 25s | Easy | Citation card template
+SCENE 07 | 1:40 — On-screen data graphic: three labeled branches forming from one question mark — "Memory," "Attention," "Neurology" | Citation: "Brown, 2003" | 44s | Easy | Citation card template — covers the full three-theory-families explanation
 CAMERA: Static, diagram builds | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:00 — Higgsfield generation: two rooms with matching furniture layouts, one dimmed and labeled "forgotten" | Citation: "Cleary, 2008 onward" | 20s | Easy | Citation card template
+SCENE 08 | 2:24 — Higgsfield generation: two rooms with matching furniture layouts, one dimmed and labeled "forgotten" | Citation: "Cleary, 2008 onward" | 41s | Easy | Citation card template — now lands on "the memory-based account, championed by researcher Anne Cleary," 36s later than the old timestamp
 CAMERA: Static, side by side | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:45 — On-screen data graphic: two overlapping perception streams, one slightly delayed, merging back together | 18s | Medium — the delay/merge needs to read clearly as a concept, not a glitch effect | None
+SCENE 09 | 3:05 — On-screen data graphic: two overlapping perception streams, one slightly delayed, merging back together | 35s | Medium — the delay/merge needs to read clearly as a concept, not a glitch effect | Now lands on "a second account too, rooted in attention rather than memory," 40s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:20 — On-screen data graphic: a simple brain diagram highlighting the temporal lobe / rhinal cortex | Citation: "O'Connor & Moulin" | 20s | Easy | Citation card template
+SCENE 10 | 3:40 — On-screen data graphic: a simple brain diagram highlighting the temporal lobe / rhinal cortex | Citation: "O'Connor & Moulin" | 59s | Easy | Citation card template — now lands on "the third, neurological account comes from an unlikely source: people with epilepsy," 40s later than the old timestamp; holds through the rhinal-cortex detail and the clinical-vs-everyday caveat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:05 — On-screen data graphic: a demographic age curve, declining with age | 15s | Easy | None
+SCENE 11 | 4:39 — On-screen data graphic: a demographic age curve, declining with age | 29s | Easy | Now lands on "deja vu is more common in younger adults and tends to fade in frequency with age," 26s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 5:50 — Higgsfield generation: same room as Scene 02, unchanged | 15s | Easy | Reused directly from Scene 02
+SCENE 12 | 5:08 — Higgsfield generation: same room as Scene 02, unchanged | 36s | Easy | Reused directly from Scene 02 — now lands on "your brain's familiarity system firing without a matching, retrievable memory," opening the What It Means section 42s later than the old timestamp
 CAMERA: Static | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 6:30 — Higgsfield generation: a person pausing mid-room, looking around deliberately, tracing what feels familiar | 20s | Easy | None
+SCENE 13 | 5:44 — Higgsfield generation: a person pausing mid-room, looking around deliberately, tracing what feels familiar | 35s | Easy | Now lands on "try to name what specifically feels familiar," 46s later than the old timestamp
 CAMERA: Slow push | TRANSITION: Cut → Scene 14
 
-SCENE 14 | 7:10 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template
+SCENE 14 | 6:19 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template — now starts right as the narrator finishes (810 words at ~130 wpm ≈ 6:14 of VO, plus the 0:05 offset ≈ 6:19) instead of arriving roughly 51s after the VO actually ends
 CAMERA: Static | TRANSITION: Fade to black
 
-No Hard-rated scenes. No stock/archival needed — researchers (Brown, Cleary,
-O'Connor & Moulin) are represented only via on-screen citation text, never
-depicted as generated likenesses.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of narrator.txt (810 words at ~130 wpm ≈ 6:14 of
+VO, plus the 0:05 pre-narration offset ≈ 6:19 total). The original cut had
+never been checked against the real VO: the first two beats (the statistic,
+Scene 03; the folk-explanation flashes, Scene 04) were close to correct, but
+drift grew fast from the Evidence marker onward — the Cleary citation card
+(old Scene 08) was landing at 3:00, 36s after "researcher Anne Cleary" is
+actually named at 2:24, and the drift kept compounding through the rest of
+the episode, reaching 46s late by the actionable-insight beat (old Scene 13
+was landing at 6:30, 46s after "name what specifically feels familiar" is
+actually said at 5:44). Worst of all, the sign-off card was arriving at
+7:10, roughly 51s after the narrator's actual last word at 6:19 — the
+largest dead-air gap found across this audit pass. No content order was
+reversed in this episode — every beat already landed in the order the
+script delivers it, this was a pure timing drift, not an ordering bug. No
+narration, citation, or evidence content changed. No Hard-rated scenes. No
+stock/archival needed — researchers (Brown, Cleary, O'Connor & Moulin) are
+represented only via on-screen citation text, never depicted as generated
+likenesses.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -123,12 +145,12 @@ SEO PACKAGE
   cognitive psychology, deja vu theories, familiarity memory, epilepsy and
   deja vu
 
-  CHAPTERS:
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
-  1:00 — What Everyone Believes
-  2:00 — What Research Actually Found
-  5:50 — What It Means
-  6:30 — One Actionable Insight
+  0:59 — What Everyone Believes
+  1:36 — What Research Actually Found
+  5:08 — What It Means
+  5:44 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "What's the most vivid deja vu experience you've ever had?

@@ -50,8 +50,8 @@ Scene 14 (11:00) — Medium — POST-CREDIT, Archive, the sister-city folder gli
 
 ## PART 2 — YOUTUBE PACKAGE
 
-**TITLES (20)** — ★ TOP PICK: *"Season 2 Finale: Every Character. One City. One Answer."*
-Full list: **Season 2 Finale: Every Character. One City. One Answer.** ★ · Who Keeps a City Alive? This Episode Answers It. · The Corkboard Finally Completes — Eight Points, One Shape · Real Science: Why Some Systems Never Fully "Reset" · Every Season 2 Character Gets Their Moment in This One · She Was in Every Scene All Season. You Just Weren't Always Looking. · Season 2's Emotional Finale Is Here · "Not a Notice. Oversight." — The Line That Closes the Season · This Cartoon's Season Finale Will Actually Make You Cry · Crow Opens a Third Notebook. On a Question. · The Widest Shot of the Whole Series So Far · What Eight Ripples Were Really About, All at Once · A Kids Cartoon That Trusts Kids With a Real Ending · Season 2 Episode 13: What Keeps Us · The Running Gag From Episode 1 Finally Gets Its Punchline · Priya's Entire Season, Traced as One Line · This Is How You End an Animated Series Season · Watch the Post-Credit Scene Closely — Season 3 Starts Here · Everyone Who Ever Answered When the City Needed Them · SEASON 2 COMPLETE — The Full Story, Finally Connected
+**TITLES (20)** — ★ TOP PICK: *"Can Damaged Ecosystems Ever Fully Recover?"* — WHY: matches real search demand around ecological restoration limits, the episode's closing real-science fact. Note for the finale specifically: returning-fan branded titles (e.g. "Season 2 Finale") still matter for suggested/end-screen traffic from viewers who watched E1–E12 — keep one of those as an End Screen / Community Post headline even though the search-demand title leads here for cold-traffic discovery.
+Full list: **Can Damaged Ecosystems Ever Fully Recover?** ★ · Why Do Some Ecosystems Never Return to Normal? · Season 2 Finale: Every Character. One City. One Answer. · Who Keeps a City Alive? This Episode Answers It. · The Corkboard Finally Completes — Eight Points, One Shape · Every Season 2 Character Gets Their Moment in This One · She Was in Every Scene All Season. You Just Weren't Always Looking. · Season 2's Emotional Finale Is Here · "Not a Notice. Oversight." — The Line That Closes the Season · This Cartoon's Season Finale Will Actually Make You Cry · Crow Opens a Third Notebook. On a Question. · The Widest Shot of the Whole Series So Far · What Eight Ripples Were Really About, All at Once · A Kids Cartoon That Trusts Kids With a Real Ending · The Running Gag From Episode 1 Finally Gets Its Punchline · Priya's Entire Season, Traced as One Line · This Is How You End an Animated Series Season · Watch the Post-Credit Scene Closely — Season 3 Starts Here · Everyone Who Ever Answered When the City Needed Them · SEASON 2 COMPLETE — The Full Story, Finally Connected
 
 **THUMBNAILS (10)** — ★ TOP PICK: The completed corkboard, eight points fully connected | "THE WHOLE SHAPE, AT LAST" | emotional/epic
 Alternates: Grum holding the record, same posture as EP01 ("SAME POSTURE. DIFFERENT WEIGHT.") · Elspeth's quiet nod ("NOT A NOTICE. OVERSIGHT.") · the ten-location wide-tour montage collage · Priya's traced route across the whole city map ("SHE WAS IN EVERY SCENE") · the finale wide pull-back, every location visible at once · Crow's third notebook, opened to a question · the "THINGS THAT MATTER LATER" drawer label · Priya finally landing, still, at the Junction ("HOME BASE") · the post-credit sister-city folder ("SEASON 3 STARTS HERE").
@@ -66,26 +66,28 @@ Alternates: Grum holding the record, same posture as EP01 ("SAME POSTURE. DIFFER
 
 **SHORT-FORM:** 5 Shorts (the corkboard completing; the ten-location wide-tour montage; Priya's traced route reveal; the finale wide pull-back; the post-credit sister-city folder) · 3 TikToks (restoration-limits fact hook explained simply; "not a notice, oversight"; the running-gag drawer-label payoff) · 3 Reels (the morning-after cold open; Grum's callback pose to EP01; the full-city finale shot).
 
-**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime)
+**NARRATION SCRIPT** (for `/youtube-script-images` — 35 timestamps, ~4:32 runtime, 852 words)
+
+*Revised 2026-07-16 — this finale script had the season's heaviest concentration of fourth-wall breaks: "his very first episode... one season later," "Everything since Episode One" (in dialogue), "every Season 2 location" (x2), "one season," "except for us," "Visible only to the audience," and the post-credit "Season 3 starts somewhere in that folder" all named the show's own structure directly instead of staying inside the story. All fixed to read as in-world time/place references. The rhetorical "Who keeps a city alive?" thesis question was trimmed — it restated what the preceding tour of characters already showed. See `feedback_narration_voice_restraint` memory before editing this script again.*
 
 ```
 0:00 Animopolis, the morning after. Quiet, ordinary daylight — a city that was in crisis twelve hours ago, going back to work.
 0:08 The city didn't stop the next morning. It never does. It just went back to work, a little more carefully than before.
 0:16 Brief glimpses: a repaired section of pavement, a grid technician double-checking a substation that didn't need double-checking yesterday, a courier already in flight.
 0:24 At the Archive, morning. Crow is already there, waiting. "I need everything on the corridor remediation program. All of it. Not the summary," he says, direct.
-0:32 "That's the deep shelf," Grum says, already moving. He walks into the dark without hesitation — same tactile certainty as his very first episode, seven years and one season later.
+0:32 "That's the deep shelf," Grum says, already moving. He walks into the dark without hesitation — the same tactile certainty as seven years ago, unchanged.
 0:40 Grum returns with a stack of records — the formal remediation program documentation. He sets it down. Holds the top folder a beat longer than the rest — the same posture as a seven-year-old file, once. Different weight now.
-0:48 "I filed the notice this connects to. Season's worth of it, and it all traces back to one program. One budget line, spread too thin, too fast," he says, quiet.
+0:48 "I filed the notice this connects to. A year's worth of it, and it all traces back to one program. One budget line, spread too thin, too fast," he says, quiet.
 0:56 "Say that again," Crow says, taking it, already seeing it.
-1:04 "One program. Everything since Episode One — the permit, the survey, the compost route, the grid strain, the coverage — all of it funded, rushed, and understaffed by the same remediation push."
+1:04 "One program. Everything from the very start — the permit, the survey, the compost route, the grid strain, the coverage — all of it funded, rushed, and understaffed by the same remediation push."
 1:12 At Crow's office, the corkboard — every point from the season laid out. Crow lays Grum's record beside every existing pin.
 1:20 Fen and Oscar. Rue and Dax. And now, for the first time, Grum's permit and Nadia's reroute, and Ember's dismissed pattern, and Watts's load call, and Asha's thinned coverage.
-1:28 All of it, side by side with the one document that explains why they all happened the same year. This is it. This is the whole thing.
+1:28 All of it, side by side with the one document that explains why they all happened the same year.
 1:36 Crow's paw moves one last time. The final string, drawn — eight points, fully connected, one shape.
 1:44 He steps back. Doesn't explain it. Just looks at the whole thing for a long moment.
 1:52 At Elspeth's office, later that day, Crow delivers the formal findings. She reads the connected record in silence. Doesn't celebrate. Just nods — the same nod she once gave someone who tried.
 2:00 "Then the city answers for it. Properly, this time. Not a notice. Oversight," she says, quiet.
-2:08 Rapid, warm cuts across every Season 2 location. Nobody got a speech. Nobody needed one. They just went back to work, a little more known than before.
+2:08 Rapid, warm cuts across every corner of the city. Nobody got a speech. Nobody needed one. They just went back to work, a little more known than before.
 2:16 Nadia, alone at the Junction after hours, dances a small route for herself. Easier this time.
 2:24 The Water Station: Fen's old reply letter, still pinned where she can see it. A new visitor actually asks before walking to the counter.
 2:32 The Archive: Grum opens the "MISCELLANEOUS — PENDING NAME" drawer one more time — and this time, writes an actual label on it. "THINGS THAT MATTER LATER." He nods, satisfied, and files it under exactly that.
@@ -94,16 +96,16 @@ Alternates: Grum holding the record, same posture as EP01 ("SAME POSTURE. DIFFER
 2:56 The Grid: Watts, two logbooks open, both getting used. The Harbor: Sable, still watching water that looks ordinary. Calmer. Still doesn't know why.
 3:04 The Watch: Asha's network handling the board without her hovering.
 3:12 A city map — Priya's full season of routes traced as one continuous, unbroken line connecting every location just shown.
-3:20 The line touches every department. Every character. One route, one season, one city. She was in every one of those scenes. We just weren't always looking at her.
+3:20 The line touches every department. Everyone. One route, one whole city. She was there for all of it. Nobody was always looking at her.
 3:28 At Crow's office, evening. He closes his second notebook — the one that began with a sentence he already knew. Sets it aside. Pulls a third, heavier than the last two combined.
-3:36 He writes one line. Not a statement this time. The camera doesn't get close enough to read it — except for us.
-3:44 Visible only to the audience: a single line ending in a question mark. He's never opened a notebook with a question before.
-3:52 The widest shot of the season — every Season 2 location visible at once, city-scale, evening light settling over all of it simultaneously.
-4:00 Who keeps a city alive? Everyone who ever answered when it needed them. Not because they were asked. Because somebody had to, and it might as well be somebody who noticed.
+3:36 He writes one line. Not a statement this time. The camera doesn't get close enough to read it.
+3:44 Close on the page: a single line ending in a question mark. He's never opened a notebook with a question before.
+3:52 The widest shot yet — every location visible at once, city-scale, evening light settling over all of it simultaneously.
+4:00 Nobody was asked to notice. They did anyway.
 4:08 Priya's route — the same line from the map — is now visible moving through the live shot, threading between every location in one continuous pass.
 4:16 At Central Junction, evening, Priya finally lands after her full circuit. No dialogue needed. She's simply, finally, still. Home base.
 4:24 A wide, final establishing shot of Animopolis at night, lights coming on across every district. The corridor was still there. It always would be.
-4:32 What changed was who was watching it now — and how many more of them there were than anyone had counted. At the Archive, late, behind a stack of older files, a folder marked with a city name that isn't Animopolis. Season 3 starts somewhere in that folder.
+4:32 What changed was who was watching it now — and how many more of them there were than anyone had counted. At the Archive, late, behind a stack of older files, a folder marked with a city name that isn't Animopolis.
 ```
 
 ---

@@ -1,61 +1,77 @@
 ══════════════════════════════════════════
 PIPELINE 3 — PUBLISHING
 Episode: Why Unfinished Things Won't Leave You Alone | S01E04
-(Refreshed 2026-07-14 — scene list and chapters updated for the 800-850 word
-runtime expansion pass; titles/thumbnails/SEO/engagement/short-form unchanged)
+(Re-synced 2026-07-20 — Stage 1 timestamps rebuilt against the actual
+narrator.txt timing at this show's measured ~130 wpm pace; the 2026-07-14
+runtime-expansion pass re-broke the scene count correctly but never
+re-derived the clock times, leaving a growing lag that reached ~45-50s by
+the "What It Means" section. No ordering bug found — only timing drift.
+Titles/thumbnails/SEO/engagement/short-form unchanged.)
 ══════════════════════════════════════════
 
-▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (updated)
+▶ STAGE 1 — VISUAL DIRECTOR: PRODUCTION GUIDE (re-synced)
 
 SCENE 01 | 0:00 — Structure marker card (Template): "Decoded Human / S01E04 / The Mystery" | 8s | Easy | Cold open template
 CAMERA: Static | TRANSITION: Cut → Scene 02
 
-SCENE 02 | 0:15 — Higgsfield generation: a half-written report open on a laptop screen, dim room, dinner table visible in soft background blur | 15s | Easy | Anchor asset, reused at Scene 13
+SCENE 02 | 0:15 — Higgsfield generation: a half-written report open on a laptop screen, dim room, dinner table visible in soft background blur | 16s | Easy | Anchor asset, reused at Scene 13 — lands on the opening line and holds through "interrupting dinner"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — On-screen data graphic: two lists, "finished" and "unfinished," the unfinished list glowing | 15s | Easy | None
+SCENE 03 | 0:31 — On-screen data graphic: two lists, "finished" and "unfinished," the unfinished list glowing | 16s | Easy | None — lands on "it doesn't feel like procrastination guilt... something unfinished, quietly waiting"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 0:55 — On-screen data graphic: same list graphic, the glow now flickering/unstable | 10s | Easy | Reused/modified from Scene 03
+SCENE 04 | 0:47 — On-screen data graphic: same list graphic, the glow now flickering/unstable | 23s | Easy | Reused/modified from Scene 03 — lands on "you may have heard of the Zeigarnik effect," the flicker foreshadowing the "shakier than its reputation" reveal
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:20 — Stock or archival footage (NOT Higgsfield-generated): 1920s-style European psychology laboratory setting | SOURCE SUGGESTION: search public-domain/stock archives for generic 1920s laboratory or academic archival footage — do not generate a photorealistic "photo" of Bluma Zeigarnik herself, since she's a real historical figure | 15s | N/A (sourced, not generated) | None
+SCENE 05 | 1:10 — Stock or archival footage (NOT Higgsfield-generated): 1920s-style European psychology laboratory setting | SOURCE SUGGESTION: search public-domain/stock archives for generic 1920s laboratory or academic archival footage — do not generate a photorealistic "photo" of Bluma Zeigarnik herself, since she's a real historical figure | 16s | N/A (sourced, not generated) | None — lands on "In 1927, psychologist Bluma Zeigarnik ran a study..."
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:55 — Same sourced archival footage from Scene 05, with a digital glitch/degradation effect added in post | ON-SCREEN TEXT: "Later replications: inconsistent" | 15s | Easy (post-effect on real footage) | Reused from Scene 05
+SCENE 06 | 1:26 — Same sourced archival footage from Scene 05, with a digital glitch/degradation effect added in post | ON-SCREEN TEXT: "Later replications: inconsistent" | 47s | Easy (post-effect on real footage) | Reused from Scene 05 — now lands on "except later attempts to replicate it found the effect was inconsistent" instead of arriving well after it, and holds through the "famous-but-fragile" verdict
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:40 — On-screen data graphic: an "open loop" icon with a small recurring ping | Citation: "Masicampo & Baumeister, c. 2011" | 20s | Easy | Citation card template
+SCENE 07 | 2:13 — On-screen data graphic: an "open loop" icon with a small recurring ping | Citation: "Masicampo & Baumeister, c. 2011" | 24s | Easy | Citation card template — lands on "a more recent and better-supported line of research shifts the claim... unfinished goals generate intrusive thoughts"
 CAMERA: Static, looping ping animation | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:15 — NEW: On-screen data graphic — a simple two-panel study diagram, "wrote a plan" vs. "no plan," measuring mind-wandering during an unrelated reading task | Citation: "Masicampo & Baumeister, c. 2011" | 20s | Easy | Citation card template
+SCENE 08 | 2:37 — NEW: On-screen data graphic — a simple two-panel study diagram, "wrote a plan" vs. "no plan," measuring mind-wandering during an unrelated reading task | Citation: "Masicampo & Baumeister, c. 2011" | 33s | Easy | Citation card template — lands on "participants were asked to list an important unfinished goal... write a specific plan"
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:55 — On-screen data graphic: the open-loop icon closes the moment a specific plan appears, task itself still unfinished | ON-SCREEN TEXT: "Finishing isn't what turns off the ping. A specific plan is." | 18s | Easy | Reused/modified from Scene 07
+SCENE 09 | 3:10 — On-screen data graphic: the open-loop icon closes the moment a specific plan appears, task itself still unfinished | ON-SCREEN TEXT: "Finishing isn't what turns off the ping. A specific plan is." | 19s | Easy | Reused/modified from Scene 07 — lands on "here's the finding that actually matters... the plan itself is enough to quiet the ping"
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:25 — Higgsfield generation: quick sequence — an abandoned online cart, a bookmark stuck in a book, an unanswered text thread, a paused show on a screen | 18s | Easy | None
+SCENE 10 | 3:29 — Higgsfield generation: quick sequence — an abandoned online cart, a bookmark stuck in a book, an unanswered text thread, a paused show on a screen | 23s | Easy | None — lands on "once you know to look for it, the pattern shows up everywhere"
 CAMERA: Slow push on each | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 4:50 — NEW: Higgsfield generation: a dim bedroom ceiling, quiet, still, muted grade | 15s | Easy | None
+SCENE 11 | 3:52 — NEW: Higgsfield generation: a dim bedroom ceiling, quiet, still, muted grade | 34s | Easy | None — lands on "why unfinished tasks feel especially loud right before bed"
 CAMERA: Static | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 5:20 — On-screen data graphic: a simple inbox/tray icon, tasks flowing into it and being marked "captured" | 15s | Easy | None
+SCENE 12 | 4:26 — On-screen data graphic: a simple inbox/tray icon, tasks flowing into it and being marked "captured" | 29s | Easy | None — lands on the "Getting Things Done" / David Allen reference
 CAMERA: Static | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 5:40 — Higgsfield generation: same half-written report shot as Scene 02, unchanged | 15s | Easy | Reused directly from Scene 02
+SCENE 13 | 4:55 — Higgsfield generation: same half-written report shot as Scene 02, unchanged | 29s | Easy | Reused directly from Scene 02 — now lands on the actual "What It Means" pivot, "so the report isn't interrupting your dinner because your brain has locked onto it with sharper memory," instead of arriving 45s late
 CAMERA: Static | TRANSITION: Cut → Scene 14
 
-SCENE 14 | 6:15 — Higgsfield generation: a hand writing a specific time and place on a sticky note: "Report — tomorrow, 9am, at my desk" | 20s | Easy | None
+SCENE 14 | 5:24 — Higgsfield generation: a hand writing a specific time and place on a sticky note: "Report — tomorrow, 9am, at my desk" | 69s | Easy | None — lands on "next time something unfinished keeps interrupting you," holds through the sticky-note quote and the closing lines to sign-off
 CAMERA: Close, static | TRANSITION: Cut → Scene 15
 
-SCENE 15 | 7:00 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template
+SCENE 15 | 6:33 — Structure marker card (Template): sign-off card | 10s | Easy | Permanent sign-off template — now starts right as the narrator finishes speaking (818 words at ~130 wpm ≈ 6:33 of VO) instead of ~27s after
 CAMERA: Static | TRANSITION: Fade to black
 
-Changes from the original cut: added Scenes 08 and 11 (the plan-vs-no-plan
-study diagram and the bedroom/night beat) to cover the new content from the
-runtime expansion pass. The stock/archival ethics note from the original cut
-still applies at Scenes 05-06. No Hard-rated scenes.
+Changes from the previous cut: every Stage 1 timestamp was rebuilt from an
+actual word-index/wpm map of narrator.txt (818 words at ~130 wpm ≈ 6:33 of
+VO), not estimated. The 2026-07-14 pass added the right new scenes (08 and
+11, for the plan-vs-no-plan study diagram and the bedroom/night beat) but
+never re-derived the clock times, producing a lag that grew from ~15-20s
+early in the episode to 45-50s by the back half — e.g. the archival
+"1920s laboratory" footage (old Scene 05) was landing 10s after Zeigarnik's
+1927 study is named, and the half-written-report callback (old Scene 13)
+was arriving 45s after the actual "What It Means" pivot line, leaving the
+inbox/"captured" graphic and bedroom beat bleeding into the wrong section.
+No content-order bug was found this pass — every scene's underlying content
+was already sequenced correctly relative to the script. Total runtime is now
+~6:43 (was ~7:10, with ~27s of dead air past the end of the VO). No
+narration, citation, or evidence content changed. The stock/archival ethics
+note from the original cut still applies at Scenes 05-06. No Hard-rated
+scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -133,12 +149,12 @@ SEO PACKAGE
   psychology myths, behavioral science, procrastination psychology, planning
   psychology, mental health psychology, psychology explained
 
-  CHAPTERS (updated for new timestamps):
+  CHAPTERS (re-synced to actual narration timing):
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:20 — What Research Actually Found
-  5:40 — What It Means
-  6:15 — One Actionable Insight
+  0:47 — What Everyone Believes
+  1:10 — What Research Actually Found
+  4:55 — What It Means
+  5:24 — One Actionable Insight
 
 ENGAGEMENT PACKAGE
   PINNED COMMENT: "Had you heard of the Zeigarnik effect before this? Did you
