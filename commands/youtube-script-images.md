@@ -206,13 +206,21 @@ IMAGE: [visual description of the scene] | TEXT: [text overlay to display] | EMO
 
 When a thumbnail block is present:
 
-1. Generate **one additional image** for the thumbnail — separate from the 72 timestamp images.
-2. Use the same MS Paint stick-figure style as every other image in the series.
+1. Generate **one additional image** for the thumbnail — separate from the timestamp images.
+2. **The thumbnail uses an upgraded style, distinct from the plain-white per-timestamp images** (established 2026-07-23, applies to every show using this command — Decoded Human and Animal Professions alike):
+   - Cream/off-white background (not pure white)
+   - Extra-thick, bold black outlines (bolder than the body images' outlines)
+   - Soft drop shadows beneath characters and objects
+   - Bold, large hand-lettered impact-style text (not thin handwriting)
+   - Confident flat color accents — one clear accent color used deliberately, not sparingly
+   - Still no 3D rendering, no photorealism, no glossy shading beyond flat color fills
+   - Generate at `resolution: "2k"` and `quality: "high"` explicitly — the model defaults to 1k/low if these are left unset
+   - Characters keep their established descriptors (from the character bible, or the episode's own consistent fallback description) — only the background, outline weight, shadows, and lettering change, not who's in the scene
 3. Compose the image to emphasise the **EMOTION** field — this is the most important signal.
-4. Include the **TEXT** as large handwritten-style text directly in the image. It should be prominent, readable, and feel like it belongs in the drawing (not a professional overlay).
+4. Include the **TEXT** as large, bold, hand-lettered capital-letter text directly in the image. It should be prominent, readable, and feel like it belongs in the drawing (not a professional overlay).
 5. The **IMAGE** field describes the scene — use it as the visual basis, embedding any relevant character descriptors from the character bible.
 6. Save the thumbnail as `thumbnail.png` in the same folder as all the other images.
-7. Do NOT count the thumbnail as a timestamp image. It is a bonus image generated after all 72 timestamp images are complete.
+7. Do NOT count the thumbnail as a timestamp image. It is a bonus image generated after all timestamp images are complete.
 
 Add `✅ Thumbnail image generated and saved as thumbnail.png` to the final checklist if a thumbnail was requested.
 

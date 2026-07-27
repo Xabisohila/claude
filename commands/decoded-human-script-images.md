@@ -1,30 +1,50 @@
-# Decoded Human — Visual Production Guide → Generated Assets
+# Decoded Human — Timestamped Narration / Visual Production Guide → Generated Assets
 
-You are going to generate the visual assets for a Decoded Human episode from its **Visual Production Guide** (the output of the Visual Director role / Pipeline 3 Stage 1 in `decoded-human-studio`).
+You are going to generate the visual assets for a Decoded Human episode, one image per **timestamp**, not one per scene number.
 
-Unlike a raw narration script, the Visual Production Guide has already done the creative interpretation — it gives you, per scene: Visual Type, Generation Prompt or Source Suggestion, On-Screen Text, Duration, Camera Movement, Transitions, Difficulty Rating, and Asset Reuse notes. Your job here is **execution**, not reinterpretation: generate exactly what each scene block specifies, using the right mode and the right tool for its Visual Type. Do not invent new visual ideas not already in the guide — if a scene block is unclear or missing a field, ask rather than improvise.
+Input comes in one of two forms:
 
-Generate using **Higgsfield** (via the `higgsfield-generate` skill / `generate_image` / `generate_video` tools) — never a cartoon-image model, and never in the Animal Professions MS-Paint stick-figure style. If you're unsure which Higgsfield model fits a given scene, call `models_explore(action:'recommend')` before generating.
+1. **Timestamped narration** (the normal case — e.g. pasted directly from `narrator.txt`, one line per timestamp like `1:22 Stress peaked not during the certain shock...`). This is now the primary input format. There is no separate creative-interpretation pass to wait for — each timestamped line IS a scene, and you generate its image directly from that line's content.
+2. **A Visual Production Guide** (Pipeline 3 Stage 1 output, with explicit Visual Type/Generation Prompt/Duration/Citation fields per scene) — still supported when it's what's pasted. If a Guide is present, its per-scene fields take priority over inferring a scene from narration text.
+
+Every generated asset is named by its **timestamp**, not a sequential scene number — see File Naming below.
+
+Generate using **Higgsfield** (the `higgsfield` CLI, or `generate_image` / `generate_video` tools if available) — never a cartoon-image model at the tool level; see the Style rules in each Mode for the actual locked visual style. If you're unsure which Higgsfield model fits a given beat, check `higgsfield model list --image` or ask.
+
+---
+
+# Working From Timestamped Narration (default case)
+
+When the input is timestamped narration rather than a formal Guide, build the scene list yourself, directly from the timestamps already on each line:
+
+1. **One scene per timestamped line** (or a short run of adjacent lines that clearly form a single beat — e.g. "Not happiness — relief." immediately following "people often describe relief..." can share one image if splitting them would produce near-duplicate visuals). Default to one-per-line; only merge when two consecutive lines are clearly the same beat.
+2. **Scene start = the line's own timestamp.** Scene duration = next scene's start time minus this one's start time (last narration scene runs until the final line's timestamp plus a short buffer for the sign-off card).
+3. **Infer the Visual Mode from the line's content** (see Modes below for style rules):
+   - Line names a specific study, researcher, or year ("In a 2016 study...", "Bartlett, 1932", "Loftus & Palmer, 1974") → **Mode 2, citation card**, citation = the named source.
+   - Line is a plain narrative/mechanism/scenario beat → **Mode 1, cinematic generation**.
+   - No line in typical timestamped narration corresponds to Mode 3 — those three identity cards aren't spoken, they're structural, and none of them get a timestamp-based filename (see File Naming below — this avoids collisions with the content timestamp they sit next to). Add them yourself: a cold-open card at the very start, a structure-marker card at the point the script pivots from "what everyone believes" into evidence/mechanism (usually the first study/citation beat), and a sign-off card right after the final narration line ends.
+   - **Never invent an offset.** Use each line's timestamp exactly as printed in the input — do not add seconds to account for a title card, a pause, or anything else not in the source. The output filenames must be directly diffable against the input script's own timestamps.
+4. **Reuse assets across beats the way you would across scenes**: if the same scenario recurs (a phone screen checked repeatedly, a notepad written on twice), generate the anchor once and reuse/modify it for later timestamps that return to it, exactly as the Consistency rules below describe.
+5. **Do not invent plot beats the narration doesn't contain** — you're choosing a visual for what's already said, not adding new claims or examples.
 
 ---
 
 # The Three Visual Modes
 
-Every scene block's **Visual Type** field puts it into exactly one of these three modes. Handle each differently — do not default to one style for everything.
+Every scene's **Visual Mode** — whether given explicitly by a Guide or inferred per the section above — puts it into exactly one of these three modes. Handle each differently — do not default to one style for everything.
 
 ## Mode 1 — Cinematic Generation (Visual Type: "Higgsfield AI generation")
 
 For scenes illustrating a mechanism, a scenario, or an abstract idea (not a real named event).
 
 **Style:**
-- Calm, intelligent, cinematic, evidence-based — matches the channel's tone exactly
-- Muted, desaturated color grading. Real-world documentary photography feel, not stylized illustration
-- Naturalistic lighting — soft, motivated light sources, no dramatic or theatrical lighting used to manufacture urgency the evidence doesn't support
-- Wide or medium shots that give the subject room to breathe; avoid busy or cluttered frames
-- Human subjects (if any) are anonymous/representative — no identifiable real people, no celebrity likeness, no named individuals unless explicitly authorized by the scene block
+- This channel's actual locked visual style is the same MS-Paint stick-figure doodle look used across the whole studio (white background, thick uneven black outlines, wobbly hand-drawn lines, minimal scenery, amateur intentionally-simple art, flat colors only where helpful) — set deliberately on S01E01 and confirmed since, overriding any more "cinematic documentary photography" description that may appear elsewhere.
+- Calm, intelligent, evidence-based mood — matches the channel's tone even within the doodle style
+- Wide or medium framing that gives the subject room to breathe; avoid busy or cluttered frames
+- Human subjects (if any) are anonymous stick figures — no identifiable real people, no celebrity likeness, no named individuals unless explicitly authorized
 
 **Do NOT use:**
-- Cartoon, anime, Disney, or stick-figure styles
+- Photorealistic or cinematic-documentary rendering, 3D rendering, polished illustration, or professional vector art
 - Glossy stock-photo energy (fake-looking smiles, generic "corporate happy" poses)
 - Hyper-dramatic or thriller-movie lighting that oversells the claim
 - Any photorealistic depiction of a real, named individual (see Decoded Files rule below)
@@ -34,14 +54,12 @@ For scenes illustrating a mechanism, a scenario, or an abstract idea (not a real
 For citation tags, stat callouts, and quote cards — the moments the script names a specific study or number on screen.
 
 **Style:**
-- Clean, minimal, typographic — not a photo, not a cinematic scene
+- Same MS-Paint doodle style as Mode 1, but laid out like a citation card: one simple hand-drawn diagram/icon plus a small handwritten-style source line underneath (e.g. "Milgram, 1963")
 - One claim or stat per card. Never combine multiple citations on one card
-- Consistent template: same font, same color palette, same layout position across the entire episode and ideally across the channel
-- Source line always present under the claim, smaller type (e.g. "Milgram, 1963")
-- Muted background matching the channel's cinematic grade — no bright/saturated backgrounds
+- Consistent template: same doodle conventions, same caption placement, across the entire episode and ideally across the channel
+- Muted/plain background (white, matching every other asset) — no bright/saturated backgrounds
 
 **Do NOT use:**
-- Handwritten-style text (this isn't the MS-Paint doodle style — it should read as a produced documentary graphic)
 - More than one stat/claim per card
 - Any styling that makes an uncertain or contested finding look more authoritative than the script indicates
 
@@ -51,8 +69,8 @@ The three recurring identity assets: **cold open card**, **structure marker card
 
 **Handling — MANDATORY FIRST STEP:**
 Before generating any template card, check the studio's shared assets location (`skills/decoded-human-studio/Assets/` — create it if it doesn't exist) for existing `cold-open-card.png`, `structure-marker-card.png`, and `sign-off-card.png`.
-- If they exist: **reuse them directly, do not regenerate.** Copy/reference the existing file for this episode.
-- If they don't exist yet (first episode ever produced): generate all three now, in a style consistent with Mode 1 and Mode 2's shared visual grade, and save them to that shared Assets folder as the permanent templates for every future episode.
+- If they exist: **reuse them directly, do not regenerate** — except the cold-open card, which is regenerated per episode since it bakes in that episode's title text; copy the structure-marker and sign-off cards as-is.
+- If they don't exist yet (first episode ever produced): generate all three now, in the Mode 1/2 doodle style, and save them to that shared Assets folder as the permanent templates for every future episode.
 
 Never let these three drift in style between episodes — that would break the entire point of a recurring visual identity.
 
@@ -88,32 +106,36 @@ Every generated image/video must:
 
 # Generation Instructions
 
-1. Read the entire Visual Production Guide before generating anything.
-2. Check `skills/decoded-human-studio/Assets/` for existing template cards before generating Mode 3 assets.
-3. For each scene block, identify its Visual Type and route it to the correct mode above.
-4. Mode 1 and Mode 2 scenes: generate via Higgsfield, using the scene's Generation Prompt as the basis — do not invent details the prompt doesn't call for.
-5. Mode 3 scenes: reuse existing template assets, or generate once and save permanently if none exist yet.
-6. Stock/archival scenes: do not generate — output the search brief instead.
-7. Never generate a photorealistic depiction of a real, named individual or a fabricated "recreation" of a real historical event — flag to the Showrunner and default to a stock/archival suggestion instead.
-8. Keep every image/video consistent with the episode's established color grade and mood once the first few scenes set it.
-9. Do not skip scene blocks. Do not add scenes that aren't in the Visual Production Guide.
+1. Read the entire input before generating anything — the full timestamped narration (or Guide) end to end.
+2. If working from timestamped narration, build the scene list per the "Working From Timestamped Narration" section above: one scene per timestamp, mode inferred per line, template cards added at the right points.
+3. Check `skills/decoded-human-studio/Assets/` for existing template cards before generating Mode 3 assets.
+4. For each scene, identify its Visual Mode and route it to the correct Mode above.
+5. Mode 1 and Mode 2 scenes: generate via Higgsfield. If a Guide gives an explicit Generation Prompt, use it as the basis and don't invent details it doesn't call for. If inferring from raw narration, write a prompt that depicts exactly what that line describes — no more, no less.
+6. Mode 3 scenes: reuse existing template assets (except the per-episode cold-open card, which regenerates), or generate once and save permanently if none exist yet.
+7. Stock/archival scenes: do not generate — output the search brief instead.
+8. Never generate a photorealistic depiction of a real, named individual or a fabricated "recreation" of a real historical event — flag to the Showrunner and default to a stock/archival suggestion instead.
+9. Keep every image/video consistent with the episode's established color grade and mood once the first few scenes set it.
+10. Do not skip any timestamp/scene. Do not add scenes/timestamps that aren't in the input.
 
 ---
 
 # File Naming & Save Requirements
 
-- Name every generated asset using its **Scene Number**, matching the Visual Production Guide (not raw timestamps, since Decoded Human scenes aren't fixed to an ~8-second cadence).
-- Format: `scene-[##].png` or `scene-[##].mp4` (video, if the scene calls for motion).
-- Template cards save permanently to `skills/decoded-human-studio/Assets/`: `cold-open-card.png`, `structure-marker-card.png`, `sign-off-card.png`.
-- Data graphic cards: `scene-[##]-citation.png`.
-- Stock/archival scenes: no file generated — log the search brief in the output instead, named against its scene number for the editor to match up.
+Same convention as `/youtube-script-images` — name every generated asset using its **timestamp exactly as printed in the input**, not a sequential scene number, and never with an invented offset.
+
+- Format: `M-SS.png` — minutes and seconds joined with a hyphen, seconds zero-padded to two digits, minutes not zero-padded. `0:00` → `0-00.png`, `1:22` → `1-22.png`, `6:23` → `6-23.png`. This must exactly match the timestamp printed on that line in the input — if you can't find that number in the source, you've made it up.
+- Video: same pattern with `.mp4` — `2-49.mp4`.
+- Data graphic cards: `M-SS-citation.png`.
+- The three Mode 3 template cards (cold-open, structure-marker, sign-off) are the one exception to timestamp naming, since they're structural, not spoken, and giving them a timestamp would collide with the content timestamp they sit next to. Use their descriptive names instead, everywhere: `cold-open-card.png`, `structure-marker-card.png`, `sign-off-card.png` — both in the shared `skills/decoded-human-studio/Assets/` location and, for the per-episode-regenerated cold-open card, in that episode's own Images folder.
+- Stock/archival scenes: no file generated — log the search brief in the output instead, keyed to its timestamp for the editor to match up.
 
 Examples:
-- `scene-01.png`
-- `scene-02-citation.png`
-- `scene-07.mp4`
+- `0-00.png`
+- `1-26-citation.png`
+- `2-49.mp4`
+- `cold-open-card.png` (episode-local copy, no timestamp)
 
-Do NOT use generic filenames like `image1.png` or `output.png`.
+Do NOT use generic filenames like `image1.png` or `output.png`, do not fall back to sequential scene numbers, and do not shift any timestamp to account for a title card or pre-roll — if the source doesn't print that number, don't invent it.
 
 ---
 
@@ -121,19 +143,28 @@ Do NOT use generic filenames like `image1.png` or `output.png`.
 
 Before finishing, verify:
 
-✅ Every scene block has exactly one generated asset or one stock/archival search brief — none skipped.
-✅ Every Mode 1 scene matches the cinematic, calm, evidence-based style — no cartoon or stick-figure elements.
-✅ Every Mode 2 citation card uses the shared clean typographic template, one claim per card, source line included.
-✅ All three Mode 3 template cards are either reused from `Assets/` or newly created and saved there for future reuse.
+✅ Every timestamp/scene has exactly one generated asset or one stock/archival search brief — none skipped.
+✅ Every Mode 1 scene matches the doodle style consistently — no photorealistic or cinematic-documentary rendering.
+✅ Every Mode 2 citation card uses the shared template, one claim per card, source line included.
+✅ All three Mode 3 template cards are either reused from `Assets/` or newly created and saved there for future reuse (cold-open card regenerated per episode).
 ✅ No real named individual or real historical event was photorealistically generated instead of sourced from archival footage.
 ✅ No visual overstates the certainty of a contested or single-study claim.
-✅ Every asset is 16:9 (or the specified vertical variant) and uses consistent color grading across the episode.
-✅ Every file is named by Scene Number, not a generic name.
+✅ Every asset is 16:9 (or the specified vertical variant) and uses consistent style across the episode.
+✅ Every file is named by timestamp (`M-SS.png`, matching the `/youtube-script-images` convention), not a generic name or sequential scene number.
 ✅ All assets saved/downloaded locally.
 
 ---
 
 # Thumbnail
+
+Thumbnails use a **different, more polished style than every other asset in this command** — set 2026-07-23 from a reference channel ("Zenn") the user pointed to directly. This style applies ONLY to `thumbnail.png`; every Mode 1/2/3 in-episode asset (scenes, citation cards, template cards) still uses the wobbly MS-Paint doodle style described earlier in this file. Do not let the two bleed into each other in either direction.
+
+**Thumbnail style ("Zenn" reference):**
+- Background: pale cream/off-white (not stark white, not saturated) — occasionally a soft flat-color wash (e.g. warm tan/orange) when the concept calls for a scene/setting rather than a plain backdrop
+- Headline text: large, bold, black, thick brush/marker hand-lettering — NOT thin scrawly handwriting. ALL CAPS. Spans most of the frame width, positioned across the top. Reads like a confident poster headline, often phrased as a question ("WHO ARE YOU?", "ARE WE ALIENS?") or a short punchy claim
+- Subject: a stick figure with a proportionally large round/circular head, simple small dot or oval eyes, a plain worried/neutral/curious expression, thin clean black-outline body and limbs — drawn NEATLY and deliberately, confident even line weight, NOT wobbly or amateur-messy the way in-episode scenes are
+- One small flat-color accent prop or detail relevant to the hook (e.g. a pacifier, a directional arrow, a row of flat-colored animals) placed near the figure for visual interest — flat saturated color, clean outline, no gradients or shading
+- High contrast, big bold graphic composition, optimized to read clearly at small thumbnail size — more like a confident simple cartoon/poster than a doodle
 
 If the input includes a thumbnail concept (from the YouTube Strategist's top pick), it will appear as:
 
@@ -142,9 +173,9 @@ IMAGE: [visual description] | TEXT: [text overlay] | EMOTION: [mood/tone]
 ```
 
 When present:
-1. Generate **one additional image** for the thumbnail, separate from the scene assets — via Higgsfield, in the Mode 1 cinematic style (never Mode 2's minimal-typographic style; a thumbnail needs to stop the scroll, not read like a citation card).
+1. Generate **one additional image** for the thumbnail, separate from the scene assets — via Higgsfield, in the Zenn-reference style above (not the in-episode MS-Paint doodle style, and not a minimal citation-card layout either).
 2. Compose to foreground the **EMOTION** field.
-3. Include the **TEXT** as a clean, bold, produced-looking overlay (not handwritten) — legible at small size.
+3. Include the **TEXT** as the bold black marker-style ALL-CAPS headline across the top, per the style above — legible at small size.
 4. Never let the thumbnail overclaim past what the episode's evidence supports.
 5. Save as `thumbnail.png`.
 6. Add `✅ Thumbnail generated and saved as thumbnail.png` to the final checklist if requested.
@@ -153,6 +184,6 @@ When present:
 
 # Input
 
-Paste the Visual Production Guide (from `/decoded-human-studio publish`, Stage 1) below, followed by the thumbnail concept block if one exists.
+Paste timestamped narration (e.g. from `narrator.txt`) — or a Visual Production Guide if one exists — below, followed by the thumbnail concept block if one exists.
 
 $ARGUMENTS
