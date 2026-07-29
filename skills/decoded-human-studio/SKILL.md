@@ -210,6 +210,8 @@ Before writing, read and follow:
 
 Standard episodes target **800–850 words of narration** — confirmed against this channel's actual ElevenLabs test renders at the narrator's measured ~130 wpm pace, this lands at roughly 6–6.5 minutes. This word count is the binding target for first drafts, not a range to hit only after a revision pass — write to it directly. Decoded Files episodes are the marquee long-form exception at 20–30 minutes (word count target not yet calibrated against a test render; extrapolate from the ~130 wpm pace once one exists).
 
+**The standing narrator voice is unchanged** — the ~130 wpm figure above still holds for the show's normal voice. Do not assume this pace applies universally, though: **any time an episode is voiced with a substitute or one-off voice** (e.g. the standing voice being unavailable), measure that recording's actual wpm rather than trusting the 130 wpm estimate, and treat the corrected pace as scoped to that specific episode only — not a change to this baseline. S01E10 is the current example: voiced with a one-off substitute ("Grandpa Spuds Oxley," 2026-07-28) that measured ~121 wpm on the real recording (806 words in 6:38.8), noticeably slower than the standard 130 wpm — logged in that episode's own Voice/Images notes, not here.
+
 ---
 
 ### Timestamp Layer Requirements

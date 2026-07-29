@@ -1,0 +1,46 @@
+[Re-synced against the actual recorded audio: "hf_20260729_060656_2d519f79-e214-407e-922f-0b52cc32ffe9.mp3" (5:07.85, 824 words, ~160.6 wpm measured — a one-off/current voice, not yet confirmed as the standing baseline; see SKILL.md note). Timestamps below are derived from real silence-gap detection in the audio (see skills/decoded-human-studio/scripts/audio_resync.py), matched against the pre-VO narrator.txt line order — 43 of 44 lines matched a detected pause within 4s tolerance, 1 fallback to the scaled estimate. Rounded to whole seconds.]
+
+0:00 Try it right now.
+0:02 Run your own fingers along the bottom of your foot, or under your arm, the exact same way a friend would.
+0:09 It doesn't work.
+0:10 Nothing happens.
+0:12 Hand someone else the job, same spot, same motion, and you're laughing in two seconds, maybe pulling away before they even finish.
+0:20 Same nerve endings.
+0:22 Same pressure.
+0:23 Same skin.
+0:24 Only one version of it actually lands.
+0:27 The common explanation is that you just know it's coming, so there's no surprise left to react to — tickling is basically a surprise reflex, and you can't surprise yourself.
+0:36 That sounds reasonable, and it's the kind of answer most people settle for without ever testing it.
+0:44 It's also not what's actually happening in your brain.
+0:47 If it were only about surprise, you could get around it — schedule the tickle for a specific moment, look away, hold your hand still and let it happen to you on a timer, do anything to strip out the anticipation.
+1:00 People have tried versions of exactly this in careful lab conditions.
+1:04 It still barely works when you're the one doing the touching, no matter how you dress up the timing.
+1:13 Knowing versus not-knowing isn't the switch being flipped.
+1:14 In 1998, neuroscientists Sarah-Jayne Blakemore, Daniel Wolpert, and Chris Frith built a small robot arm specifically to answer this.
+1:23 It let them separate a person's own hand movement from the touch it produced, using a soft foam paddle on the palm.
+1:30 Move your hand, and the machine delivers matching touch with no delay — self-produced touch, felt noticeably weaker, barely ticklish at all.
+1:39 Add a short delay of a fraction of a second, or change the angle slightly, breaking the tight link between the movement and the sensation it causes, and the exact same touch, at the exact same location, suddenly feels much more intense — closer to how someone else's hand would feel.
+1:56 Your cerebellum builds a moment-to-moment prediction of exactly what sensation your own movement is about to cause — not a vague sense that something's coming, but a specific forecast of its timing, its location, its pressure.
+2:09 When the real sensation matches that forecast closely, your brain quietly cancels most of it before it reaches full conscious awareness.
+2:19 Break the match, even slightly, and the cancellation fails, and the sensation gets through at something closer to full strength.
+2:26 This same forward-model system is running constantly, for nearly everything you do, not just touch.
+2:32 It's a large part of why your own voice sounds so different, almost wrong, in a recording — you're used to hearing your predicted, partly-canceled version of it.
+2:41 It's why you don't flinch at the sound of your own footsteps or the brush of your own clothing all day, and why a world full of your own constant self-generated noise and motion doesn't overwhelm your senses the way an equivalent amount of unpredictable outside stimulation would.
+2:58 Tickling is just the one everyday place this usually-invisible cancellation becomes obvious enough to actually notice.
+3:05 This mechanism can also misfire, which is itself informative.
+3:10 Follow-up research found that some people with schizophrenia, particularly those experiencing delusions of control — the sense that their own actions are being driven by something outside themselves — show measurably weaker cancellation of self-produced touch, and some can partly tickle themselves as a result.
+3:27 Their brain's prediction of their own upcoming movements isn't lining up cleanly with the sensations that actually follow.
+3:34 That's not the main story here, but it's a useful clue: whatever normally cancels the tickle in the rest of us is a specific, breakable process, not just a fixed fact about touch.
+3:45 You can't tickle yourself because your brain is running a live, detailed prediction of every sensation your own body is about to cause itself, and quietly turning down anything that matches what it expected.
+4:00 The ticklish reaction was never really about touch, or even about surprise in the way people usually mean it — it's about mismatch specifically.
+4:06 Something landing on your skin that your brain's own forecast didn't already account for.
+4:14 Next time something startles a laugh out of you — a tap on the shoulder, an unexpected touch, even a joke landing somewhere you genuinely didn't see coming — notice that the surprise isn't incidental to the reaction.
+4:27 It is the reaction.
+4:28 Your brain has spent your entire life quietly predicting and canceling the sensations you cause yourself, so anything it didn't predict gets to come through at something close to full volume, unfiltered.
+4:40 The tickle was never really in the touch itself.
+4:43 It was in the gap between what your brain expected and what actually happened — which is also, worth noticing, exactly the same gap that makes a good joke land, or a plot twist actually surprise you, even once you already suspect something's coming.
+5:00 Same hand.
+5:01 Same spot.
+5:03 Same motion.
+5:06 The only thing missing was the surprise.
+5:07 Once you see it, you'll notice it everywhere.

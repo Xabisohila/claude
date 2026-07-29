@@ -13,6 +13,21 @@ Generate using **Higgsfield** (the `higgsfield` CLI, or `generate_image` / `gene
 
 ---
 
+# Timestamp Trustworthiness (check before generating anything)
+
+Every timestamp printed in a `narrator.txt` is a **pre-recording estimate**, paced at whatever wpm figure was current in `skills/decoded-human-studio/SKILL.md` when the script was written — it is not measured from real audio. That estimate is only as good as the wpm constant it's based on, and that constant is tied to a specific narrator voice. If the voice has changed since the estimate was made, every timestamp in the file drifts, and every image this command generates gets named for the wrong moment in the real recording.
+
+Before generating from timestamped narration:
+1. Check whether the input timestamps have already been re-synced against the actual recorded voiceover for the voice currently in use (a re-synced Publishing Package or narrator.txt will say so explicitly). If yes, proceed normally.
+2. If not, and the actual recording (mp3) is available, re-sync first — do not generate images against a pre-VO estimate. A lightweight way to do this without a paid transcription tool:
+   - Get the real total duration (e.g. Python's `soundfile`, which decodes mp3 directly, no ffmpeg needed) and compare it to the word-count/wpm estimate to sanity-check the drift.
+   - Run a silence-gap pass over the audio (frame-wise RMS, flag low-energy regions) to find real pause boundaries — there will usually be several times more detected pauses than narration lines (mid-sentence breath pauses too), so line boundaries need to be picked out of that candidate list in narration order, using the old estimate only as a rough locator, not ground truth.
+   - A reusable starting point for this is `skills/decoded-human-studio/scripts/audio_resync.py`.
+3. If no recording is available yet, generating from the pre-VO estimate is the only option — say so plainly in the output (don't imply the timestamps are measured when they aren't), and flag that images may need re-timestamping once the real VO exists.
+4. Never silently invent a correction factor — if you rescale anything, state the actual measured ratio you used and where it came from.
+
+---
+
 # Working From Timestamped Narration (default case)
 
 When the input is timestamped narration rather than a formal Guide, build the scene list yourself, directly from the timestamps already on each line:

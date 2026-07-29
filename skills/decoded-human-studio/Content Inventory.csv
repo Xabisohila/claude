@@ -9,10 +9,10 @@ ID,Series,Pillar,Mystery Hook,Core Insight,Status,Anchor,Research,Script,Voice,V
 008,Brain Bugs,Brain,Why You Talk Yourself Out of Good Decisions,"Too many options can shut down decision-making -- but only under specific conditions, not universally (choice overload)",Production,,2026-07-14,2026-07-14,,2026-07-14,2026-07-14,,,S01E08
 009,Brain Bugs,Brain,Your Brain's Favorite Shortcut Is Also Its Biggest Trap,Heuristics save energy but reliably produce predictable errors,Production,Yes,2026-07-14,2026-07-14,,2026-07-14,2026-07-14,,,S01E09
 010,Brain Bugs,Brain,Why Pain Feels Worse When You're Alone,Social presence measurably changes how the brain processes pain,Production,,2026-07-14,2026-07-14,,2026-07-14,2026-07-14,,,S01E10
-011,Brain Bugs,Brain,The Reason You Can't Tickle Yourself,Your brain cancels out sensations it predicts itself,Idea,,,,,,,,,S01E11
-012,Brain Bugs,Brain,Why Your Brain Rewrites Yesterday's Argument,Cognitive dissonance quietly edits memory to match your self-image,Idea,,,,,,,,,S01E12
-013,Brain Bugs,Brain,The Real Reason You Freeze Under Pressure,Stress narrows working memory exactly when you need it most,Idea,,,,,,,,,S01E13
-014,Brain Bugs,Brain,Why Boredom Is Your Brain Asking for Something,"Boredom is a signal for under-stimulation, not a flaw to suppress",Idea,,,,,,,,,S01E14
+011,Brain Bugs,Brain,The Reason You Can't Tickle Yourself,Your brain cancels out sensations it predicts itself,Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E11
+012,Brain Bugs,Brain,Why Your Brain Rewrites Yesterday's Argument,Cognitive dissonance quietly edits memory to match your self-image,Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E12
+013,Brain Bugs,Brain,The Real Reason You Freeze Under Pressure,Stress narrows working memory exactly when you need it most,Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E13
+014,Brain Bugs,Brain,Why Boredom Is Your Brain Asking for Something,"Boredom is a signal for under-stimulation, not a flaw to suppress",Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E14
 015,Human Experiments,Society,The Prison Experiment Everyone Misunderstands,Situations can override personal character faster than people expect,Idea,Yes,,,,,,,,S05E12
 016,Human Experiments,Society,The Shock Machine,Ordinary people will follow instructions past their own moral limits,Idea,Yes,,,,,,,,S05E13
 017,Human Experiments,Success,The Marshmallow Test Wasn't About Willpower,"Self-control results were largely explained by environment and trust, not character",Idea,,,,,,,,,S05E14
@@ -85,12 +85,12 @@ ID,Series,Pillar,Mystery Hook,Core Insight,Status,Anchor,Research,Script,Voice,V
 084,Invisible Persuasion,Society,Why Fear-Based Headlines Work Even When We Know Better,Threat-related information is processed faster than neutral information,Idea,,,,,,,,,S02E21
 085,Invisible Persuasion,Society,The Psychology Behind "As Seen On TV",Borrowed authority transfers credibility without evidence,Idea,,,,,,,,,S02E22
 086,Invisible Persuasion,Society,Why Gambling Apps Feel Like Games,Near-misses trigger reward-related brain activity almost like a win,Idea,,,,,,,,,S02E23
-087,The Habit Machine,Brain,Dopamine Is Controlling More Than You Think,"Dopamine drives the anticipation of reward, not the pleasure itself",Idea,Yes,,,,,,,,S01E15
-088,The Habit Machine,Brain,Why Bad Habits Are Easier to Build Than Good Ones,Immediate rewards outcompete delayed ones for behavior,Idea,,,,,,,,,S01E16
-089,The Habit Machine,Brain,The 2-Minute Trick That Rewires Behavior,Shrinking a habit's start size removes the friction that kills it,Idea,Yes,,,,,,,,S01E17
-090,The Habit Machine,Brain,Why Self-Control Feels Harder at Night,"Fatigue, accumulated demands, and motivation all compete to explain the decline -- the classic ""depletion"" theory alone doesn't hold up",Idea,,,,,,,,,S01E18
-091,The Habit Machine,Brain,The Real Reason New Year's Resolutions Fail by February,Identity-based goals outlast outcome-based ones,Idea,,,,,,,,,S01E19
-092,The Habit Machine,Brain,Why Your Environment Beats Your Discipline,Removing a cue works better than resisting it,Idea,,,,,,,,,S01E20
+087,The Habit Machine,Brain,Dopamine Is Controlling More Than You Think,"Dopamine drives the anticipation of reward, not the pleasure itself",Production,Yes,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E15
+088,The Habit Machine,Brain,Why Bad Habits Are Easier to Build Than Good Ones,Immediate rewards outcompete delayed ones for behavior,Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E16
+089,The Habit Machine,Brain,The 2-Minute Trick That Rewires Behavior,Shrinking a habit's start size removes the friction that kills it,Production,Yes,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E17
+090,The Habit Machine,Brain,Why Self-Control Feels Harder at Night,"Fatigue, accumulated demands, and motivation all compete to explain the decline -- the classic ""depletion"" theory alone doesn't hold up",Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E18
+091,The Habit Machine,Brain,The Real Reason New Year's Resolutions Fail by February,Identity-based goals outlast outcome-based ones,Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E19
+092,The Habit Machine,Brain,Why Your Environment Beats Your Discipline,Removing a cue works better than resisting it,Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E20
 093,The Habit Machine,Brain,The Habit Loop Hiding Behind Every Craving,Every habit runs on the same cue-routine-reward loop,Idea,,,,,,,,,S01E21
 094,The Habit Machine,Brain,Why Quitting Cold Turkey Rarely Works,Substituting a behavior succeeds more often than suppressing it,Idea,,,,,,,,,S01E22
 095,The Habit Machine,Brain,The Reason Small Wins Matter More Than Big Goals,Visible progress sustains motivation better than distant outcomes,Idea,,,,,,,,,S01E23

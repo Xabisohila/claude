@@ -16,6 +16,16 @@
 | S01E08 | Choice overload (Iyengar & Lepper 2000; Scheibehenne et al. 2010 meta-analysis) | Idea → Evidence Pack complete — **contested, see watch list** |
 | S01E09 | Heuristics and biases (Tversky & Kahneman 1974; Kahneman 2011) — Rule 2 ecological-rationality counter-view (Gigerenzer & Gaissmaier 2011) required | Idea → Evidence Pack complete |
 | S01E10 | Social buffering of pain (Brown et al. 2003; Master et al. 2009; Coan et al. 2006) | Idea → Evidence Pack complete |
+| S01E11 | Sensory-prediction cancellation / forward model (Blakemore, Wolpert & Frith 1998, 1999) | Idea → Evidence Pack complete |
+| S01E12 | Cognitive-dissonance-motivated memory revision (Conway & Ross 1984; McFarland & Ross 1987) — distinguished from S01E02's suggestion-based reconstructive memory | Idea → Evidence Pack complete |
+| S01E13 | Acute-stress PFC/working-memory impairment + choking-under-pressure (Arnsten 2009; Beilock & Carr 2001, 2005) — dual mechanism per Rule 2 | Idea → Evidence Pack complete |
+| S01E14 | Functional/signal account of boredom (Eastwood et al. 2012; Bench & Lench 2013) | Idea → Evidence Pack complete |
+| S01E15 | Dopamine reward-prediction-error / wanting-vs-liking (Schultz, Dayan & Montague 1997; Berridge & Robinson 1998) | Idea → Evidence Pack complete |
+| S01E16 | Hyperbolic/present-biased delay discounting (Ainslie 1975; Frederick, Loewenstein & O'Donoghue 2002) | Idea → Evidence Pack complete |
+| S01E17 | Effort/friction-driven habit automaticity (Lally et al. 2010; Fogg 2009) — "2-minute rule" flagged as practitioner popularization, see watch list | Idea → Evidence Pack complete |
+| S01E18 | Ego depletion — official Contested Science case; replication failure (Hagger et al. 2016) + competing accounts (Inzlicht & Schmeichel 2012 motivational shift; accumulated decision load; circadian fatigue) | Idea → Evidence Pack complete — **contested, Gate applied** |
+| S01E19 | Identity-based motivation / autonomous vs. controlled motivation (Oyserman et al. 2006; Deci & Ryan SDT) | Idea → Evidence Pack complete |
+| S01E20 | Habit-context cue-dependency (Wood, Tam & Witt 2005; Wood & Neal 2007) | Idea → Evidence Pack complete |
 
 ## Contested Science Watch
 
@@ -23,6 +33,7 @@ Cases requiring belief → evidence → update framing, beyond the Content Bible
 
 - **Zeigarnik effect (S01E04)** — the original 1927 "better recall of unfinished tasks" claim has weak, inconsistent modern replication. The defensible modern version is narrower: unfinished goals cause more *intrusive thoughts*, resolved by specific planning rather than task completion (Masicampo & Baumeister). **Resolved 2026-07-14:** Showrunner elected to reframe the episode around the modern claim and retitled it — "Why You Can't Un-Ring a Bell" → "Why Unfinished Things Won't Leave You Alone," core insight updated to state plainly that the classic recall claim doesn't replicate. Recommend the Content Bible formally add Zeigarnik to its Contested Science list on the next Content Bible revision.
 - **Choice overload / paradox of choice (S01E08)** — the famous Iyengar & Lepper (2000) "jam study" is widely popularized as proof that more choices reliably cause paralysis. The aggregated meta-analytic evidence (Scheibehenne, Greifeneder & Todd, 2010) found the effect size is close to zero on average, appearing reliably only under specific moderating conditions (high complexity, time pressure, low expertise, unclear preferences). Caught at the **develop** stage this time, before any script existed — the Showrunner specified the correct belief → evidence → update framing as a Stage 1 requirement rather than needing a post-hoc fix. Recommend the Content Bible formally add this to its Contested Science list alongside Zeigarnik and ego depletion.
+- **"The 2-minute rule" / Tiny Habits popularization (S01E17)** — the named technique itself has never been the subject of a controlled trial; it's a practitioner heuristic (attributed to James Clear/David Allen) built on top of real academic work (Fogg's Behavior Model; Lally et al. 2010's habit-automaticity findings). Caught at the **develop** stage — the Showrunner specified honest "grounded in research, not itself a tested finding" framing as a Stage 1 requirement. Recommend the Content Bible add this as a lighter-weight "popularization requiring hedging" category, distinct from the heavier replication-failure cases (ego depletion, power posing).
 
 ## Open Questions Bank
 
@@ -38,6 +49,16 @@ Surfaced during research, available for future episodes:
 - Exactly which combination of moderators (complexity, time pressure, expertise, preference clarity) is necessary vs. merely contributing to choice overload — [S01E08]
 - How much measured heuristic "error" reflects real-world maladaptation vs. artifice of unnatural lab tasks (heuristics-and-biases vs. ecological-rationality debate) — [S01E09]
 - How much of the social-buffering-of-pain effect is attention/distraction vs. a genuine buffering of the underlying threat/pain response — [S01E10]
+- Individual variability in self-tickle attenuation strength and how it generalizes beyond touch to other self-generated sensations — [S01E11]
+- Whether dissonance-motivated memory revision is a distinct process or a subset of general self-enhancement memory bias — [S01E12]
+- How much structured exposure/training builds resistance to the working-memory vs. explicit-monitoring choking pathways — [S01E13]
+- Why some individuals are far more boredom-prone than others, and whether chronic boredom proneness is cause or consequence of weaker self-regulation — [S01E14]
+- The precise boundary between wanting/liking systems in humans specifically vs. the more extensively studied animal models — [S01E15]
+- Whether individual delay-discount rates are a stable trait or a malleable state — [S01E16]
+- Whether the size of a "starter habit" needed for automaticity varies by individual or behavior type — [S01E17]
+- How much of the "harder at night" self-control experience is explained by each of motivational reallocation, accumulated decision load, and circadian fatigue respectively — [S01E18]
+- How much of the identity-goal advantage is specifically about identity vs. a proxy for autonomous motivation more broadly (SDT) — [S01E19]
+- How durable cue-removal effects are long-term without also building a new replacement routine — [S01E20]
 
 ## Episode Update Log
 
@@ -206,5 +227,132 @@ OPEN QUESTIONS:   Added to bank (attention/distraction vs. genuine buffering);
                   pre-emptively distinguished from S02E07's different,
                   not-yet-developed social-exclusion/pain-overlap mechanism
 STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E11 UPDATE — The Reason You Can't Tickle Yourself ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Sensory-prediction cancellation / forward model
+CONTESTED FLAG:   None
+OPEN QUESTIONS:   Added to bank (individual variability; generalization beyond
+                  touch)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E12 UPDATE — Why Your Brain Rewrites Yesterday's Argument ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Cognitive-dissonance-motivated memory revision
+CONTESTED FLAG:   None (distinguished from S01E02's suggestion-based
+                  reconstructive memory — related family, separate mechanism)
+OPEN QUESTIONS:   Added to bank (dissonance-specific vs. general
+                  self-enhancement bias)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E13 UPDATE — The Real Reason You Freeze Under Pressure ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Acute-stress PFC/working-memory impairment +
+                  choking-under-pressure (dual mechanism per Rule 2)
+CONTESTED FLAG:   None
+OPEN QUESTIONS:   Added to bank (training/exposure resistance by pathway)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E14 UPDATE — Why Boredom Is Your Brain Asking for Something ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Functional/signal account of boredom
+CONTESTED FLAG:   None (hedged as a smaller/newer research program, not a
+                  formal Gate case)
+OPEN QUESTIONS:   Added to bank (boredom-proneness individual differences;
+                  cause vs. consequence of self-regulation deficits)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E15 UPDATE — Dopamine Is Controlling More Than You Think (Anchor) ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Dopamine reward-prediction-error / wanting-vs-liking
+CONTESTED FLAG:   None (Rule 4 myth-correction, not a replication-crisis case)
+OPEN QUESTIONS:   Added to bank (human vs. animal evidence boundary); flagged
+                  as established background for future S02E14/S02E15/S05E02/
+                  S05E06 persuasion/notification episodes — those must use
+                  their own distinct core mechanism
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E16 UPDATE — Why Bad Habits Are Easier to Build Than Good Ones ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Hyperbolic/present-biased delay discounting
+CONTESTED FLAG:   None (deliberately avoided the contested marshmallow-test
+                  paradigm as evidence)
+OPEN QUESTIONS:   Added to bank (trait vs. malleable-state discount rates);
+                  flagged as background only for future Money Mind episodes
+                  (e.g. S03E01), which must use their own core mechanism
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E17 UPDATE — The 2-Minute Trick That Rewires Behavior (Anchor) ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Effort/friction-driven habit automaticity
+CONTESTED FLAG:   FLAGGED — added to Contested Science Watch above ("2-minute
+                  rule" is a practitioner popularization, not itself a tested
+                  finding); correct hedging specified as a Stage 1 requirement
+OPEN QUESTIONS:   Added to bank (starter-habit sizing by individual/behavior)
+STATUS:           Idea (Evidence Pack complete, ready for /produce — Script
+                  Writer must build the hedge in from the first draft)
+─────────────────────────────────────────
+
+── S01E18 UPDATE — Why Self-Control Feels Harder at Night ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Ego depletion (official Contested Science case) — replication
+                  failure (Hagger et al. 2016) plus three competing partial
+                  explanations (motivational reallocation, accumulated decision
+                  load, circadian fatigue)
+CONTESTED FLAG:   CONFIRMED — official Content Bible case; belief → evidence →
+                  update arc applied at Stage 1, same standard as S01E08
+OPEN QUESTIONS:   Added to bank (relative contribution of the three competing
+                  factors)
+STATUS:           Idea (Evidence Pack complete, ready for /produce — Script
+                  Writer must build the three-factor framing in from the
+                  first draft)
+─────────────────────────────────────────
+
+── S01E19 UPDATE — The Real Reason New Year's Resolutions Fail by February ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Identity-based motivation / autonomous vs. controlled
+                  motivation (SDT)
+CONTESTED FLAG:   None
+OPEN QUESTIONS:   Added to bank (identity-specific vs. general autonomous-
+                  motivation proxy)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E20 UPDATE — Why Your Environment Beats Your Discipline ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Habit-context cue-dependency
+CONTESTED FLAG:   None
+OPEN QUESTIONS:   Added to bank (long-term durability without a replacement
+                  routine); confirmed distinct from S01E16 and S01E17,
+                  completing the three-mechanism Habit Machine arc
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E11–S01E20 UPDATE — Publishing Pass (Pipeline 2 + 3 complete) ──
+DATE LOGGED:      2026-07-28
+CORE MECHANISM:   Unchanged for all ten — see individual entries above
+CONTESTED FLAG:   S01E18 (ego depletion) reconfirmed correctly framed through
+                  script, Visual Production Guide, and full YouTube package —
+                  no title, thumbnail, or SEO copy presents the "willpower
+                  battery" as settled fact. S01E17 ("2-minute rule" watch-list
+                  item) reconfirmed hedged on screen (Script Scene at 3:10;
+                  Publishing Guide Scene 08) and in all packaging copy.
+OPEN QUESTIONS:   No new questions surfaced during /produce or /publish;
+                  all ten episodes' Development-stage open questions stand
+STATUS:           Production — for all ten (S01E11–S01E20): Script.md and
+                  Publishing Package.md complete, all ten scripts scored
+                  Production Ready on first pass (word counts 744–816,
+                  several under the 800-850 target and flagged honestly
+                  rather than padded), all ten Visual Production Guides and
+                  YouTube Packages complete with no Hard-rated scenes across
+                  the batch. Content Inventory.csv synced accordingly. Ready
+                  for /decoded-human-studio voice.
 ─────────────────────────────────────────
 ```
