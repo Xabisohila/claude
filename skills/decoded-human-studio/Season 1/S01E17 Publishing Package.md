@@ -68,8 +68,8 @@ TITLES (20)
   19. The Truth About the "2-Minute Rule" Nobody Tells You
   20. Why Small Beats Big When It Comes to Behavior Change
 
-  TOP PICK: "The 2-Minute Trick That Rewires Behavior"
-  WHY: Specific, practical, and immediately actionable — matches the anchor-episode brief with a strong curiosity gap and a promise viewers can test the same day.
+  TOP PICK: "The Real Reason 'Go Big' Habits Always Collapse"
+  WHY: Reframed 2026-07-29 — the original pick led with a "trick," which reads as self-help/listicle framing (the Content Bible explicitly positions this channel as "not self-help, not motivation") and isn't phrased as a mystery question. This pick instead names something almost every viewer has personally lived through (an ambitious commitment collapsing), matching the channel's highest-performing hook pattern (experience-first, not concept/trick-first). It also avoids leaning into New Year's-resolution framing, which stays distinct from S01E19's own hook.
 
 THUMBNAILS (10)
   1. IMAGE: An hour-long goal collapsing beside a tiny two-minute version thriving | TEXT: "ONE OF THESE ACTUALLY WORKS" | EMOTION: practical curiosity
@@ -83,8 +83,8 @@ THUMBNAILS (10)
   9. IMAGE: A calendar with a missed day, habit still intact | TEXT: "MISSING A DAY WON'T RUIN IT" | EMOTION: reassurance
   10. IMAGE: Calm portrait, direct gaze | TEXT: "THE 2-MINUTE TRICK THAT ACTUALLY WORKS" | EMOTION: intrigue
 
-  TOP PICK: #1 — "ONE OF THESE ACTUALLY WORKS"
-  WHY: Sets up a clear, testable comparison (big vs. tiny) that promises a practical, evidence-backed answer — strong scroll-stop for a channel audience that responds well to actionable content.
+  TOP PICK: #5 — "THIS IS WHY IT FAILED"
+  WHY: Reframed 2026-07-29 to match the new top-pick title — the collapsing-goal-on-a-bad-day image directly visualizes the "always collapse" hook and leans on recognition (a bad day the viewer has had) rather than a practical-comparison promise.
 
 SEO PACKAGE
   DESCRIPTION:

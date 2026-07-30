@@ -87,6 +87,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait, direct gaze | TEXT: "YOUR BRAIN PREDICTS EVERY MOVE YOU MAKE" | EMOTION: intrigue
 
   TOP PICK: #1 — "WHY CAN'T YOU DO THIS?"
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, red-X accent. Revised same day: first pass showed the character mid-stride with the foot small and ambiguous ("looks like touching the ground," not tickling); redone with the foot enlarged and dominant in frame, finger clearly under the sole, small tickle-motion lines added — verified legible at real thumbnail scale, see [[feedback_decoded_human_thumbnail_action_legibility]]]
   WHY: Leads with the exact physical test the viewer can try in real time, creating an immediate personal curiosity gap before any science is explained.
 
 SEO PACKAGE

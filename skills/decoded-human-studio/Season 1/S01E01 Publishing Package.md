@@ -158,6 +158,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm direct-gaze portrait | TEXT: "YOU'RE NOT BROKEN" | EMOTION: warmth/relief
 
   TOP PICK: #5 — "IT'S NOT LAZINESS"
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, teal cursor-glow accent. Revised same day: the keyboard was small and disconnected from the body, reading as "standing near a keyboard" rather than hesitating to send; redone with a large laptop showing an empty message box with a blinking cursor and the hand recoiling with motion lines, per [[feedback_decoded_human_thumbnail_action_legibility]]]
   WHY: Validates the viewer instantly (stops the scroll on relief, not shame)
   while the pulling-back hand visual creates a clean curiosity gap.
 

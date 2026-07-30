@@ -53,10 +53,10 @@ Every scene's **Visual Mode** — whether given explicitly by a Guide or inferre
 For scenes illustrating a mechanism, a scenario, or an abstract idea (not a real named event).
 
 **Style:**
-- This channel's actual locked visual style is the same MS-Paint stick-figure doodle look used across the whole studio (white background, thick uneven black outlines, wobbly hand-drawn lines, minimal scenery, amateur intentionally-simple art, flat colors only where helpful) — set deliberately on S01E01 and confirmed since, overriding any more "cinematic documentary photography" description that may appear elsewhere.
-- Calm, intelligent, evidence-based mood — matches the channel's tone even within the doodle style
+- **Superseded 2026-07-29 — read `skills/decoded-human-studio/Character Bible.md` before writing any generation prompt with a person in it.** The old wobbly MS-Paint doodle look (white background, thick uneven black outlines, wobbly hand-drawn lines) is retired as of the Character Bible lock. The current locked style is clean, uniform-thickness black outlines (not wobbly), white background, minimal scenery, flat colors only where helpful — still calm/intelligent/evidence-based in mood, just no longer intentionally amateur-messy.
+- Calm, intelligent, evidence-based mood — matches the channel's tone
 - Wide or medium framing that gives the subject room to breathe; avoid busy or cluttered frames
-- Human subjects (if any) are anonymous stick figures — no identifiable real people, no celebrity likeness, no named individuals unless explicitly authorized
+- **Every human figure in every scene is the one recurring signature character defined in the Character Bible** — not an improvised anonymous stick figure that varies episode to episode. Same circular head proportions, eyes, floating eyebrows, single curved hair tuft, no clothing, single teal accent color for thought/mechanism callouts, every time. Variation is limited to what a scene role actually requires (an essential accessory, a pose, an expression) — the six locked traits never change. No identifiable real people, no celebrity likeness, no named individuals unless explicitly authorized.
 
 **Do NOT use:**
 - Photorealistic or cinematic-documentary rendering, 3D rendering, polished illustration, or professional vector art
@@ -69,7 +69,7 @@ For scenes illustrating a mechanism, a scenario, or an abstract idea (not a real
 For citation tags, stat callouts, and quote cards — the moments the script names a specific study or number on screen.
 
 **Style:**
-- Same MS-Paint doodle style as Mode 1, but laid out like a citation card: one simple hand-drawn diagram/icon plus a small handwritten-style source line underneath (e.g. "Milgram, 1963")
+- Same clean-line Character Bible style as Mode 1, but laid out like a citation card: one simple diagram/icon plus a small handwritten-style source line underneath (e.g. "Milgram, 1963")
 - One claim or stat per card. Never combine multiple citations on one card
 - Consistent template: same doodle conventions, same caption placement, across the entire episode and ideally across the channel
 - Muted/plain background (white, matching every other asset) — no bright/saturated backgrounds
@@ -172,12 +172,13 @@ Before finishing, verify:
 
 # Thumbnail
 
-Thumbnails use a **different, more polished style than every other asset in this command** — set 2026-07-23 from a reference channel ("Zenn") the user pointed to directly. This style applies ONLY to `thumbnail.png`; every Mode 1/2/3 in-episode asset (scenes, citation cards, template cards) still uses the wobbly MS-Paint doodle style described earlier in this file. Do not let the two bleed into each other in either direction.
+Thumbnails use a **different, more polished treatment than every other asset in this command** — set 2026-07-23 from a reference channel ("Zenn") the user pointed to directly, and unified with the in-episode style on 2026-07-29 once the Character Bible locked (both now use the same clean, non-wobbly linework and the same recurring character — the difference is the cream poster background/headline treatment below, not the character itself).
 
 **Thumbnail style ("Zenn" reference):**
 - Background: pale cream/off-white (not stark white, not saturated) — occasionally a soft flat-color wash (e.g. warm tan/orange) when the concept calls for a scene/setting rather than a plain backdrop
-- Headline text: large, bold, black, thick brush/marker hand-lettering — NOT thin scrawly handwriting. ALL CAPS. Spans most of the frame width, positioned across the top. Reads like a confident poster headline, often phrased as a question ("WHO ARE YOU?", "ARE WE ALIENS?") or a short punchy claim
-- Subject: a stick figure with a proportionally large round/circular head, simple small dot or oval eyes, a plain worried/neutral/curious expression, thin clean black-outline body and limbs — drawn NEATLY and deliberately, confident even line weight, NOT wobbly or amateur-messy the way in-episode scenes are
+- Headline text: large, bold, black, thick brush/marker hand-lettering — NOT thin scrawly handwriting. ALL CAPS. Spans most of the frame width, positioned across the top. Reads like a confident poster headline, often phrased as a question ("WHO ARE YOU?", "ARE WE ALIENS?") or a short punchy claim. Match the source text exactly — no added periods, quotation marks, or other punctuation the title doesn't already have.
+- Subject: the same recurring signature character from the Character Bible — do not substitute a different or generic figure
+- **Exaggerate the specific action or prop the hook depends on** (see `feedback_decoded_human_thumbnail_action_legibility` memory) — enlarge the key prop/contact point, add small motion/emphasis lines, and verify the concept reads in about half a second by mentally downscaling the composition before finalizing. On-style is not the same as legible; a technically correct thumbnail that doesn't communicate its specific hook still needs a redo.
 - One small flat-color accent prop or detail relevant to the hook (e.g. a pacifier, a directional arrow, a row of flat-colored animals) placed near the figure for visual interest — flat saturated color, clean outline, no gradients or shading
 - High contrast, big bold graphic composition, optimized to read clearly at small thumbnail size — more like a confident simple cartoon/poster than a doodle
 
@@ -188,7 +189,7 @@ IMAGE: [visual description] | TEXT: [text overlay] | EMOTION: [mood/tone]
 ```
 
 When present:
-1. Generate **one additional image** for the thumbnail, separate from the scene assets — via Higgsfield, in the Zenn-reference style above (not the in-episode MS-Paint doodle style, and not a minimal citation-card layout either).
+1. Generate **one additional image** for the thumbnail, separate from the scene assets — via Higgsfield, in the Zenn-reference cream/poster treatment above (not a minimal citation-card layout), featuring the same Character Bible character used in the episode's body assets. Generate at `resolution: "2k"` explicitly (the model defaults to 1k if unset).
 2. Compose to foreground the **EMOTION** field.
 3. Include the **TEXT** as the bold black marker-style ALL-CAPS headline across the top, per the style above — legible at small size.
 4. Never let the thumbnail overclaim past what the episode's evidence supports.

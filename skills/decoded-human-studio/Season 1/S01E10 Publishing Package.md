@@ -115,6 +115,7 @@ THUMBNAILS (10)
   10. IMAGE: A stethoscope beside a held hand | TEXT: "THE SECOND PAIN TREATMENT NOBODY TALKS ABOUT" | EMOTION: practical intrigue
 
   TOP PICK: #2 — "HOLDING A HAND CHANGED THIS"
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — two signature stickmen holding hands, cream background, drop shadows, teal brain-glow accent. Revised same day: the original dimmed-brain icon was too small to read at thumbnail scale, so "changed" didn't land, only "holding hands" did; redone with a large bright-to-dim brain icon plus a downward arrow so the change itself is legible, per [[feedback_decoded_human_thumbnail_action_legibility]]]
   WHY: Leads with the fMRI brain-scan visual, the highest scientific
   credibility of the batch, and a strong scroll-stop.
 

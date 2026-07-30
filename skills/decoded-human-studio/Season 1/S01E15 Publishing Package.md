@@ -65,8 +65,8 @@ TITLES (20)
   19. Why Anticipation Is the Actual Addictive Part
   20. The Science Behind Why "One More" Always Sounds Good
 
-  TOP PICK: "Dopamine Isn't the Pleasure Chemical — Here's What It Actually Does"
-  WHY: Directly confronts the single most widely-repeated misconception about dopamine, giving the strongest possible curiosity gap for a channel built on correcting popular claims — ideal anchor-episode framing.
+  TOP PICK: "The Real Reason You Check Your Phone Before It Even Buzzes"
+  WHY: Reframed 2026-07-29 — leads with a moment nearly every viewer has personally noticed (the pre-notification phone pull) rather than the concept name "dopamine," matching the channel's highest-performing pattern of experience-first hooks (see the tickling/déjà vu/procrastination cluster) instead of a study/fact-first framing. Still delivers the same myth-correction payoff once the video opens.
 
 THUMBNAILS (10)
   1. IMAGE: A person's hand hovering over a phone, pull visible before any notification | TEXT: "CONFIDENT. AND WRONG." | EMOTION: recognition
@@ -80,8 +80,8 @@ THUMBNAILS (10)
   9. IMAGE: A 1997 lab-style brain recording graphic | TEXT: "THE STUDY THAT CHANGED THIS" | EMOTION: credibility
   10. IMAGE: Calm portrait, direct gaze | TEXT: "DOPAMINE IS CONTROLLING MORE THAN YOU THINK" | EMOTION: intrigue
 
-  TOP PICK: #1 — "CONFIDENT. AND WRONG."
-  WHY: Immediate universal hook — everyone recognizes the pre-notification phone pull, and pairing it with a confident-but-wrong framing sets up the myth-correction perfectly without overclaiming.
+  TOP PICK: #5 — "THE PULL BEFORE THE BUZZ"
+  WHY: Reframed 2026-07-29 to match the new top-pick title — same phone-pull image already in the set (#5), paired with text that mirrors the experience-first title exactly rather than a generic myth-busting line.
 
 SEO PACKAGE
   DESCRIPTION:

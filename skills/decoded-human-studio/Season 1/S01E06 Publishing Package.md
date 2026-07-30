@@ -118,6 +118,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait, direct gaze | TEXT: "STOP DOING BOTH AT ONCE" | EMOTION: practical authority
 
   TOP PICK: #5 — "HEAVY MULTITASKERS SCORED WORSE"
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — two signature stickmen compared, cream background, drop shadows, red/teal score-bar accents]
   WHY: Counterintuitive, evidence-based, and creates a strong curiosity gap
   for viewers who consider themselves good multitaskers.
 

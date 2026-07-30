@@ -167,6 +167,7 @@ THUMBNAILS (10)
   10. IMAGE: A hand rewriting a list | TEXT: "HOW TO FIX IT" | EMOTION: practical hope
 
   TOP PICK: #1 — "GUESS WHICH ONE YOU'LL REMEMBER"
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, red-accent checklist]
   WHY: Immediate personal relevance, universal recognition, sets up the reveal
   without needing any exaggeration.
 

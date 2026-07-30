@@ -108,6 +108,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait, direct gaze | TEXT: "MOST PEOPLE GET THIS WRONG" | EMOTION: confident authority
 
   TOP PICK: #1 — "THIS STUDY? SHAKIER THAN YOU THINK"
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, red-accent jam-jar comparison. Revised same day: the original jar clusters were too similar in size to read as a sample-size comparison; redone with an obvious big-cluster-vs-tiny-cluster contrast plus bold "24"/"6" numeric labels and a red squiggle+warning mark under the larger group, per [[feedback_decoded_human_thumbnail_action_legibility]]. Note: this pick has a minor stray period after "THINK" from generation — accepted after two further regeneration attempts each introduced worse defects (cropping/ghosting, then a two-tone background); left as the cleanest of the four candidates.]
   WHY: Leads with the instantly-recognizable jam-study visual, matches the
   top title, and creates a strong curiosity gap for anyone who's heard of
   "the paradox of choice."

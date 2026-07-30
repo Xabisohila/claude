@@ -166,6 +166,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait, direct gaze | TEXT: "IT'S NOT WEAKNESS. IT'S YOUR BRAIN'S MATH." | EMOTION: reassurance
 
   TOP PICK: #3 — "UNCERTAINTY IS WORSE. IT'S MEASURABLE."
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, teal accent. Revised same day: the original small line-graph read as generic decoration, not a comparison; redone as a large two-bar chart (short frown-icon bar vs. a taller glowing question-mark bar) so the "uncertainty is worse" comparison is unmistakable, per [[feedback_decoded_human_thumbnail_action_legibility]]]
   WHY: Leads with the study's credibility rather than just a feeling — strong
   scroll-stop for an evidence-driven audience, no overclaiming.
 

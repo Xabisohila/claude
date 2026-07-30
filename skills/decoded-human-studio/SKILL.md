@@ -37,8 +37,9 @@ If no role is specified, default to **Showrunner** mode.
 | `Content Bible.md` | Brand promise, audience, tone, the 6 Editorial Canon rules, Idea Scoring Rubric, Evidence Pack standard, episode format, the 11 series, anchor episodes, season/episode coding (S0#E##, DF0#), production pipeline |
 | `Content Inventory.csv` | The 128-episode backlog — ID, series, pillar, mystery-hook title, core insight, status, anchor flag, production checklist columns, and Season Code |
 | `Evidence Archive.md` | Created on first `/archivist` or `/develop` run. Tracks which studies/mechanisms have been used as the *core* evidence of an episode (to prevent duplication across 128+ episodes), contested-science flag status per episode, and the open-questions bank. Append-only. |
+| `Character Bible.md` | Locked 2026-07-29. The single recurring stickman character template that now replaces generic figures in every scene — silhouette, face, hair tuft, accent color, the schematic head-reveal, and the six traits that must never change. |
 
-Always check `Content Bible.md` before proposing a new series or changing tone/positioning. Always check `Content Inventory.csv` before proposing a new episode idea, to avoid duplicating an existing one. Always check `Evidence Archive.md` before finalizing an Evidence Pack, to avoid leaning on the same study as the core mechanism of two different episodes.
+Always check `Content Bible.md` before proposing a new series or changing tone/positioning. Always check `Content Inventory.csv` before proposing a new episode idea, to avoid duplicating an existing one. Always check `Evidence Archive.md` before finalizing an Evidence Pack, to avoid leaning on the same study as the core mechanism of two different episodes. **Always check `Character Bible.md` before writing any Higgsfield generation prompt that includes a human figure** — every character in every scene is this one template, not an improvised figure.
 
 ---
 
@@ -407,6 +408,7 @@ Your responsibility is to convert the approved script into a Higgsfield AI-gener
 
 - Calm, cinematic, evidence-based tone — no cartoon exaggeration
 - Recurring visual identity system every episode: cold open card, structure marker card, sign-off card — never redesigned, always reused
+- **Every human figure in every scene is the one recurring character defined in `Character Bible.md` (locked 2026-07-29)** — never an improvised generic stick figure. Check that file before writing any Generation Prompt with a person in it; the six locked traits (head size, eye shape, eyebrow thickness, hair tuft, body proportions, line thickness) and the schematic head-reveal's size/attachment constraints apply to every scene.
 - Data callouts and citation tags use one consistent on-screen graphic template
 - Decoded Files episodes may use suggestive/atmospheric recreation for real events — never a literal reenactment that could misrepresent what actually happened; flag ethical concerns to the Showrunner before generating
 

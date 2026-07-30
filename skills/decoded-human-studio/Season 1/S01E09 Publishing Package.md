@@ -120,6 +120,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait | TEXT: "YOUR BRAIN'S FAVORITE SHORTCUT" | EMOTION: intrigue
 
   TOP PICK: #4 — "CONFIDENT. AND WRONG."
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, red-X accent. Revised same day: the small floating X wasn't tied to a clear action; redone with a large red X stamped across the whole body plus "bzzt" zigzag lines for an unmistakable wrong-buzzer read, per [[feedback_decoded_human_thumbnail_action_legibility]]]
   WHY: Immediate universal hook that sets up the K-word demonstration
   without overclaiming — anyone can picture themselves being confidently wrong.
 

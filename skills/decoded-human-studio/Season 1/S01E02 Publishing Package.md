@@ -125,6 +125,7 @@ THUMBNAILS (10)
   10. IMAGE: A courtroom-style witness stand, softened/abstract | TEXT: "EYEWITNESSES GET IT WRONG MORE THAN YOU THINK" | EMOTION: gravity
 
   TOP PICK: #3 — "ONE WORD CHANGED HER MEMORY"
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, red-accent thought bubble]
   WHY: Names a concrete, verifiable, surprising fact directly from the Evidence
   Pack — high curiosity with zero risk of overclaiming.
 

@@ -118,6 +118,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait, thoughtful | TEXT: "IT'S NOT WHAT YOU THINK" | EMOTION: intrigue
 
   TOP PICK: #2 — "SCIENTISTS STILL DON'T AGREE"
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, teal accent. Revised same day: the original branching question-mark arrows read as generic confusion, not specifically disagreement; redone with two mirrored speech bubbles (checkmark vs. X) flanking the character so two directly contradicting answers read instantly, per [[feedback_decoded_human_thumbnail_action_legibility]]]
   WHY: Matches the top title pick, sets accurate expectations, and creates a
   strong curiosity gap without overclaiming a solved mystery.
 

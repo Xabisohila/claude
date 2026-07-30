@@ -124,6 +124,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait, direct gaze | TEXT: "MOST PEOPLE GET THIS WRONG" | EMOTION: confident authority
 
   TOP PICK: #3 — "THAT'S NOT MEMORY. THAT'S A PING."
+  [thumbnail.png regenerated 2026-07-29 in the locked Character Bible style — signature stickman, cream background, drop shadow, teal bell-icon accent]
   WHY: Names the actual reframe in six words — high curiosity, zero
   overclaiming, and distinguishes this episode from every "Zeigarnik effect"
   video that repeats the contested claim as fact.
