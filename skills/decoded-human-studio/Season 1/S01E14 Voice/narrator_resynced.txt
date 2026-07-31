@@ -1,0 +1,32 @@
+[Re-synced against the actual recorded audio: "hf_20260731_051047_bf3858af-49d4-482a-8f9d-d0290fd025bf.mp3" (5:56.42, 797 words, ~134.2 wpm measured). Timestamps below are derived from real silence-gap detection in the audio (see skills/decoded-human-studio/scripts/audio_resync.py), matched against the pre-VO narrator.txt line order — 30 of 30 lines matched a detected pause within 4.5s tolerance (perfect match). Rounded to whole seconds.]
+
+0:00 In a 2014 study, researchers left people alone in an empty room for fifteen minutes with nothing to do but think.
+0:09 No phone, no book, nothing on the walls worth looking at.
+0:12 The only other option available to them was a small device that delivered a mild electric shock to themselves, on purpose, if they pressed a button.
+0:27 A striking number of people — many of whom had said beforehand they'd pay money to avoid being shocked — pressed the button anyway, repeatedly, rather than just sit there with their own thoughts.
+0:41 The common assumption is that boredom is just empty time passing — a kind of personal failure to entertain yourself, or a small character flaw showing up whenever you're not disciplined or interesting enough to make good use of an idle moment.
+0:57 The instinct that follows from that assumption is almost always the same: treat boredom as something to push through, ignore completely, or immediately smother the second it shows up, usually with whatever screen happens to be closest at hand.
+1:17 But if boredom were really just the simple absence of stimulation, sitting quietly with nothing to do for fifteen minutes shouldn't feel urgent enough to make otherwise reasonable people shock themselves rather than just sit and endure it.
+1:34 The sheer intensity of that discomfort is itself the clue that something considerably more specific than "nothing is currently happening" is actually going on underneath it.
+1:46 Psychologist John Eastwood and colleagues define boredom, quite precisely, as the uncomfortable experience of wanting to engage your attention with something satisfying and being genuinely unable to — not simply low stimulation from the outside world, but a specific mismatch between what your attention actively wants and what it can currently find to latch onto.
+2:10 That precise framing matters a great deal, because it treats boredom as an active, motivated state, not a passive absence.
+2:17 Researchers Bench and Lench go further still, proposing that boredom is a genuinely functional signal, evolved specifically to redirect your attention and behavior away from an unsatisfying situation and toward something more rewarding elsewhere — structurally the same basic job that physical pain does for bodily harm.
+2:41 Pain tells you, urgently, to stop touching the hot stove.
+2:44 Boredom tells you the current activity, or the current lack of any activity at all, simply isn't worth your attention anymore, and that it's time to actively look elsewhere for something that is.
+3:00 That 2014 study wasn't really testing whether people simply dislike sitting still for a while.
+3:07 It was demonstrating just how strong the pull to escape unstructured, unengaged time can genuinely be — strong enough, for a meaningful number of people, to override a clearly stated preference to avoid physical pain entirely, only minutes earlier.
+3:28 Being under-stimulated isn't a neutral state to your brain, sitting quietly in the background.
+3:32 It registers, apparently, as something actively worth escaping.
+3:34 This isn't a case for treating every single flicker of boredom as sacred and acting on it instantly, the moment it appears.
+3:45 People who are chronically, persistently boredom-prone across their whole lives tend to show poorer self-regulation overall, and measurably higher rates of impulsive or even genuinely risky behavior, so the underlying signal being real doesn't make it a free pass to act on every single time.
+4:05 The honest reframe isn't "boredom is always good, follow it blindly." It's "boredom is useful information, not a personal flaw," and that distinction changes what you actually do with it in the moment.
+4:19 Boredom isn't a personal failing you need to muscle through, push down, or quietly apologize for.
+4:25 It's a functional signal, doing structurally the same job hunger does for food — telling you, specifically, that what you're currently doing, or pointedly not doing, isn't satisfying your attention's genuine need for engagement, and that it's time to actually change something about the situation, rather than simply endure it until it passes.
+4:49 Next time boredom shows up, try treating the first few seconds of it as genuine information, rather than an emergency that needs to be instantly extinguished with the nearest available screen.
+5:05 Ask, briefly and honestly, what your attention is actually asking for in that specific moment — a harder task, a different kind of task entirely, real human contact, or simply rest you've been putting off.
+5:18 The automatic reflex to grab your phone answers the discomfort quickly, almost immediately, but it rarely answers the actual question boredom was asking underneath it.
+5:32 Answering the real question tends to work considerably better, and lasts considerably longer.
+5:35 People chose the shock over simply sitting still with their own thoughts.
+5:43 Not because they secretly enjoy pain.
+5:43 Because their attention was asking for something, loudly and persistently, and absolutely nothing in that empty room was answering it.
+5:54 Once you see it, you'll notice it everywhere.

@@ -84,6 +84,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait, direct gaze | TEXT: "WHY YOU BLANK UNDER PRESSURE" | EMOTION: intrigue
 
   TOP PICK: #1 — "YOU KNEW THIS AN HOUR AGO"
+  [thumbnail.png generated 2026-07-30 in the Character Bible style — confident-vs-panicked split composition, red static-bubble accent. Revised same day: first pass dropped the hair tuft and floating eyebrows on both figures (didn't match the Character Bible); redone with those traits explicitly enforced.]
   WHY: Names the exact, universally felt experience with specificity, creating strong personal recognition before any explanation is given.
 
 SEO PACKAGE
