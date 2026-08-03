@@ -80,8 +80,9 @@ THUMBNAILS (10)
   9. IMAGE: A 1997 lab-style brain recording graphic | TEXT: "THE STUDY THAT CHANGED THIS" | EMOTION: credibility
   10. IMAGE: Calm portrait, direct gaze | TEXT: "DOPAMINE IS CONTROLLING MORE THAN YOU THINK" | EMOTION: intrigue
 
-  TOP PICK: #5 — "THE PULL BEFORE THE BUZZ"
-  WHY: Reframed 2026-07-29 to match the new top-pick title — same phone-pull image already in the set (#5), paired with text that mirrors the experience-first title exactly rather than a generic myth-busting line.
+  TOP PICK: "YOU CHECKED BEFORE IT BUZZES"
+  WHY: Reframed 2026-07-31 — user-directed retitle, still an experience-first pre-notification hook.
+  [thumbnail.png regenerated 2026-07-31 with the new headline text above. First redo read as angry (furrowed eyebrows, tense mouth) — user corrected: the character should look compelled/drawn toward the phone, not angry. Redone with a leaning, reaching-hand pose and wide-eyed fixated (not furious) expression, large phone with a bold teal anticipatory pulse. Downscale-verified legible at thumbnail scale.]
 
 SEO PACKAGE
   DESCRIPTION:

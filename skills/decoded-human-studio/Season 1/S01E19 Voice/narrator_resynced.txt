@@ -1,0 +1,45 @@
+[Re-synced against the actual recorded audio: "hf_20260803_045149_fb7315c3-1117-4677-b446-5ef6c80a1b80.mp3" (5:04.20, 762 words, ~150.3 wpm measured, drift 1.156x vs the 130 wpm pre-VO pace). Timestamps below are derived from real silence-gap detection in the audio (see skills/decoded-human-studio/scripts/audio_resync.py), matched against the pasted pre-VO timestamp line order — 22 of 22 lines matched a detected pause within 2.9s tolerance. Rounded to whole seconds.]
+
+0:00 Two people make the exact same resolution on January first — exercise regularly this year, no more excuses.
+
+0:07 Both are equally motivated that morning, both equally serious, both equally convinced this is finally the year it sticks.
+
+0:14 By March, one of them is still going, three times a week, without much drama about it.
+
+0:21 The other quietly stopped sometime around the third week of January, and barely remembers deciding to.
+
+0:29 The common assumption is that the person who actually kept going simply wanted it more deep down, or had more natural discipline built into their personality, or happened to pick a more specific, better-designed goal right from the start.
+
+0:44 The fix people usually reach for the following January is to want it harder this time, set an even more precise, measurable target, or find a stronger, more reliable source of willpower somewhere inside themselves before trying all over again.
+
+1:03 Except when researchers actually go and measure people's stated motivation right at the start of a new resolution, the ones who go on to succeed and the ones who quit early often look nearly identical on paper at that starting point — similarly confident, similarly committed, similarly convinced this time will be different.
+
+1:21 Whatever actually separates them later, it isn't showing up as a simple, measurable difference in how badly each person wanted the outcome in January.
+
+1:27 Decades of research conducted under self-determination theory, developed originally by psychologists Edward Deci and Richard Ryan, consistently finds that autonomous motivation — behavior that genuinely feels like an expression of your own values, chosen freely — sustains itself far longer over time than controlled motivation does, meaning behavior pursued only to hit some external outcome or satisfy outside pressure from someone else.
+
+1:55 A large, comprehensive meta-analysis by Ng and colleagues found this exact pattern holding up reliably across exercise research, dietary research, and medication-adherence research alike, across many different studies.
+
+2:04 Psychologist Daphna Oyserman's research on identity-based motivation sharpens this idea even further: goals framed specifically around identity — "I am someone who exercises," rather than "I want to lose ten pounds by summer" — tend to survive ordinary setbacks noticeably better, because missing a single workout doesn't threaten who you fundamentally believe yourself to be, the way it directly threatens a number you were actively chasing and now haven't hit.
+
+2:35 The goal itself keeps making sense to you emotionally, even on the exact day you happen to fall short of it.
+
+2:44 Longitudinal studies specifically tracking actual New Year's resolvers over time, run by researcher John Norcross and his colleagues, found a steep drop-off in the very first few weeks of the year, exactly as you'd expect, but also that a meaningful share of people — roughly forty to forty-six percent in some of the samples studied — were still genuinely succeeding at the six-month mark, well past the point most people assume everyone has already quit.
+
+3:13 And critically, how the original goal had been framed at the outset correlated with who actually made it that far.
+
+3:21 Worth being precise here: identity framing overlaps closely with the broader concept of autonomous motivation from self-determination theory, and researchers don't always draw a clean line between the two.
+
+3:32 It's also not the whole story on its own — environment and habit context still matter enormously alongside it, which is exactly why this is one piece of a larger picture, not a single silver bullet.
+
+3:48 So the person still exercising in March didn't simply want it more back on January first.
+
+3:52 Their goal was more likely framed in a way that survived an ordinary bad week — tied to who they were becoming, not just a number they were chasing — while the other person's identical-sounding resolution quietly collapsed the first time real life got in the way of the outcome.
+
+4:15 Take whatever resolution you're currently holding, and rewrite it deliberately as a statement about identity rather than outcome — not "I want to read more books" but "I'm becoming someone who reads before bed," not "I want to save money" but "I'm someone who checks in on my finances." It sounds like a small wording change.
+
+4:36 It changes what a single missed day actually threatens, which is usually the entire difference between quitting in February and still going in March.
+
+4:44 Both of them wanted it, on January first, in exactly equal measure, sitting side by side making the same promise.
+
+4:53 Only one of them had actually built a goal that could survive not being perfect on an ordinary bad day.

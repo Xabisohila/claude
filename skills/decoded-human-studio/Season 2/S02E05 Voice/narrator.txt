@@ -1,0 +1,28 @@
+[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 459 words, ~3:31 at 130 wpm.]
+
+0:00 One voice has a degree, a title, years of specific expertise.
+0:05 The other is four thousand strangers you'll never meet, who might not even agree with each other.
+0:12 And most of us trust the second one more.
+0:17 Why does a crowd of nobodies feel safer than one somebody who actually knows?
+0:23 The comforting story is that crowds are simply more reliable than individuals — more eyes, more experiences, less chance of one person's bias skewing the picture.
+0:35 That story has real roots in genuine science.
+0:39 But the version of it playing out in your actual review app has a serious crack in it that the comforting story leaves out.
+0:50 In 1907, Francis Galton reported something genuinely remarkable in the journal Nature.
+0:55 At a country fair, hundreds of people guessed the weight of an ox.
+1:01 No individual guess was especially accurate — but the average of all those independent guesses landed almost exactly on the real weight.
+1:12 It's the foundational demonstration of the "wisdom of crowds": average enough independent, diverse judgments, and the errors cancel out.
+1:20 Separately, communication researchers Miriam Metzger, Andrew Flanagin, and Rebekah Medders identified why this feels so trustworthy online specifically.
+1:29 They named it the bandwagon heuristic — people judge information as more credible simply because many others have already endorsed it, often without checking whether those endorsers know anything at all.
+1:43 Here's the crack.
+1:44 Galton's effect only works when judgments are independent — nobody's guess influenced anyone else's.
+1:51 Real online reviews break that condition constantly.
+1:54 A landmark 2013 study by Lev Muchnik, Sinan Aral, and Sean Taylor, published in Science, manipulated a real comment-rating platform by randomly giving some posts an artificial early positive rating.
+2:08 Those posts ended up with meaningfully higher final ratings than a matched control group — not because they were better, but because early visible approval triggered herding, with later raters nudged toward agreeing rather than judging independently.
+2:25 The crowd you're trusting for independence has often already stopped being independent by the time you see it.
+2:33 If the accuracy of a crowd depends on independence, and real review platforms quietly break that independence through herding, then a star rating isn't automatically the truth — it's closer to a rough consensus that got a running start from whoever happened to review first.
+2:54 That doesn't make the expert automatically right either.
+2:58 It just means the crowd's authority was never as clean as it felt.
+3:04 Next time a star rating settles a decision for you, skip past the number and skim a handful of the actual written reviews instead — especially recent ones, further from the herding effect of the earliest ratings.
+3:21 A crowd can still be useful.
+3:24 It's just not as independent as it looks.
+3:27 That's one more piece of being human — decoded.

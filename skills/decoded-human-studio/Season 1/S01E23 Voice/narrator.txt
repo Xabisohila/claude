@@ -1,0 +1,27 @@
+[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 428 words, ~3:17 at 130 wpm.]
+
+0:00 Two people set out to change something about their lives.
+0:04 One writes down a massive, inspiring goal.
+0:07 The other just tracks whether today was slightly better than yesterday.
+0:12 Six months later, one of them is still going.
+0:17 It's usually not the one with the bigger goal.
+0:21 The common belief is that bigger goals are more motivating — a huge, meaningful target should pull you forward harder than a small one.
+0:32 If motivation is fading, the instinct is to dream bigger, not smaller.
+0:37 But two very different research traditions, studying two very different kinds of people, found the opposite lever actually works.
+0:46 In 2011, organizational psychologists Teresa Amabile and Steven Kramer analyzed roughly twelve thousand daily diary entries from people doing real, meaningful work.
+0:56 The single strongest predictor of a good day wasn't recognition, or a bonus, or even the size of the project — it was whether the person felt they'd made visible progress, even a small amount, that day.
+1:13 They called it the progress principle.
+1:16 A completely separate line of research found the same pull from a different direction.
+1:23 In 2006, marketing researchers Ran Kivetz, Oleg Urminsky, and Yuhuang Zheng studied real coffee-loyalty cards.
+1:30 People bought coffee faster and more often as they got visibly closer to a free reward — and when researchers secretly gave some customers a "head start," a few stamps already filled in, those customers accelerated even faster, despite needing the exact same number of remaining purchases as everyone else.
+1:53 It's called the goal-gradient effect, and it shows up in gyms, courses, and loyalty programs alike.
+2:00 Here's a real complication worth knowing.
+2:03 Visible progress can sometimes work too well — a 2005 study on "goal licensing" found that once people feel they've made enough progress, they can ease off temporarily, treating the progress itself as permission to coast.
+2:19 Small wins motivate, but they aren't a permanent guarantee against slacking.
+2:24 If visible progress is what sustains motivation — more than the size of the goal itself — then a big goal without a visible trail of small wins is basically invisible to the part of your brain that keeps you going.
+2:43 The goal doesn't need to shrink.
+2:46 What needs to exist is proof, in front of you, that today counted.
+2:52 Whatever you're working toward, build one visible marker of daily progress — a checkmark, a streak, a line on a page.
+3:02 It won't feel like much on any single day.
+3:06 That's exactly the point: it's not there to impress you, it's there to be seen.
+3:13 That's one more piece of being human — decoded.

@@ -1,0 +1,43 @@
+[Re-synced against the actual recorded audio: "hf_20260803_134612_289937e7-37e4-4348-9dc7-01e7863f806a.mp3" (5:05.52, 759 words, ~149.1 wpm measured, drift 1.147x vs the 130 wpm pre-VO pace). Timestamps below are derived from real silence-gap detection in the audio (see skills/decoded-human-studio/scripts/audio_resync.py), matched against the pasted pre-VO timestamp line order — 21 of 21 lines matched a detected pause within 2.1s tolerance. Rounded to whole seconds.]
+
+0:00 For three straight years, you tried, over and over, to stop snacking mindlessly in front of the television every single night, and failed every single time, in almost exactly the same way.
+
+0:12 Then you moved to a new apartment, with a completely different layout, and the habit simply didn't come with you.
+
+0:20 You never resisted it in the new place.
+
+0:26 It just never really showed up to begin with.
+
+0:28 The common assumption is that breaking a habit is fundamentally a battle of willpower, fought fresh each time, moment to moment, right at the exact point of temptation — you see the snack sitting there, you feel the familiar pull toward it, and you either have enough discipline in that specific instant to resist it, or you simply don't, and the entire difference between success and failure comes down almost entirely to how strong your resolve happens to be on that particular night, out of hundreds of nights.
+
+1:03 Except that story doesn't really explain why the exact same person, presumably carrying the exact same amount of willpower into any given evening, so reliably loses that particular battle in one specific room, night after night, and simply never has to fight it at all in another room entirely.
+
+1:24 If discipline in the moment were genuinely the deciding factor here, changing apartments shouldn't have changed anything meaningful about the eventual outcome at all.
+
+1:34 In 2005, researchers Wendy Wood, Leona Tam, and Melissa Witt found that people who had recently changed context in some significant way — moved to a new home, transferred to a new school entirely — were dramatically more successful at changing habitual behaviors like exercise frequency, television watching, and daily reading than people attempting the exact same intentional changes while remaining in their same stable, familiar, unchanged environment the whole time.
+
+2:02 Removing the surrounding context, it turned out, did considerably more of the actual work than the conscious intentional effort ever did on its own.
+
+2:11 A later theoretical synthesis by Wood and her colleague David Neal proposed exactly why this happens: habitual behavior is triggered directly by contextual cues in the environment around you — the specific couch, the specific time of night, the specific room and its specific layout — and runs largely independent of your conscious goals and intentions in that particular moment.
+
+2:35 That's precisely why a habit can persist so stubbornly, for years, even when it directly and repeatedly conflicts with what you sincerely, genuinely want for yourself, out loud, every single time you think about it.
+
+2:50 Neuroscientist Ann Graybiel's extensive research on the basal ganglia shows the underlying biological reason a well-learned habit can run almost entirely on autopilot, without much conscious involvement at all: once a behavior has been practiced enough times, its neural representation gradually shifts toward a fast, largely automatic circuit that a specific external cue can trigger directly and immediately, with minimal involvement from the slower, more deliberate, effortful parts of the brain that ordinary willpower actually has to draw on to work.
+
+3:19 To be fair, and worth stating clearly, this doesn't apply equally to every single kind of habit out there.
+
+3:27 Some behaviors are driven substantially by internal emotional states instead — stress, boredom, loneliness, restlessness — rather than by any one single external cue you could point to and simply remove, and for those particular habits, removing one location or one object helps considerably less, because the underlying craving can simply follow you wherever you go and attach itself to whatever happens to be nearby instead.
+
+3:55 So for a genuinely cue-triggered habit, the discipline you've been trying to summon every single night was never really the deciding factor at all.
+
+4:06 The environment itself was doing most of the work, quietly, in the background, triggering the exact same behavior on a loop regardless of how much willpower you brought to any particular evening.
+
+4:18 You don't have to move apartments to use this.
+
+4:20 Identify the specific cue attached to a habit you're trying to change — the exact chair, the exact time, the exact object within reach — and deliberately change that one small piece of the environment instead of relying purely on resisting the pull once it's already firing.
+
+4:39 Move the snacks out of sight, change where you sit, break the specific link, and plan a small replacement routine to fill the gap, so willpower isn't fighting the same battle every single night.
+
+4:56 You didn't finally develop the discipline that year.
+
+4:59 You just finally changed the room the habit depended on.

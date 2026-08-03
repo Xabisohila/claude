@@ -26,6 +26,16 @@
 | S01E18 | Ego depletion — official Contested Science case; replication failure (Hagger et al. 2016) + competing accounts (Inzlicht & Schmeichel 2012 motivational shift; accumulated decision load; circadian fatigue) | Idea → Evidence Pack complete — **contested, Gate applied** |
 | S01E19 | Identity-based motivation / autonomous vs. controlled motivation (Oyserman et al. 2006; Deci & Ryan SDT) | Idea → Evidence Pack complete |
 | S01E20 | Habit-context cue-dependency (Wood, Tam & Witt 2005; Wood & Neal 2007) | Idea → Evidence Pack complete |
+| S01E21 | Cue-context-triggered habit automaticity (Graybiel 2008; Wood & Neal 2007) — synthesizes S01E15/16/17/20; "cue-routine-reward" packaging flagged as Duhigg popularization | Idea → Evidence Pack complete — **hedge required, see watch list** |
+| S01E22 | Thought-suppression rebound (Wegner et al. 1987) vs. competing-response substitution (Azrin & Nunn 1973) | Idea → Evidence Pack complete |
+| S01E23 | Progress principle (Amabile & Kramer 2011) + goal-gradient hypothesis (Kivetz, Urminsky & Zheng 2006) | Idea → Evidence Pack complete |
+| S01E24 | Boredom as habit-trigger antecedent (Moynihan et al. 2015; Wood, Quinn & Kashy 2002) — distinguished from S01E14's functional/signal account of boredom | Idea → Evidence Pack complete |
+| S01E25 | Circadian cognitive-control rhythm (Schmidt et al. 2007) + mood-congruent carryover (Clore & Huntsinger 2007) — deliberately reframed away from S01E18's ego-depletion territory | Idea → Evidence Pack complete — **adjacency flag, see watch list** |
+| S02E01 | Descriptive vs. injunctive social norms (Cialdini, Reno & Kallgren 1990); norm-breaching (Garfinkel 1967) | Idea → Evidence Pack complete |
+| S02E02 | Informational social influence / social proof (Sherif 1936; Deutsch & Gerard 1955; Latané & Darley 1968) — deliberately NOT Asch conformity | Idea → Evidence Pack complete |
+| S02E03 | Status-seeking as a near-universal motive (Anderson, Hildreth & Howland 2015; Fiske 2010) | Idea → Evidence Pack complete |
+| S02E04 | Network/social contagion — simple vs. complex contagion (Centola & Macy 2007; Centola 2010) + network clustering (Christakis & Fowler 2007) | Idea → Evidence Pack complete — **homophily critique must be disclosed on screen** |
+| S02E05 | Wisdom-of-crowds aggregation (Galton 1907) + bandwagon heuristic (Metzger, Flanagin & Medders 2010), complicated by herding (Muchnik, Aral & Taylor 2013) | Idea → Evidence Pack complete — **herding complication must be core narrative** |
 
 ## Contested Science Watch
 
@@ -34,6 +44,10 @@ Cases requiring belief → evidence → update framing, beyond the Content Bible
 - **Zeigarnik effect (S01E04)** — the original 1927 "better recall of unfinished tasks" claim has weak, inconsistent modern replication. The defensible modern version is narrower: unfinished goals cause more *intrusive thoughts*, resolved by specific planning rather than task completion (Masicampo & Baumeister). **Resolved 2026-07-14:** Showrunner elected to reframe the episode around the modern claim and retitled it — "Why You Can't Un-Ring a Bell" → "Why Unfinished Things Won't Leave You Alone," core insight updated to state plainly that the classic recall claim doesn't replicate. Recommend the Content Bible formally add Zeigarnik to its Contested Science list on the next Content Bible revision.
 - **Choice overload / paradox of choice (S01E08)** — the famous Iyengar & Lepper (2000) "jam study" is widely popularized as proof that more choices reliably cause paralysis. The aggregated meta-analytic evidence (Scheibehenne, Greifeneder & Todd, 2010) found the effect size is close to zero on average, appearing reliably only under specific moderating conditions (high complexity, time pressure, low expertise, unclear preferences). Caught at the **develop** stage this time, before any script existed — the Showrunner specified the correct belief → evidence → update framing as a Stage 1 requirement rather than needing a post-hoc fix. Recommend the Content Bible formally add this to its Contested Science list alongside Zeigarnik and ego depletion.
 - **"The 2-minute rule" / Tiny Habits popularization (S01E17)** — the named technique itself has never been the subject of a controlled trial; it's a practitioner heuristic (attributed to James Clear/David Allen) built on top of real academic work (Fogg's Behavior Model; Lally et al. 2010's habit-automaticity findings). Caught at the **develop** stage — the Showrunner specified honest "grounded in research, not itself a tested finding" framing as a Stage 1 requirement. Recommend the Content Bible add this as a lighter-weight "popularization requiring hedging" category, distinct from the heavier replication-failure cases (ego depletion, power posing).
+- **"Cue-routine-reward" / "the habit loop" popularization (S01E21)** — same category as the S01E17 case above. Charles Duhigg's three-part "habit loop" label (*The Power of Habit*, 2012) is a practitioner packaging of real basal-ganglia habit research (Graybiel 2008; Wood & Neal 2007) — the three-step framing itself was never a formal experimental construct. Caught at the **develop** stage; Script Writer must state on screen that the loop is a simplification of real neuroscience, not itself a tested unit.
+- **Decision fatigue / ego-depletion adjacency (S01E25)** — the episode's original core insight in Content Inventory.csv ("early decision fatigue compounds across the remaining hours") sat directly on top of the S01E18 ego-depletion Gate case (Hagger et al. 2016 replication failure). **Resolved 2026-08-03:** Showrunner reframed the core mechanism at Stage 1, before any Evidence Pack was built, to circadian cognitive-control rhythm (Schmidt et al. 2007) plus mood-congruent affective carryover (Clore & Huntsinger 2007) — both distinct, non-contested literatures. Logged so future "willpower/energy across the day" episode ideas default to this reframing rather than reopening the ego-depletion claim.
+- **Christakis & Fowler network-contagion causality (S02E04)** — the "obesity spreads through social networks" finding (Christakis & Fowler 2007) has drawn methodological critique (Cohen-Cole & Fletcher 2008; Lyons 2011) arguing the observed clustering may reflect homophily (shared environment/similar people befriending each other) rather than genuine person-to-person behavioral contagion. Caught at the **develop** stage — Research Analyst flagged this as mandatory on-screen disclosure, not omittable context, since it bears directly on the primary source's central causal claim.
+- **Wisdom-of-crowds / online review reliability (S02E05)** — the Galton (1907) "wisdom of crowds" effect requires independent, diverse judgments to hold; real online reviews frequently violate independence through visible-rating herding (Muchnik, Aral & Taylor 2013 found early positive ratings caused herding toward inflated later ratings on a real review platform). Caught at the **develop** stage — Research Analyst specified this must be built into the episode's core narrative (the crowd feels more reliable than it necessarily is) rather than treated as a footnote.
 
 ## Open Questions Bank
 
@@ -59,6 +73,16 @@ Surfaced during research, available for future episodes:
 - How much of the "harder at night" self-control experience is explained by each of motivational reallocation, accumulated decision load, and circadian fatigue respectively — [S01E18]
 - How much of the identity-goal advantage is specifically about identity vs. a proxy for autonomous motivation more broadly (SDT) — [S01E19]
 - How durable cue-removal effects are long-term without also building a new replacement routine — [S01E20]
+- Whether presenting habits as one universal three-part loop obscures how much individual habits vary in complexity and number of triggering cues — [S01E21]
+- How much of cold-turkey failure is suppression-rebound specifically vs. lack of a replacement routine — [S01E22]
+- Whether artificially manufactured progress cues sustain motivation as durably as authentically earned progress — [S01E23]
+- Whether boredom and stress operate as genuinely separate habit-trigger pathways or share a common arousal-regulation mechanism — [S01E24]
+- How much of "mornings set the day" is circadian timing vs. mood-carryover vs. shared sleep-quality confound — [S01E25]
+- How much norm-following is genuinely unconscious/automatic vs. a fast, low-effort deliberate calculation — [S02E01]
+- How durable copied behavior is once an ambiguous situation resolves or the individual gains more direct information — [S02E02]
+- How much "unconscious" status-seeking is genuinely inaccessible to introspection vs. simply unlabeled — [S02E03]
+- How much a given "overnight trend" is complex-contagion adoption vs. algorithmic amplification in digital environments — [S02E04]
+- How much real-world review trust is genuine belief in aggregation accuracy vs. simple convenience — [S02E05]
 
 ## Episode Update Log
 
@@ -354,5 +378,210 @@ STATUS:           Production — for all ten (S01E11–S01E20): Script.md and
                   YouTube Packages complete with no Hard-rated scenes across
                   the batch. Content Inventory.csv synced accordingly. Ready
                   for /decoded-human-studio voice.
+─────────────────────────────────────────
+
+── S01E21 UPDATE — The Habit Loop Hiding Behind Every Craving ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Cue-context-triggered habit automaticity (Graybiel 2008;
+                  Wood & Neal 2007), synthesizing S01E15/S01E16/S01E17/
+                  S01E20 — "cue-routine-reward" packaging flagged as a
+                  Duhigg popularization requiring on-screen hedging
+CONTESTED FLAG:   FLAGGED — added to Contested Science Watch; correct
+                  hedging specified as a Stage 1 requirement
+OPEN QUESTIONS:   Added to bank (does the "one loop" framing obscure
+                  multi-cue complexity in real habits)
+STATUS:           Idea (Evidence Pack complete, ready for /produce — Script
+                  Writer must build the hedge in from the first draft, and
+                  treat this explicitly as a synthesis/capstone beat, not a
+                  new standalone mechanism)
+─────────────────────────────────────────
+
+── S01E22 UPDATE — Why Quitting Cold Turkey Rarely Works ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Thought-suppression rebound (ironic process theory,
+                  Wegner et al. 1987) vs. competing-response substitution
+                  (habit reversal training, Azrin & Nunn 1973)
+CONTESTED FLAG:   None (real-world/long-term generalization of the rebound
+                  effect disclosed as weaker than the classic lab framing)
+OPEN QUESTIONS:   Added to bank (how much of cold-turkey failure is rebound
+                  specifically vs. lack of replacement routine)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E23 UPDATE — The Reason Small Wins Matter More Than Big Goals ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Progress principle (Amabile & Kramer 2011) + goal-gradient
+                  hypothesis (Kivetz, Urminsky & Zheng 2006) — presented as
+                  two converging strands per Rule 2, not one unified study
+CONTESTED FLAG:   None
+OPEN QUESTIONS:   Added to bank (durability of artificial vs. authentic
+                  progress cues); goal-licensing boundary condition
+                  (Fishbach & Dhar 2005) noted as disclosure
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E24 UPDATE — Why Boredom Triggers More Habits Than Stress Does ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Boredom as habit-trigger antecedent condition (Moynihan
+                  et al. 2015; Wood, Quinn & Kashy 2002) — distinguished
+                  from S01E14's functional/signal account of boredom itself
+CONTESTED FLAG:   None (the boredom-vs-stress trigger comparison flagged as
+                  an emerging, smaller evidence base requiring disclosure)
+OPEN QUESTIONS:   Added to bank (shared arousal-regulation mechanism vs.
+                  separate pathways for boredom and stress triggers)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S01E25 UPDATE — The Science of Why Mornings Set the Whole Day (Season 1 closer) ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Circadian cognitive-control rhythm (Schmidt et al. 2007)
+                  + mood-congruent affective carryover (Clore & Huntsinger
+                  2007) — deliberately reframed away from the original
+                  "decision fatigue" core insight in Content Inventory.csv,
+                  which sat too close to S01E18's Gated ego-depletion case
+CONTESTED FLAG:   FLAGGED (adjacency, not the case itself) — confirmed this
+                  episode does NOT use decision fatigue / ego depletion as
+                  its mechanism
+OPEN QUESTIONS:   Added to bank (circadian timing vs. mood-carryover vs.
+                  shared sleep-quality confound); chronotype variation
+                  flagged for on-screen disclosure
+STATUS:           Idea (Evidence Pack complete, ready for /produce — Script
+                  Writer must NOT reintroduce decision-fatigue framing)
+─────────────────────────────────────────
+
+── SEASON 1 (The Habit Machine, S01E15–S01E25) — Batch Note ──
+DATE LOGGED:      2026-08-03
+STATUS:           With S01E25 developed, all 25 Season 1 episodes now have
+                  completed Development stages. S01E21–S01E25 close out The
+                  Habit Machine sub-arc: S01E21 synthesizes the season's
+                  four prior mechanisms into one loop (flagged, hedged),
+                  S01E22 covers habit removal, S01E23 covers
+                  motivation-sustaining feedback, S01E24 covers an
+                  under-recognized trigger condition (boredom, deliberately
+                  distinguished from S01E14), and S01E25 closes on a
+                  daily-cycle lens (deliberately reframed away from
+                  S01E18's contested ego-depletion territory). Ready for
+                  Season 1 finale /produce batch.
+─────────────────────────────────────────
+
+── S02E01 UPDATE — The Invisible Rules Everyone Follows (Season 2 opener) ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Descriptive vs. injunctive social norms (Cialdini, Reno &
+                  Kallgren 1990); norm-breaching effects (Garfinkel 1967)
+CONTESTED FLAG:   None
+OPEN QUESTIONS:   Added to bank (unconscious automaticity vs. fast
+                  deliberate calculation in norm-following); boomerang-
+                  effect boundary condition (Schultz et al. 2007) flagged
+                  for on-screen disclosure
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S02E02 UPDATE — Why We Copy Strangers Without Noticing (Anchor) ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Informational social influence / social proof (Sherif
+                  1936 autokinetic effect; Deutsch & Gerard 1955; Latané &
+                  Darley 1968 bystander illustration) — deliberately NOT
+                  the Asch conformity paradigm
+CONTESTED FLAG:   None — noted reservation: Asch line-judgment conformity
+                  is reserved exclusively for the future S05E19 ("The Line
+                  Everyone Agreed Was Wrong"); any future episode must not
+                  reuse Asch as a core mechanism before that episode is
+                  produced
+OPEN QUESTIONS:   Added to bank (durability of copied behavior once
+                  ambiguity resolves)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S02E03 UPDATE — Why Status Controls More Than You Think ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Status-seeking as a near-universal (if often unconscious/
+                  unlabeled) human motive (Anderson, Hildreth & Howland
+                  2015; Fiske 2010)
+CONTESTED FLAG:   None (disclosed that the field's synthesis leans on one
+                  dominant review rather than multiple independent
+                  meta-analyses, per Rule 1)
+OPEN QUESTIONS:   Added to bank (genuine inaccessibility to introspection
+                  vs. simply unlabeled status motive); individual/cultural
+                  variability flagged for on-screen disclosure
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S02E04 UPDATE — The Reason Trends Spread Overnight ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Network/social contagion — simple vs. complex contagion
+                  (Centola & Macy 2007; Centola 2010) + social-network
+                  clustering of behavior (Christakis & Fowler 2007)
+CONTESTED FLAG:   None official, but flagged — the homophily-confound
+                  critique (Cohen-Cole & Fletcher 2008; Lyons 2011) of the
+                  Christakis & Fowler causal claim must be disclosed on
+                  screen, not omitted
+OPEN QUESTIONS:   Added to bank (complex-contagion adoption vs. algorithmic
+                  amplification in digital trend spread)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S02E05 UPDATE — Why We Trust a Stranger's Review More Than an Expert ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Wisdom-of-crowds aggregation (Galton 1907) + bandwagon
+                  credibility heuristic (Metzger, Flanagin & Medders 2010),
+                  complicated by herding/independence-violation in real
+                  online reviews (Muchnik, Aral & Taylor 2013)
+CONTESTED FLAG:   None official, but flagged — the herding complication
+                  must be built into the core script narrative, not
+                  treated as a minor caveat
+OPEN QUESTIONS:   Added to bank (genuine belief in aggregation accuracy vs.
+                  convenience-driven trust)
+STATUS:           Idea (Evidence Pack complete, ready for /produce)
+─────────────────────────────────────────
+
+── S02E01–S02E05 UPDATE — Batch Note (Hidden Forces season opener) ──
+DATE LOGGED:      2026-08-03
+STATUS:           All five episodes opening Season 2 (Hidden Forces) now
+                  have completed Development stages: S02E01 (general
+                  norms), S02E02 (informational social influence, Anchor —
+                  explicitly reserving Asch for S05E19), S02E03 (status
+                  motive), S02E04 (network contagion), S02E05 (crowd-
+                  aggregation/bandwagon heuristic, complicated by herding).
+                  Each confirmed to operate at a distinct scope (individual
+                  norm-following → informational copying → status motive →
+                  network-level spread → aggregated-crowd credibility) so
+                  the five-episode run builds rather than repeats. Ready
+                  for /produce.
+─────────────────────────────────────────
+
+── S01E21–S01E25 & S02E01–S02E05 UPDATE — Publishing Pass (Pipeline 2 + 3 complete) ──
+DATE LOGGED:      2026-08-03
+CORE MECHANISM:   Unchanged for all ten — see individual entries above
+CONTESTED FLAG:   S01E21's Duhigg "cue-routine-reward" popularization hedge
+                  reconfirmed present on screen through script and Visual
+                  Production Guide (Scene 07). S01E25's deliberate
+                  reframing away from S01E18's ego-depletion territory
+                  reconfirmed present on screen (Scene 06) — the debunked
+                  "willpower battery" model is explicitly named and set
+                  aside, not smuggled back in via loose "energy" language.
+                  S02E04's homophily-confound critique of the Christakis &
+                  Fowler causal claim reconfirmed built into the core
+                  narrative (Script Section 3; Visual Production Guide
+                  Scene 07), not a footnote. S02E05's herding/independence-
+                  violation complication of the wisdom-of-crowds claim
+                  reconfirmed built into the core narrative (Script Section
+                  3; Visual Production Guide Scene 07), not a footnote.
+OPEN QUESTIONS:   No new questions surfaced during /produce or /publish;
+                  all ten episodes' Development-stage open questions stand
+STATUS:           Production — for all ten (S01E21–S01E25, S02E01–S02E05):
+                  Script.md and Publishing Package.md complete, all ten
+                  scripts scored Production Ready on first pass (no rewrite
+                  loop needed; word counts 806–843, all within or near the
+                  800-850 target), all ten Visual Production Guides and
+                  YouTube Packages complete. No Hard-rated scenes across
+                  the batch; five Medium-rated scenes flagged with named
+                  stock-footage or simplified-composite fallbacks
+                  (S02E01 Scenes 02/06, S02E02 Scenes 02/07, S02E04 Scenes
+                  03/07/09, S02E05 Scenes 05/07 — all multi-character or
+                  dual-overlay data-graphic scenes). Content Inventory.csv
+                  synced accordingly. With this pass, Season 1 (S01E01–
+                  S01E25) is fully production-ready end to end, and Season
+                  2's opening five episodes (S02E01–S02E05) are as well.
+                  Ready for /decoded-human-studio voice.
 ─────────────────────────────────────────
 ```

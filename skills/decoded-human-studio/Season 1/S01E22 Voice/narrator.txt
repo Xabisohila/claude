@@ -1,0 +1,25 @@
+[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 429 words, ~3:18 at 130 wpm.]
+
+0:00 You decide, right now, to just stop.
+0:03 No cigarette, no phone, no late-night snack — pure willpower, starting today.
+0:08 And somehow, by tomorrow, the urge is louder than it was yesterday.
+0:14 Why does telling yourself "just don't" so often backfire into wanting it more?
+0:20 "Cold turkey" is treated as the gold standard of quitting — the assumption is that stopping instantly, completely, through sheer refusal, is the strongest possible move.
+0:32 If it doesn't work, the story goes, you simply didn't want it badly enough.
+0:38 But psychologists who study thought and behavior suppression found something almost the opposite of what we'd expect.
+0:46 In 1987, psychologist Daniel Wegner ran what's now called the "white bear" experiment.
+0:52 He told participants not to think about a white bear for five minutes — and the harder they tried to suppress it, the more the thought kept intruding, both during the attempt and, strangely, even more afterward.
+1:09 He called this ironic process theory: the very act of monitoring for a thought to suppress keeps that thought active in the background.
+1:20 That's half the story.
+1:22 The other half comes from a completely different research thread — habit reversal training, first tested by Nathan Azrin and Gregory Nunn in 1973 for tics and nervous habits.
+1:35 Instead of telling people to simply stop a behavior, they trained a specific competing response to run in its place.
+1:44 Decades of clinical replication since then confirm it: substitution reliably outperforms pure suppression for breaking a habit.
+1:52 One honest caveat.
+1:54 The suppression-rebound effect is real and well-replicated in short controlled studies, but a 2001 meta-analysis found it's smaller and more inconsistent outside the lab — especially for long-running habits like addiction, where relapse has many contributing causes, not just a single rebounding thought.
+2:13 Suppression isn't guaranteed to backfire every time.
+2:17 It's simply the weaker bet, on average, compared to giving the urge somewhere else to go.
+2:24 If suppression keeps a craving circling in the background while substitution gives it a place to land, then the goal was never "stop wanting it."
+2:36 The goal is having something specific and ready to do instead, before the urge shows up — not a vague promise of willpower, but an actual competing action queued up in advance.
+2:50 Before you try to quit anything cold, pick the exact thing you'll do instead the next time the urge hits — not "resist it," but a real, specific action ready to go.
+3:05 Habit reversal training works because the substitute is decided in advance, not improvised in the moment you're weakest.
+3:13 That's one more piece of being human — decoded.

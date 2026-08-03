@@ -26,11 +26,11 @@ ID,Series,Pillar,Mystery Hook,Core Insight,Status,Anchor,Research,Script,Voice,V
 025,Human Experiments,Behavior,The Rats That Chose Drugs Over Community -- Until They Didn't,Environment shapes addiction more than the substance itself,Idea,,,,,,,,,S05E22
 026,Human Experiments,Society,The Faces Nobody Could Read Correctly,Some "universal" emotional expressions are less universal than assumed,Idea,,,,,,,,,S05E23
 027,Human Experiments,Behavior,What Happened When Strangers Stared Into Each Other's Eyes for 4 Minutes,Sustained mutual attention reliably accelerates closeness,Idea,,,,,,,,,S05E24
-028,Hidden Forces,Society,The Invisible Rules Everyone Follows,Social norms guide behavior even when no one is enforcing them,Idea,,,,,,,,,S02E01
-029,Hidden Forces,Society,Why We Copy Strangers Without Noticing,People use others' actions as evidence of the right choice,Idea,Yes,,,,,,,,S02E02
-030,Hidden Forces,Society,Why Status Controls More Than You Think,Status-seeking shapes decisions people insist are unrelated to status,Idea,,,,,,,,,S02E03
-031,Hidden Forces,Society,The Reason Trends Spread Overnight,Ideas spread through networks the same way behaviors and emotions do,Idea,,,,,,,,,S02E04
-032,Hidden Forces,Society,Why We Trust a Stranger's Review More Than an Expert,Crowd consensus feels safer than a single authoritative opinion,Idea,,,,,,,,,S02E05
+028,Hidden Forces,Society,The Invisible Rules Everyone Follows,Social norms guide behavior even when no one is enforcing them,Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S02E01
+029,Hidden Forces,Society,Why We Copy Strangers Without Noticing,People use others' actions as evidence of the right choice,Production,Yes,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S02E02
+030,Hidden Forces,Society,Why Status Controls More Than You Think,Status-seeking shapes decisions people insist are unrelated to status,Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S02E03
+031,Hidden Forces,Society,The Reason Trends Spread Overnight,Ideas spread through networks the same way behaviors and emotions do,Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S02E04
+032,Hidden Forces,Society,Why We Trust a Stranger's Review More Than an Expert,Crowd consensus feels safer than a single authoritative opinion,Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S02E05
 033,Hidden Forces,Society,Why Uniforms Change How People Act,"Reduced personal identity lowers inhibition, for better and worse",Idea,,,,,,,,,S02E06
 034,Hidden Forces,Society,The Silent Signal That Makes You Feel Excluded,Social exclusion activates some of the same brain regions as physical pain,Idea,Yes,,,,,,,,S02E07
 035,Hidden Forces,Society,Why Group Chats Change Who You Are,Identity shifts subtly depending on which group is watching,Idea,,,,,,,,,S02E08
@@ -91,11 +91,11 @@ ID,Series,Pillar,Mystery Hook,Core Insight,Status,Anchor,Research,Script,Voice,V
 090,The Habit Machine,Brain,Why Self-Control Feels Harder at Night,"Fatigue, accumulated demands, and motivation all compete to explain the decline -- the classic ""depletion"" theory alone doesn't hold up",Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E18
 091,The Habit Machine,Brain,The Real Reason New Year's Resolutions Fail by February,Identity-based goals outlast outcome-based ones,Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E19
 092,The Habit Machine,Brain,Why Your Environment Beats Your Discipline,Removing a cue works better than resisting it,Production,,2026-07-28,2026-07-28,,2026-07-28,2026-07-28,,,S01E20
-093,The Habit Machine,Brain,The Habit Loop Hiding Behind Every Craving,Every habit runs on the same cue-routine-reward loop,Idea,,,,,,,,,S01E21
-094,The Habit Machine,Brain,Why Quitting Cold Turkey Rarely Works,Substituting a behavior succeeds more often than suppressing it,Idea,,,,,,,,,S01E22
-095,The Habit Machine,Brain,The Reason Small Wins Matter More Than Big Goals,Visible progress sustains motivation better than distant outcomes,Idea,,,,,,,,,S01E23
-096,The Habit Machine,Brain,Why Boredom Triggers More Habits Than Stress Does,"Under-stimulation, not just stress, drives automatic behavior",Idea,,,,,,,,,S01E24
-097,The Habit Machine,Brain,The Science of Why Mornings Set the Whole Day,Early decision fatigue compounds across the remaining hours,Idea,,,,,,,,,S01E25
+093,The Habit Machine,Brain,The Habit Loop Hiding Behind Every Craving,"Every habit runs on the same cue-context loop -- the ""cue-routine-reward"" label itself is a popularization, not a tested unit",Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S01E21
+094,The Habit Machine,Brain,Why Quitting Cold Turkey Rarely Works,Substituting a behavior succeeds more often than suppressing it,Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S01E22
+095,The Habit Machine,Brain,The Reason Small Wins Matter More Than Big Goals,Visible progress sustains motivation better than distant outcomes,Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S01E23
+096,The Habit Machine,Brain,Why Boredom Triggers More Habits Than Stress Does,"Under-stimulation, not just stress, drives automatic behavior",Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S01E24
+097,The Habit Machine,Brain,The Science of Why Mornings Set the Whole Day,"Circadian cognitive-control rhythm and mood carryover -- not ""decision fatigue"" -- explain why the first hour colors the rest of the day",Production,,2026-08-03,2026-08-03,,2026-08-03,2026-08-03,,,S01E25
 098,Modern Minds,Society,Your Brain on Social Media,Variable rewards keep engagement high the same way they do in gambling,Idea,,,,,,,,,S05E01
 099,Modern Minds,Brain,Why We Can't Ignore Notifications,Interrupt cues hijack attention faster than willful focus can resist,Idea,Yes,,,,,,,,S05E02
 100,Modern Minds,Brain,Why Doomscrolling Feels Impossible to Stop,Negative content is prioritized by both algorithms and attention itself,Idea,,,,,,,,,S05E03

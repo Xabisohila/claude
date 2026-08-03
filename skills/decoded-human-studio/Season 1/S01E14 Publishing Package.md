@@ -87,6 +87,7 @@ THUMBNAILS (10)
   10. IMAGE: Calm portrait, direct gaze | TEXT: "WHY BOREDOM FEELS SO BAD" | EMOTION: intrigue
 
   TOP PICK: #1 — "THEY CHOSE PAIN OVER THIS"
+  [thumbnail.png generated 2026-07-31, revised same day with a dramatically exaggerated pained expression per user feedback (see [[feedback_decoded_human_thumbnail_action_legibility]] — expression should be exaggerated alongside the prop, not left neutral). KNOWN ISSUE: the hair tuft rendered as two curved strokes instead of one; a fix was queued but blocked by a Higgsfield credits outage — revisit when credits are available.]
   WHY: The shock-over-boredom finding is the single most attention-grabbing, specific data point in the episode and creates immediate disbelief-driven curiosity.
 
 SEO PACKAGE

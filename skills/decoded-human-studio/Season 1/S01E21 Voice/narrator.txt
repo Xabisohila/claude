@@ -1,0 +1,29 @@
+[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 501 words, ~3:51 at 130 wpm.]
+
+0:00 You reach for your phone before you've even decided to.
+0:04 You light a cigarette, open the fridge, check your email again — and somewhere between the urge and the action, there was no decision at all.
+0:16 What if every single one of your cravings, no matter how different they feel, is actually running on the exact same three-part circuit in your brain?
+0:28 Most people treat each habit like its own separate problem.
+0:33 Quitting smoking feels like a different fight than quitting doomscrolling, which feels different again from breaking a snacking habit.
+0:42 Different willpower, different triggers, different excuses.
+0:44 But neuroscientists who study habit formation see something else entirely — the same underlying loop, wearing a different costume every time.
+0:54 In 2008, neuroscientist Ann Graybiel published a landmark review showing that habitual behavior gets encoded deep in a brain region called the basal ganglia — not as one big tangled mess, but as a tight loop built around three parts: a triggering context, an action sequence, and an outcome.
+1:17 Psychologists Wendy Wood and David Neal found the same structure from a completely different angle, studying how people's real-world habits form around stable, repeated situations rather than conscious choices.
+1:30 You've actually met pieces of this loop already this season.
+1:35 The reward half runs on the same dopamine-driven wanting system we covered with cravings.
+1:41 The action half is easier to trigger the less friction it takes to start.
+1:48 And the whole loop only fires reliably in a stable, repeated context — remove the cue, and the habit goes quiet.
+1:57 Three episodes, three pieces of one circuit.
+2:00 Here's the honest complication.
+2:02 You've probably heard this three-part loop called "cue, routine, reward" — that catchy phrase comes from Charles Duhigg's 2012 book "The Power of Habit," not from a peer-reviewed study.
+2:16 It's a simplified label for real neuroscience, not a scientific finding in its own right.
+2:23 Some habit researchers push back even further, arguing real habits are messier than one clean loop — a single behavior can have multiple overlapping cues firing at once, not just one tidy trigger.
+2:38 If a craving is really a cue, an action, and a reward stacked into one circuit, then the moment you actually have power isn't during the craving — it's at the cue.
+2:53 That's the one part of the loop you can usually see coming: the notification sound, the empty afternoon, the walk past the kitchen.
+3:03 Once the action starts, you're already riding the loop downhill.
+3:08 Catch the cue instead, and you're standing at the only fork in the road that actually exists.
+3:16 For one day, don't try to fight any craving in the moment.
+3:21 Instead, just name its cue — write down the exact thing that happened right before the urge hit.
+3:30 You'll start seeing a short list repeat itself.
+3:33 That list is the actual map of the loop running your day — and a map is the first thing you need if you're ever going to reroute it.
+3:47 That's one more piece of being human — decoded.

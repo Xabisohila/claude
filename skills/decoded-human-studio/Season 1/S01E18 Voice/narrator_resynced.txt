@@ -1,0 +1,55 @@
+[Re-synced against the actual recorded audio: "hf_20260802_041506_03ba7595-13a7-466b-b6bf-daff7e9e5fbf.mp3" (5:27.72, 784 words, ~143.5 wpm measured, drift 1.104x vs the 130 wpm pre-VO pace). Timestamps below are derived from real silence-gap detection in the audio (see skills/decoded-human-studio/scripts/audio_resync.py), matched against the pasted pre-VO timestamp line order — 27 of 27 lines matched a detected pause within 4.4s tolerance. Rounded to whole seconds.]
+
+0:00 All day, you held firm without much apparent effort — skipped the office snacks easily, stayed patient through a genuinely annoying meeting, didn't touch your phone once during dinner with family.
+
+0:13 Then, at nine at night, sitting quietly on the couch, that exact same restraint that felt almost effortless that morning suddenly feels like pushing a boulder uphill, and you give in to the very thing you'd successfully resisted twelve separate times already that same day, without even trying particularly hard.
+
+0:33 The popular explanation for this is "ego depletion" — the idea, made genuinely famous in the late 1990s, that self-control works essentially like a battery or a fuel tank, a real, physically limited resource that gets meaningfully used up every single time you resist a temptation, until eventually, predictably, you simply run dry by evening, with nothing left in reserve.
+
+1:00 It's an intuitive, tidy, satisfying story, and it's exactly the reason people casually say they're "too depleted" or "too tired" to resist something specific by the end of a long, demanding day.
+
+1:13 Except when researchers finally tested this specific theory at real scale, years later, using far more rigorous methods than the original small studies had ever used, the tidy battery story simply didn't hold up under closer scrutiny.
+
+1:28 That's not a minor footnote buried somewhere in a textbook.
+
+1:32 It's the actual, honest starting point for understanding what's genuinely going on by nine at night, once you set the comfortable myth aside.
+
+1:41 In 2016, researchers led by Martin Hagger organized a massive, carefully preregistered replication of the ego-depletion effect across twenty-four completely separate laboratories worldwide, specifically designed from the ground up to test it far more rigorously than any of the original, smaller studies ever had.
+
+1:59 The combined result, pooled across all twenty-four independent labs, was an effect statistically indistinguishable from zero.
+
+2:07 The single, simple "limited resource" story that made this idea so famous in the first place does not reliably replicate at any meaningful scale, once tested properly.
+
+2:18 That doesn't mean the nine o'clock feeling is fake or imagined.
+
+2:22 It means several smaller, genuinely real factors are likely combining, rather than one single depleting battery.
+
+2:29 Psychologists Michael Inzlicht and Brandon Schmeichel proposed that what looks like depletion is actually a shift in motivation and attention, away from effortful "have-to" tasks and toward more immediately rewarding "want-to" ones, as a long day wears on.
+
+2:44 A second, genuinely plausible factor is simple accumulated decision load — the sheer number of small choices a day demands of you, one on top of another.
+
+2:57 A frequently cited example is a study finding parole-board judges granted parole far less often late in a session than right after a break, though it's worth naming clearly that this specific study has real critics, who point to scheduling and case-ordering confounds as an alternative explanation.
+
+3:17 It's suggestive, not proof.
+
+3:22 The third factor is the simplest and most basic one of all: plain circadian and sleep-pressure fatigue, a well-established finding in sleep science entirely independent of any self-control theory whatsoever, which genuinely does make focused, effortful cognitive control measurably harder as an ordinary day goes on, for reasons that have absolutely nothing to do with any limited willpower resource quietly being used up somewhere.
+
+3:46 So self-control isn't a battery quietly draining down to nothing over the course of an ordinary day, and honestly, it probably never really was, even before anyone tested it properly.
+
+3:56 It's more likely a real, overlapping combination of shifting motivation toward more immediately rewarding tasks, a genuine pile-up of accumulated small decisions demanding your attention throughout the day, and ordinary, unglamorous end-of-day fatigue, all pushing in roughly the same direction at once.
+
+4:16 The honest version is considerably less tidy than the battery story, but it's the version that actually held up when it was finally tested properly, at real scale.
+
+4:27 Instead of simply telling yourself you're "out of willpower" by evening and leaving it there, try to honestly identify which of these three specific factors is actually driving it on that particular night.
+
+4:38 If it's motivation quietly shifting toward something more immediately rewarding, schedule the genuinely hard thing earlier in the day instead, well before that pull has a chance to set in.
+
+4:51 If it's decision overload building up, cut a few small daily decisions out of your day entirely, ahead of time, so there's less to compete for later.
+
+5:04 If it's plain, ordinary fatigue, the honest fix isn't more discipline at all, no matter how much you push.
+
+5:10 It's more sleep.
+
+5:14 Your willpower was never a battery running down to empty.
+
+5:17 By nine at night, several real, separate, smaller things were quietly working against you at once.

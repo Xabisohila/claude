@@ -144,3 +144,12 @@ VERDICT: APPROVED — Evidence Archive updated, status → Production
 ══════════════════════════════════════════
 PUBLISHING COMPLETE — Why Bad Habits Are Easier to Build Than Good Ones is ready to voice and generate
 ══════════════════════════════════════════
+
+▶ IMAGE PRODUCTION LOG (2026-08-01)
+
+Voiceover re-synced against the real recording ("hf_20260801_062407_ecfe9bc4-1366-4cf7-8589-ab50f868ef7b.mp3", 5:14.81, 773 words, ~147.3 wpm measured) — 23 of 23 lines matched a detected pause within tolerance (perfect match). See `S01E16 Voice/narrator_resynced.txt` and `S01E16 Images/prompts.md` for the full timestamp-accurate scene list.
+
+All 23 scene timestamps generated in the [[feedback_decoded_human_character_bible]] style (Higgsfield, nano_banana_pro/2k), plus 3 citation cards (Ainslie 1975; Frederick, Loewenstein & O'Donoghue 2002; Kirby & Herrnstein), `cold-open-card.png` regenerated per-episode, `structure-marker-card.png`/`sign-off-card.png` reused unchanged from shared Assets. 1:33 (VALUE SCALE) is a literal copy of 1:14, per the plan's own "reused" note — not a fresh generation.
+
+`thumbnail.png` generated at 2k in the Zenn cream-poster treatment with the Character Bible mascot: torn/conflicted expression (not angry) per [[feedback_decoded_human_thumbnail_action_legibility]], verified legible at a real ~320px downscale before finalizing.
+══════════════════════════════════════════
