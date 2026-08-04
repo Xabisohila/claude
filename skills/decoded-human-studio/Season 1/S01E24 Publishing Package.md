@@ -11,34 +11,34 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: Character Bible mascot in a quiet, empty room, reaching for a snack with no visible stress cue on screen | 22s | Easy | Anchor asset ("THE EMPTY ROOM") — lands on "what was it?"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: mascot hunched at a desk with teal "stress squiggles" around the head, which then dissolve into a large question mark | 35s | Easy | Lands on "quietly overlooked because it doesn't look like a crisis"
+SCENE 03 | 0:25 — Higgsfield generation: mascot hunched at a desk with teal "stress squiggles" around the head, which then dissolve into a large question mark | 35s | Easy | Lands on "quietly overlooked because it doesn't look like a crisis"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2015, researchers led by Andrew Moynihan"
+SCENE 04 | 1:03 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2015, researchers led by Andrew Moynihan"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:09 — Higgsfield generation: schematic head-reveal opens; a flat, low-arousal teal line spiking briefly at a small habitual action, then flattening again | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
+SCENE 05 | 1:07 — Higgsfield generation: schematic head-reveal opens; a flat, low-arousal teal line spiking briefly at a small habitual action, then flattening again | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:04 — On-screen data graphic: a pie-style breakdown showing "45% habitual" behavior tied to a stable, low-engagement context icon | Citation: "Wood, Quinn & Kashy, 2002" | 50s | Easy | Citation card template
+SCENE 06 | 2:02 — On-screen data graphic: a pie-style breakdown showing "45% habitual" behavior tied to a stable, low-engagement context icon | Citation: "Wood, Quinn & Kashy, 2002" | 50s | Easy | Citation card template
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:54 — On-screen data graphic: a "smaller, newer evidence" tag next to a side-by-side "boredom vs. stress" comparison icon | Citation: "smoking-relapse survey data, weaker evidence" | 45s | Easy | Required disclosure of the weaker boredom-vs-stress head-to-head comparison
+SCENE 07 | 2:52 — On-screen data graphic: a "smaller, newer evidence" tag next to a side-by-side "boredom vs. stress" comparison icon | Citation: "smoking-relapse survey data, weaker evidence" | 45s | Easy | Required disclosure of the weaker boredom-vs-stress head-to-head comparison
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:39 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 08 | 3:37 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:45 — Higgsfield generation: mascot catching themselves mid-reach during a quiet moment, eyebrows shifting to "realization" | 55s | Easy | Lands on "which one you're actually dealing with"
+SCENE 09 | 4:25 — Higgsfield generation: mascot catching themselves mid-reach during a quiet moment, eyebrows shifting to "realization" | 55s | Easy | Lands on "which one you're actually dealing with"
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:45 — Higgsfield generation: mascot labeling the moment with a small teal tag reading "bored" instead of "stressed" | 40s | Easy | Actionable-insight beat
+SCENE 10 | 5:27 — Higgsfield generation: mascot labeling the moment with a small teal tag reading "bored" instead of "stressed" | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:25 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 11 | 6:07 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:16 (814 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, flat-line/spike diagram). No Hard-rated scenes.
+Total runtime ~6:21 (827 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, flat-line/spike diagram). No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -98,10 +98,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:05 — What Research Actually Found
-  3:45 — What It Means
-  4:45 — One Actionable Insight
+  0:25 — What Everyone Believes
+  1:03 — What Research Actually Found
+  4:25 — What It Means
+  5:27 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

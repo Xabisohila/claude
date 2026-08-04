@@ -1,25 +1,29 @@
-[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 439 words, ~3:22 at 130 wpm.]
+[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 827 words, ~6:21 at 130 wpm.]
 
-0:00 Nothing stressful happened.
-0:01 No deadline, no bad news, no argument.
-0:04 And yet you're eating something you didn't want, scrolling something you don't care about, opening the fridge for the third time this hour.
-0:15 If it wasn't stress that reached for that — what was it?
-0:20 Stress gets blamed for almost every bad habit — stress eating, stress scrolling, stress spending.
-0:27 It's the default explanation, and it's not wrong, exactly.
-0:31 But researchers who study everyday habitual behavior kept finding the same trigger showing up just as often, quietly overlooked because it doesn't look like a crisis at all.
-0:44 In 2015, researchers led by Andrew Moynihan experimentally induced boredom in participants — nothing dramatic, just a genuinely tedious task — and measured how much they ate afterward compared to a non-bored control group.
-1:00 The bored group ate more, independent of how hungry they actually were.
-1:06 A related study the same year found bored participants would even self-administer mild discomfort rather than sit with nothing to do — the goal wasn't comfort, it was simply escaping the flat, under-stimulated state itself.
-1:22 This fits a much larger pattern.
-1:24 In 2002, Wendy Wood, Jeffrey Quinn, and Deborah Kashy tracked real people's everyday behavior and found that roughly forty-five percent of it was habitual — triggered automatically by a stable, low-engagement context, not by conscious decisions or emotional crises.
-1:42 Boredom is exactly that kind of context: quiet, repetitive, understimulating — a near-perfect breeding ground for automatic behavior to take over.
-1:52 One honest limit here.
-1:54 Some retrospective surveys on smoking relapse list boredom as a trigger as often as stress, but that comparison hasn't been tested with the same experimental rigor as the lab-induced-boredom studies above — it's a newer, smaller research thread, not a settled ranking.
-2:13 What the strongest evidence actually supports is narrower and still surprising: boredom is a genuine, independent habit trigger in its own right, not just a milder cousin of stress.
-2:27 If boredom is quietly driving as much automatic behavior as stress does, then trying to "de-stress" your way out of a habit won't help on the days the real trigger was an empty afternoon, not a hard one.
-2:44 The fix for a stress-triggered habit and a boredom-triggered habit isn't the same fix — which means the first step isn't calming down.
-2:55 It's noticing which one you're actually dealing with.
-2:59 Next time you catch yourself mid-habit, pause and ask one question: was that stress, or was that boredom?
-3:07 If it's boredom, the fix isn't relaxation — it's stimulation.
-3:12 A different kind of engagement is often all it takes to quiet the urge.
-3:18 That's one more piece of being human — decoded.
+0:00 Nothing stressful happened today.
+0:01 No deadline, no bad news, no argument with anyone.
+0:06 And yet you're eating something you didn't even want, scrolling something you don't actually care about, opening the fridge for the third time this hour without a single thought behind it.
+0:20 If it wasn't stress that reached for that — what was it?
+0:25 Stress gets blamed for almost every bad habit you can name — stress eating, stress scrolling, stress spending, stress everything.
+0:35 It's become the default explanation for basically any moment of mindless behavior, and it's not wrong, exactly, stress really does drive plenty of habits.
+0:46 But researchers who study everyday habitual behavior kept running into the same other trigger showing up just as often in their data, quietly overlooked the whole time because it doesn't announce itself the way a crisis does.
+1:03 In 2015, researchers led by Andrew Moynihan experimentally induced boredom in participants under controlled conditions — nothing dramatic, just a genuinely tedious, repetitive task with no real stakes attached to it — and then measured how much they ate afterward compared to a non-bored control group given something more engaging to do.
+1:27 The bored group ate significantly more, and critically, independent of how hungry they actually reported being beforehand.
+1:35 Boredom, in studies like this one, isn't measured by how little is happening around a person, but by how little a task actually engages their attention — which is why a genuinely tedious meeting can trigger the same pull as an empty afternoon at home.
+1:55 A related study published the same year found bored participants would even choose to self-administer mild physical discomfort rather than sit quietly with nothing to do at all — the goal clearly wasn't comfort in that moment, it was simply escaping the flat, under-stimulated state itself, by almost any means available.
+2:19 This fits into a much larger pattern than boredom-eating alone.
+2:24 In 2002, Wendy Wood, Jeffrey Quinn, and Deborah Kashy tracked real people's everyday behavior in detail and found that roughly forty-five percent of it was habitual — triggered automatically by a stable, low-engagement context, rather than by any conscious decision or emotional crisis prompting it in the moment.
+2:46 Notice that this figure has nothing to do with dramatic behavior — checking a phone, opening a cabinet, refreshing a tab are exactly the kind of small, repeated, low-stakes actions this research is describing.
+3:01 Boredom is exactly that kind of context: quiet, repetitive, understimulating, with nothing demanding your attention — which makes it a near-perfect breeding ground for automatic, cue-driven behavior to quietly take over without you noticing the handoff.
+3:18 One honest limit worth flagging here.
+3:21 Some retrospective surveys on smoking relapse list boredom as a relapse trigger just as often as stress, but that specific head-to-head comparison hasn't been tested with anything like the same experimental rigor as the lab-induced-boredom studies described above — it's a newer, considerably smaller research thread, not a settled ranking you should treat as fact.
+3:46 It's also worth noting the two aren't always neatly separable in real life either — a genuinely stressful week can include long stretches of understimulated waiting, and both mechanisms may be firing on the very same afternoon.
+4:03 What the strongest evidence actually supports is narrower than "boredom beats stress," and still genuinely surprising on its own: boredom is a real, independent habit trigger in its own right, operating through its own mechanism, not just a milder cousin of stress riding along on the same pathway.
+4:25 If boredom is quietly driving a meaningful share of automatic behavior right alongside stress, then trying to "de-stress" your way out of a habit won't do much good on the days the real trigger was actually an empty, understimulating afternoon, not a hard one at all.
+4:47 It also means the standard advice for stress — breathe, relax, slow down — can make a boredom-driven urge worse instead of better, since slowing down further is the opposite of what an under-stimulated brain is actually asking for.
+5:05 The fix for a stress-triggered habit and the fix for a boredom-triggered habit aren't the same fix, even though they can look identical from the outside — which means the first useful step isn't calming down.
+5:21 It's correctly noticing which one you're actually dealing with in that specific moment.
+5:27 Next time you catch yourself mid-habit, pause for one second and ask a single question: was that actually stress, or was that boredom in disguise?
+5:39 Keep a short list of two or three genuinely engaging things you can turn to on short notice — not scrolling, something that actually occupies your attention — so a different kind of stimulation is available the moment boredom shows up.
+5:58 If it's boredom, the fix isn't relaxation at all — it's stimulation of some other kind, and often a genuinely different kind of engagement, even a small one, is all it takes to quiet the urge without needing to fight it directly.
+6:17 That's one more piece of being human — decoded.

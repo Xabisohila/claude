@@ -11,34 +11,34 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: a single teal dot on a black network map lighting up, chain reaction lighting up outward like an outbreak map | 22s | Easy | Anchor asset ("THE OUTBREAK MAP") — pure data-graphic, no character needed
 CAMERA: Slow push | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: several Character Bible mascots shown as isolated lightbulbs turning on independently, no visible connection between them | 35s | Medium | Multi-character scene; keep figures simplified/silhouette-level per Character Bible thumbnail-legibility notes
+SCENE 03 | 0:35 — Higgsfield generation: several Character Bible mascots shown as isolated lightbulbs turning on independently, no visible connection between them | 35s | Medium | Multi-character scene; keep figures simplified/silhouette-level per Character Bible thumbnail-legibility notes
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2007, physician-sociologist Nicholas Christakis"
+SCENE 04 | 1:07 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2007, physician-sociologist Nicholas Christakis"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:09 — Higgsfield generation: schematic head-reveal opens on one mascot; teal network graph spreading along connected lines between nodes, clustering visibly around ties | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint; network graph rendered inside the reveal panel
+SCENE 05 | 1:11 — Higgsfield generation: schematic head-reveal opens on one mascot; teal network graph spreading along connected lines between nodes, clustering visibly around ties | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint; network graph rendered inside the reveal panel
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:04 — On-screen data graphic: two side-by-side icons — "simple contagion" (single spark jumping once) vs. "complex contagion" (spark needing three reinforcing touches) | Citation: "Centola & Macy, 2007 · Centola, 2010" | 55s | Easy | Citation card template
+SCENE 06 | 2:06 — On-screen data graphic: two side-by-side icons — "simple contagion" (single spark jumping once) vs. "complex contagion" (spark needing three reinforcing touches) | Citation: "Centola & Macy, 2007 · Centola, 2010" | 55s | Easy | Citation card template
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:59 — On-screen data graphic: the same network graph from Scene 05, now with a second overlay showing "similar people already connected" as an alternate explanation for the same clustering | Citation: "Cohen-Cole & Fletcher, 2008 · Lyons, 2011" | 60s | Medium | Required homophily-confound disclosure — core narrative content, not a footnote; flag for careful side-by-side composition
+SCENE 07 | 3:01 — On-screen data graphic: the same network graph from Scene 05, now with a second overlay showing "similar people already connected" as an alternate explanation for the same clustering | Citation: "Cohen-Cole & Fletcher, 2008 · Lyons, 2011" | 60s | Medium | Required homophily-confound disclosure — core narrative content, not a footnote; flag for careful side-by-side composition
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:59 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 08 | 4:01 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 4:05 — Higgsfield generation: mascot watches a trend appear among several connected friends, pausing before assuming direct cause and effect | 45s | Medium | Multi-character scene
+SCENE 09 | 4:48 — Higgsfield generation: mascot watches a trend appear among several connected friends, pausing before assuming direct cause and effect | 45s | Medium | Multi-character scene
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:50 — Higgsfield generation: mascot notices the same behavior arriving from multiple separate connections before adopting it | 40s | Easy | Actionable-insight beat
+SCENE 10 | 5:33 — Higgsfield generation: mascot notices the same behavior arriving from multiple separate connections before adopting it | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:30 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 11 | 6:00 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:29 (843 narration words at ~130 wpm) including template inserts. Three Medium-rated scenes (Scene 03, Scene 07, Scene 09 — all involve multiple figures or overlaid data). Scene 07 is the most complex composite in this batch; if the dual-overlay renders inconsistently, fall back to two sequential single-overlay data-graphic cards instead of one combined shot. No Hard-rated scenes.
+Total runtime ~6:09 (801 narration words at ~130 wpm) including template inserts. Three Medium-rated scenes (Scene 03, Scene 07, Scene 09 — all involve multiple figures or overlaid data). Scene 07 is the most complex composite in this batch; if the dual-overlay renders inconsistently, fall back to two sequential single-overlay data-graphic cards instead of one combined shot. No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -98,10 +98,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:05 — What Research Actually Found
-  4:05 — What It Means
-  4:50 — One Actionable Insight
+  0:35 — What Everyone Believes
+  1:07 — What Research Actually Found
+  4:43 — What It Means
+  5:30 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

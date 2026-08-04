@@ -11,34 +11,34 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: Character Bible mascot standing rigid, arms crossed, eyebrows slanted asymmetric ("confused"), resisting an off-screen urge | 22s | Easy | Anchor asset ("THE HOLDOUT") — lands on "the urge is louder than it was yesterday"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: mascot standing beside a large teal "STOP" symbol, posture rigid | 35s | Easy | Lands on "pure refusal is treated as the gold standard"
+SCENE 03 | 0:25 — Higgsfield generation: mascot standing beside a large teal "STOP" symbol, posture rigid | 35s | Easy | Lands on "pure refusal is treated as the gold standard"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 1987, psychologist Daniel Wegner"
+SCENE 04 | 1:10 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 1987, psychologist Daniel Wegner"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:09 — Higgsfield generation: schematic head-reveal opens; a teal "white bear" thought icon compresses under a suppressing hand, then springs back larger | 50s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
+SCENE 05 | 1:14 — Higgsfield generation: schematic head-reveal opens; a teal "white bear" thought icon compresses under a suppressing hand, then springs back larger | 50s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:59 — On-screen data graphic: split screen — one side "SUPPRESS" showing the rebounding spring, other side "SUBSTITUTE" showing a smooth redirect to a different action | Citation: "Wegner et al., 1987 · Azrin & Nunn, 1973" | 55s | Easy | Citation card template — lands on habit reversal training
+SCENE 06 | 2:04 — On-screen data graphic: split screen — one side "SUPPRESS" showing the rebounding spring, other side "SUBSTITUTE" showing a smooth redirect to a different action | Citation: "Wegner et al., 1987 · Azrin & Nunn, 1973" | 55s | Easy | Citation card template — lands on habit reversal training
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:54 — On-screen data graphic: a small "real-world effect: smaller & inconsistent" tag next to the rebounding spring icon | Citation: "Abramowitz, Tolin & Street, 2001" | 40s | Easy | Required disclosure of the rebound effect's weaker real-world generalization
+SCENE 07 | 2:59 — On-screen data graphic: a small "real-world effect: smaller & inconsistent" tag next to the rebounding spring icon | Citation: "Abramowitz, Tolin & Street, 2001" | 40s | Easy | Required disclosure of the rebound effect's weaker real-world generalization
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:34 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 08 | 3:39 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:35 — Higgsfield generation: mascot performing a specific substitute action, teal arrow redirecting rather than blocking the original urge | 55s | Easy | Lands on "something specific and ready to do instead"
+SCENE 09 | 4:18 — Higgsfield generation: mascot performing a specific substitute action, teal arrow redirecting rather than blocking the original urge | 55s | Easy | Lands on "something specific and ready to do instead"
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:35 — Higgsfield generation: mascot writing one specific substitute action on an invisible teal notepad | 45s | Easy | Actionable-insight beat
+SCENE 10 | 5:18 — Higgsfield generation: mascot writing one specific substitute action on an invisible teal notepad | 45s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:20 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 11 | 6:03 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:14 (811 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, suppression-rebound visual). No Hard-rated scenes.
+Total runtime ~6:20 (824 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, suppression-rebound visual). No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -98,10 +98,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:05 — What Research Actually Found
-  3:35 — What It Means
-  4:35 — One Actionable Insight
+  0:25 — What Everyone Believes
+  1:10 — What Research Actually Found
+  4:18 — What It Means
+  5:18 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

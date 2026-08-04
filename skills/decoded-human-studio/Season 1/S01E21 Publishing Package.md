@@ -11,34 +11,34 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: the Character Bible mascot reaching for a phone the instant it buzzes, eyebrows neutral, no pause before the motion | 22s | Easy | Anchor asset ("THE REFLEX") — lands on "there was no decision at all"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: three small versions of the mascot side by side — one with a cigarette-shaped prop, one reaching into a snack bowl, one scrolling — visually distinct but posed identically | 40s | Easy | Lands on "different costume every time"
+SCENE 03 | 0:42 — Higgsfield generation: three small versions of the mascot side by side — one with a cigarette-shaped prop, one reaching into a snack bowl, one scrolling — visually distinct but posed identically | 40s | Easy | Lands on "different costume every time"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:10 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2008, neuroscientist Ann Graybiel"
+SCENE 04 | 1:33 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2008, neuroscientist Ann Graybiel"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:14 — Higgsfield generation: schematic head-reveal opens on the mascot; teal three-part loop (cue → action → reward) rendered inside the head-reveal panel, sitting over a simplified basal-ganglia outline | 55s | Medium | Primary mechanism visual — panel stays within the "quarter of the head" constraint per Character Bible
+SCENE 05 | 1:37 — Higgsfield generation: schematic head-reveal opens on the mascot; teal three-part loop (cue → action → reward) rendered inside the head-reveal panel, sitting over a simplified basal-ganglia outline | 55s | Medium | Primary mechanism visual — panel stays within the "quarter of the head" constraint per Character Bible
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:09 — On-screen data graphic: quick icon montage — a dopamine spark (S01E15), a shrinking gap (S01E16), a low-friction starting gate (S01E17), a cue-marked context (S01E20) — each folding into the same teal loop | Citation: "Graybiel, 2008 · Wood & Neal, 2007" | 45s | Medium | Season-synthesis montage — flag stock-footage fallback: if the four-icon composite renders inconsistently, simplify to a single text callout listing the four episode titles instead
+SCENE 06 | 2:32 — On-screen data graphic: quick icon montage — a dopamine spark (S01E15), a shrinking gap (S01E16), a low-friction starting gate (S01E17), a cue-marked context (S01E20) — each folding into the same teal loop | Citation: "Graybiel, 2008 · Wood & Neal, 2007" | 45s | Medium | Season-synthesis montage — flag stock-footage fallback: if the four-icon composite renders inconsistently, simplify to a single text callout listing the four episode titles instead
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:54 — On-screen data graphic: a book icon labeled "Duhigg, 2012 — popularization" next to the teal loop, with a small "not a tested unit" tag | 40s | Easy | Citation/hedge card — required disclosure, not omittable
+SCENE 07 | 3:17 — On-screen data graphic: a book icon labeled "Duhigg, 2012 — popularization" next to the teal loop, with a small "not a tested unit" tag | 40s | Easy | Citation/hedge card — required disclosure, not omittable
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:34 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 08 | 3:57 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:40 — Higgsfield generation: the mascot mid-reach for the phone, frozen, eyebrows shifting to "realization," a teal arrow pointing at the moment just before the reach | 55s | Easy | Lands on "the only fork in the road that actually exists"
+SCENE 09 | 4:36 — Higgsfield generation: the mascot mid-reach for the phone, frozen, eyebrows shifting to "realization," a teal arrow pointing at the moment just before the reach | 55s | Easy | Lands on "the only fork in the road that actually exists"
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:40 — Higgsfield generation: the mascot writing a single word on an invisible teal notepad | 40s | Easy | Actionable-insight beat
+SCENE 10 | 5:33 — Higgsfield generation: the mascot writing a single word on an invisible teal notepad | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:20 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 11 | 6:13 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:20 (823 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, the loop diagram) — feasible within established head-reveal template usage; one Medium-rated montage (Scene 06) with a named stock-simplification fallback. No Hard-rated scenes.
+Total runtime ~6:28 (841 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, the loop diagram) — feasible within established head-reveal template usage; one Medium-rated montage (Scene 06) with a named stock-simplification fallback. No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -98,10 +98,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:10 — What Research Actually Found
-  3:40 — What It Means
-  4:40 — One Actionable Insight
+  0:42 — What Everyone Believes
+  1:33 — What Research Actually Found
+  4:36 — What It Means
+  5:33 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

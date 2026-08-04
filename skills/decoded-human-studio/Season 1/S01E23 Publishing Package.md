@@ -11,34 +11,34 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: Character Bible mascot staring up at a huge, distant, teal-outlined goal marker, shoulders low | 22s | Easy | Anchor asset ("THE DISTANT GOAL") — lands on "one of them is still going"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: a second, smaller mascot checking off a tiny box on a simple tracker, satisfied expression | 35s | Easy | Lands on "the opposite lever actually works"
+SCENE 03 | 0:33 — Higgsfield generation: a second, smaller mascot checking off a tiny box on a simple tracker, satisfied expression | 35s | Easy | Lands on "the opposite lever actually works"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2011, organizational psychologists Teresa Amabile"
+SCENE 04 | 1:14 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2011, organizational psychologists Teresa Amabile"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:09 — Higgsfield generation: schematic head-reveal opens; teal progress bar filling in a satisfying arc, small checkmark pulsing at each step | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
+SCENE 05 | 1:18 — Higgsfield generation: schematic head-reveal opens; teal progress bar filling in a satisfying arc, small checkmark pulsing at each step | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:04 — On-screen data graphic: a coffee loyalty card with stamps filling in, purchase speed visibly accelerating near the end | Citation: "Kivetz, Urminsky & Zheng, 2006" | 50s | Easy | Citation card template — the goal-gradient field study
+SCENE 06 | 2:13 — On-screen data graphic: a coffee loyalty card with stamps filling in, purchase speed visibly accelerating near the end | Citation: "Kivetz, Urminsky & Zheng, 2006" | 50s | Easy | Citation card template — the goal-gradient field study
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:54 — On-screen data graphic: a progress bar plateauing, a small "goal licensing" tag appearing as the mascot eases off | Citation: "Fishbach & Dhar, 2005" | 45s | Easy | Required disclosure of the goal-licensing boundary condition
+SCENE 07 | 3:03 — On-screen data graphic: a progress bar plateauing, a small "goal licensing" tag appearing as the mascot eases off | Citation: "Fishbach & Dhar, 2005" | 45s | Easy | Required disclosure of the goal-licensing boundary condition
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:39 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 08 | 3:48 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:45 — Higgsfield generation: mascot checking a small visible tracker, eyebrows lifting into "realization" | 55s | Easy | Lands on "proof, in front of you, that today counted"
+SCENE 09 | 4:36 — Higgsfield generation: mascot checking a small visible tracker, eyebrows lifting into "realization" | 55s | Easy | Lands on "proof, in front of you, that today counted"
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:40 — Higgsfield generation: mascot marking one visible checkmark on an invisible teal tracker | 40s | Easy | Actionable-insight beat
+SCENE 10 | 5:31 — Higgsfield generation: mascot marking one visible checkmark on an invisible teal tracker | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:20 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 11 | 6:11 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:12 (806 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, progress-bar diagram). No Hard-rated scenes.
+Total runtime ~6:08 (799 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, progress-bar diagram). No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -98,10 +98,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:05 — What Research Actually Found
-  3:45 — What It Means
-  4:40 — One Actionable Insight
+  0:33 — What Everyone Believes
+  1:14 — What Research Actually Found
+  4:36 — What It Means
+  5:31 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

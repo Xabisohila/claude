@@ -11,34 +11,34 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: Character Bible mascot stands between two signs — "Expert Recommends" with a single figure, "4,312 Reviews" with a star rating — walking toward the second | 22s | Easy | Anchor asset ("THE TWO SIGNS") — lands on "safer than one somebody who actually knows"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: mascot imagines a large crowd average magically converging on "the truth," a clean teal checkmark appearing | 35s | Easy | Lands on "a serious crack in it"
+SCENE 03 | 0:36 — Higgsfield generation: mascot imagines a large crowd average magically converging on "the truth," a clean teal checkmark appearing | 35s | Easy | Lands on "a serious crack in it"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 1907, Francis Galton"
+SCENE 04 | 1:16 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 1907, Francis Galton"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:09 — Higgsfield generation: schematic head-reveal opens; many small independent teal dots converging cleanly on a true average | 40s | Medium | Primary mechanism visual, part 1 — panel stays within quarter-head constraint
+SCENE 05 | 1:20 — Higgsfield generation: schematic head-reveal opens; many small independent teal dots converging cleanly on a true average | 40s | Medium | Primary mechanism visual, part 1 — panel stays within quarter-head constraint
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:49 — On-screen data graphic: a bandwagon-heuristic icon — one endorsement multiplying into many without any credibility check | Citation: "Metzger, Flanagin & Medders, 2010" | 40s | Easy | Citation card template
+SCENE 06 | 2:00 — On-screen data graphic: a bandwagon-heuristic icon — one endorsement multiplying into many without any credibility check | Citation: "Metzger, Flanagin & Medders, 2010" | 40s | Easy | Citation card template
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:29 — Higgsfield generation (continuing head-reveal): a second version of the dot diagram where dots visibly cluster after an early dot, pulled off the true center | Citation: "Muchnik, Aral & Taylor, 2013" | 55s | Medium | Required herding/independence-violation disclosure — core narrative content, not a footnote
+SCENE 07 | 2:40 — Higgsfield generation (continuing head-reveal): a second version of the dot diagram where dots visibly cluster after an early dot, pulled off the true center | Citation: "Muchnik, Aral & Taylor, 2013" | 55s | Medium | Required herding/independence-violation disclosure — core narrative content, not a footnote
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:24 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 08 | 3:35 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:30 — Higgsfield generation: mascot looks at a star rating with a skeptical "curious" expression, noticing the earliest reviews specifically | 45s | Easy | Lands on "a rough consensus that got a running start"
+SCENE 09 | 3:41 — Higgsfield generation: mascot looks at a star rating with a skeptical "curious" expression, noticing the earliest reviews specifically | 45s | Easy | Lands on "a rough consensus that got a running start"
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:15 — Higgsfield generation: mascot scrolls past the star average to read individual written reviews instead | 40s | Easy | Actionable-insight beat
+SCENE 10 | 4:54 — Higgsfield generation: mascot scrolls past the star average to read individual written reviews instead | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 4:55 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 11 | 5:41 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:25 (837 narration words at ~130 wpm) including template inserts. Two Medium-rated scenes (Scene 05, Scene 07 — the converging-vs-herded dot diagram is the episode's central visual and carries the mandatory complication). No Hard-rated scenes.
+Total runtime ~6:21 (826 narration words at ~130 wpm) including template inserts. Two Medium-rated scenes (Scene 05, Scene 07 — the converging-vs-herded dot diagram is the episode's central visual and carries the mandatory complication). No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -98,10 +98,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:05 — What Research Actually Found
-  3:30 — What It Means
-  4:15 — One Actionable Insight
+  0:36 — What Everyone Believes
+  1:16 — What Research Actually Found
+  4:34 — What It Means
+  5:41 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

@@ -11,34 +11,34 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: Character Bible mascot picks the head-of-table seat without thinking, then picks a slightly nicer chair over an identical one in a waiting room | 22s | Easy | Anchor asset ("THE PRACTICAL CHOICE") — lands on "you'd never admit to running"
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: mascot imagined weighing pros and cons on a neutral scale, purely rational | 35s | Easy | Lands on "including to themselves"
+SCENE 03 | 0:26 — Higgsfield generation: mascot imagined weighing pros and cons on a neutral scale, purely rational | 35s | Easy | Lands on "including to themselves"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2015, Cameron Anderson"
+SCENE 04 | 1:02 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 2015, Cameron Anderson"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:09 — Higgsfield generation: schematic head-reveal opens; a small teal status-tracking dial quietly ticking in the background while the mascot's visible "reasoning" happens in the foreground | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
+SCENE 05 | 1:06 — Higgsfield generation: schematic head-reveal opens; a small teal status-tracking dial quietly ticking in the background while the mascot's visible "reasoning" happens in the foreground | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:04 — On-screen data graphic: a rapid automatic-perception readout — status assessed in a room before a deliberate thought forms | Citation: "Fiske, 2010" | 45s | Easy | Citation card template
+SCENE 06 | 2:01 — On-screen data graphic: a rapid automatic-perception readout — status assessed in a room before a deliberate thought forms | Citation: "Fiske, 2010" | 45s | Easy | Citation card template
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:49 — On-screen data graphic: a "single dominant review" tag beside a stack of underlying studies, plus a small "varies by individual & culture" tag | Citation: "Anderson, Hildreth & Howland, 2015" | 45s | Easy | Required disclosure of single-review reliance and individual/cultural variability
+SCENE 07 | 2:46 — On-screen data graphic: a "single dominant review" tag beside a stack of underlying studies, plus a small "varies by individual & culture" tag | Citation: "Anderson, Hildreth & Howland, 2015" | 45s | Easy | Required disclosure of single-review reliance and individual/cultural variability
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:34 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 08 | 3:31 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:40 — Higgsfield generation: mascot looks back at the chair choice from the cold open, realization expression, teal dial now visible instead of hidden | 50s | Easy | Lands on "which of my decisions today were actually about status"
+SCENE 09 | 3:37 — Higgsfield generation: mascot looks back at the chair choice from the cold open, realization expression, teal dial now visible instead of hidden | 50s | Easy | Lands on "which of my decisions today were actually about status"
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:30 — Higgsfield generation: mascot tags one earlier decision with a small teal "status" label, honestly | 40s | Easy | Actionable-insight beat
+SCENE 10 | 5:04 — Higgsfield generation: mascot tags one earlier decision with a small teal "status" label, honestly | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:10 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 11 | 5:41 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:16 (815 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, background status-dial diagram). No Hard-rated scenes.
+Total runtime ~6:09 (801 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 05, background status-dial diagram). No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -98,10 +98,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:05 — What Research Actually Found
-  3:40 — What It Means
-  4:30 — One Actionable Insight
+  0:26 — What Everyone Believes
+  1:02 — What Research Actually Found
+  4:24 — What It Means
+  5:21 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

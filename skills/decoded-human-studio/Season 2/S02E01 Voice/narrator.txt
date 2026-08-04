@@ -1,27 +1,30 @@
-[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 474 words, ~3:38 at 130 wpm.]
+[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 788 words, ~6:03 at 130 wpm.]
 
-0:00 Nobody wrote this rule down.
-0:02 Nobody taught it in school.
-0:04 And yet every single person in this elevator instantly knows something is wrong the moment someone faces the wrong way.
-0:13 Where did that rule even come from — and why does breaking it feel so physically uncomfortable?
-0:21 It's tempting to assume social rules like this must have been explicitly taught — by parents, by culture, by trial and error over a lifetime.
-0:33 But social psychologists have spent decades showing that most of the rules governing your daily behavior were never taught directly at all.
-0:43 You absorbed them by watching, and you're still absorbing new ones every day without realizing it.
-0:50 In 1990, psychologist Robert Cialdini and colleagues ran a field experiment on littering and found something that reshaped how researchers think about social rules.
-1:01 There are actually two separate kinds of norms operating on you at once.
-1:07 Descriptive norms are what people actually do — if everyone around you litters, you're more likely to litter too, simply because that's the observed baseline.
-1:19 Injunctive norms are what people approve or disapprove of — even if nobody's littering right now, knowing it's frowned upon shapes your behavior independently.
-1:30 These two tracks don't always agree, and both are pulling on you constantly, mostly below conscious notice.
-1:38 Long before that, in the 1960s, sociologist Harold Garfinkel ran what became known as breaching experiments — deliberately violating small unstated social rules, like standing unusually close during a normal conversation, just to see what happened.
-1:54 The reaction was almost never neutral.
-1:57 People got confused, defensive, sometimes visibly distressed — proof that a norm was operating the entire time, invisible until someone broke it.
-2:07 One honest complication.
-2:09 Showing people a descriptive norm can backfire.
-2:12 A well-known 2007 study on household energy use found that when high-energy-use households were shown that their usage was above average, some of them didn't decrease — they crept toward the average from below, essentially licensed by learning the "bad" behavior was actually common.
-2:32 Norms don't just enforce good behavior automatically.
-2:36 Sometimes revealing one can normalize the behavior you were trying to discourage.
-2:41 If two separate systems — what people actually do, and what people think is right — are shaping your behavior at the same time, then noticing you're following a rule is the first step to noticing which kind it actually is.
-3:00 A rule you follow because "everyone does it" and a rule you follow because "it's right" can look identical from the outside and feel completely different once you actually check.
-3:14 Next time you catch yourself following an unwritten rule, ask which kind it is — are you doing it because it's common, or because you actually believe it's right?
-3:27 Once you can tell the difference, you get to decide which rules are actually yours.
-3:34 That's one more piece of being human — decoded.
+0:00 Nobody wrote this rule down anywhere.
+0:02 Nobody taught it in school, or in a class, or even out loud, ever.
+0:09 And yet every single person standing in this elevator instantly knows something is wrong the moment someone turns to face the wrong way.
+0:19 Where did that rule even come from in the first place — and why does breaking it feel so physically uncomfortable, in your actual body, not just your thoughts?
+0:33 It's tempting to assume social rules like this one must have been explicitly taught to you at some point — by parents correcting you, by culture shaping you gradually, by trial and error over a whole lifetime of small corrections.
+0:51 But social psychologists have spent decades documenting something different: most of the rules actually governing your daily behavior were never taught to you directly at all, not once, by anyone.
+1:05 You absorbed them purely by watching everyone else, and you're still absorbing brand-new ones every single day, right now, without ever consciously realizing it's happening.
+1:17 In 1990, psychologist Robert Cialdini and colleagues ran a now-famous field experiment on littering behavior and found something that genuinely reshaped how researchers think about social rules ever since.
+1:30 There are actually two separate kinds of norms operating on you at the exact same time, quietly, in parallel.
+1:39 Descriptive norms are simply what people actually do — if everyone around you litters, you become more likely to litter too, purely because that's the observed baseline you're picking up on.
+1:53 Injunctive norms are a different thing entirely: what people approve or disapprove of — even if nobody's littering right in front of you at this moment, just knowing it's frowned upon shapes your behavior independently, on its own track.
+2:11 The same study found that showing people a descriptive norm alongside a visible example of it being violated actually backfired, strengthening the sense that violating it was normal — which is part of why anti-littering campaigns tend to work best when they show clean environments, not overflowing trash cans.
+2:34 These two tracks don't always agree with each other, and both are pulling on you constantly, almost always below the level of conscious notice.
+2:45 Long before Cialdini's work, back in the 1960s, sociologist Harold Garfinkel ran what became known as breaching experiments — deliberately violating small, entirely unstated social rules, like standing noticeably too close during an ordinary conversation, purely to observe what happened next.
+3:04 The reaction was almost never neutral, not once.
+3:07 People got visibly confused, defensive, sometimes genuinely distressed by something they couldn't quite name — direct proof that a norm had been silently operating the whole time, completely invisible until the exact moment someone broke it.
+3:24 Some of Garfinkel's own students reported that even their families struggled to articulate exactly what felt wrong when a rule was broken in front of them — evidence that the rule itself lived below the level of language, not just below conscious attention.
+3:44 One honest complication worth knowing about.
+3:47 Showing people a descriptive norm doesn't always help, and can genuinely backfire.
+3:52 A well-known 2007 study on household energy use found that when low-energy-use households were shown that their usage was already below average, some of them actually increased their usage afterward — creeping upward toward the average, essentially licensed by learning that using more was actually the common, normal thing to do.
+4:16 The fix researchers eventually landed on was pairing the descriptive norm with a clear injunctive signal at the same time — showing people both what's common and what's actually approved of, so low-usage households don't quietly read permission into the data.
+4:35 Norms don't just enforce good behavior automatically in one clean direction.
+4:40 Sometimes simply revealing one can normalize the exact behavior you were originally trying to discourage.
+4:47 If two entirely separate systems — what people actually do, and what people genuinely think is right — are shaping your behavior at the very same time, then simply noticing you're following a rule is the first real step toward noticing which kind it actually is underneath.
+5:08 A rule you follow purely because "everyone does it" and a rule you follow because "it's actually right" can look completely identical from the outside, and yet feel entirely different the moment you actually stop and check which one is doing the pulling.
+5:28 Next time you catch yourself following an unwritten rule of any kind, stop and ask which kind it actually is — are you doing it purely because it's common, or because you genuinely believe, on reflection, that it's right?
+5:46 Once you can reliably tell the difference between the two, you finally get to decide which rules are actually yours to keep, and which ones were just borrowed.
+5:59 That's one more piece of being human — decoded.

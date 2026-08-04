@@ -14,37 +14,37 @@ CAMERA: Static | TRANSITION: Cut → Scene 03
 SCENE 03 | 0:20 — Higgsfield generation: same mascot hours later, visibly off, an unrelated small task going worse than usual | 22s | Easy | Continuation of THE SMALL THING beat
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 0:30 — Higgsfield generation: mascot imagines a battery icon draining steadily across a clock face | 35s | Easy | Lands on "hasn't held up nearly as well as it once seemed to"
+SCENE 04 | 0:18 — Higgsfield generation: mascot imagines a battery icon draining steadily across a clock face | 35s | Easy | Lands on "hasn't held up nearly as well as it once seemed to"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:10 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "the willpower battery model"
+SCENE 05 | 1:06 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "the willpower battery model"
 CAMERA: Static | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 1:14 — On-screen data graphic: battery icon crossed out with a small citation tag | Citation: "Hagger et al., 2016 — previously covered in S01E18" | 30s | Easy | Required disclosure — explicitly sets aside ego depletion before introducing the real mechanism
+SCENE 06 | 1:10 — On-screen data graphic: battery icon crossed out with a small citation tag | Citation: "Hagger et al., 2016 — previously covered in S01E18" | 30s | Easy | Required disclosure — explicitly sets aside ego depletion before introducing the real mechanism
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 1:44 — Higgsfield generation: schematic head-reveal opens; teal dual-waveform diagram — a rising-then-falling cognitive curve alongside a mood-tint spreading outward from one early point | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
+SCENE 07 | 1:40 — Higgsfield generation: schematic head-reveal opens; teal dual-waveform diagram — a rising-then-falling cognitive curve alongside a mood-tint spreading outward from one early point | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
 CAMERA: Slow push | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 2:39 — On-screen data graphic: two labeled peaks on the cognitive curve — "morning-type" and "evening-type" — diverging | Citation: "Schmidt, Collette, Cajochen & Peigneux, 2007" | 45s | Easy | Required chronotype-variation disclosure
+SCENE 08 | 2:35 — On-screen data graphic: two labeled peaks on the cognitive curve — "morning-type" and "evening-type" — diverging | Citation: "Schmidt, Collette, Cajochen & Peigneux, 2007" | 45s | Easy | Required chronotype-variation disclosure
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:24 — On-screen data graphic: a small annoyance icon at 7am tinting a neutral event at 2pm the same teal color | Citation: "Clore & Huntsinger, 2007" | 40s | Easy | Mood-congruent carryover visual
+SCENE 09 | 3:20 — On-screen data graphic: a small annoyance icon at 7am tinting a neutral event at 2pm the same teal color | Citation: "Clore & Huntsinger, 2007" | 40s | Easy | Mood-congruent carryover visual
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:04 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 10 | 5:02 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 4:10 — Higgsfield generation: mascot notices the mood-tint fading as they consciously reset, eyebrows shift to "realization" | 45s | Easy | Lands on "a lens you can consciously notice and set back down"
+SCENE 11 | 5:08 — Higgsfield generation: mascot notices the mood-tint fading as they consciously reset, eyebrows shift to "realization" | 45s | Easy | Lands on "a lens you can consciously notice and set back down"
 CAMERA: Static | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 4:55 — Higgsfield generation: mascot deliberately performs one small positive action early, teal tint visibly shifting | 40s | Easy | Actionable-insight beat
+SCENE 12 | 5:36 — Higgsfield generation: mascot deliberately performs one small positive action early, teal tint visibly shifting | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 13
 
-SCENE 13 | 5:35 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 13 | 6:16 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:23 (831 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 07, dual-waveform diagram). No Hard-rated scenes.
+Total runtime ~6:14 (811 narration words at ~130 wpm) including template inserts. One Medium-rated scene (Scene 07, dual-waveform diagram). No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -104,10 +104,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:10 — What Research Actually Found
-  3:55 — What It Means
-  4:55 — One Actionable Insight
+  0:18 — What Everyone Believes
+  1:06 — What Research Actually Found
+  4:53 — What It Means
+  5:36 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

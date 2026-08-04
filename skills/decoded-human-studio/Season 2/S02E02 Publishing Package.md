@@ -11,37 +11,37 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: Character Bible mascot outside two restaurants — one empty, one with a short line of other mascots — drifting toward the line | 22s | Medium | Anchor asset ("THE LINE") — multi-character scene; keep line figures simplified/silhouette-level to preserve legibility per Character Bible thumbnail-scale testing
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: mascot imagined as a fully independent, solo figure on a neutral scale, unaffected by anyone nearby | 35s | Easy | Lands on "it doesn't even require anyone to pressure you"
+SCENE 03 | 0:33 — Higgsfield generation: mascot imagined as a fully independent, solo figure on a neutral scale, unaffected by anyone nearby | 35s | Easy | Lands on "it doesn't even require anyone to pressure you"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 1936, psychologist Muzafer Sherif"
+SCENE 04 | 1:10 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 1936, psychologist Muzafer Sherif"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:09 — Higgsfield generation: schematic head-reveal opens; teal diagram shows a single dot (private judgment) drifting toward a cluster of other dots, staying near the cluster after they vanish | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
+SCENE 05 | 1:14 — Higgsfield generation: schematic head-reveal opens; teal diagram shows a single dot (private judgment) drifting toward a cluster of other dots, staying near the cluster after they vanish | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:04 — On-screen data graphic: two labeled forces — "informational" and "normative" — splitting from one arrow | Citation: "Deutsch & Gerard, 1955" | 45s | Easy | Citation card template
+SCENE 06 | 2:09 — On-screen data graphic: two labeled forces — "informational" and "normative" — splitting from one arrow | Citation: "Deutsch & Gerard, 1955" | 45s | Easy | Citation card template
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:49 — Higgsfield generation: a room filling with smoke, mascots reacting slowly because others in the room stay calm | Citation: "Latané & Darley, 1968" | 50s | Medium | Multi-character scene; flag stock-footage fallback (smoke-filled-room stock B-roll) if generation renders inconsistently across figures
+SCENE 07 | 2:54 — Higgsfield generation: a room filling with smoke, mascots reacting slowly because others in the room stay calm | Citation: "Latané & Darley, 1968" | 50s | Medium | Multi-character scene; flag stock-footage fallback (smoke-filled-room stock B-roll) if generation renders inconsistently across figures
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:39 — On-screen data graphic: a small "ambiguity required" tag next to a crossed-out "certain situation" icon | 30s | Easy | Required disclosure of the ambiguity-dependence boundary condition
+SCENE 08 | 3:44 — On-screen data graphic: a small "ambiguity required" tag next to a crossed-out "certain situation" icon | 30s | Easy | Required disclosure of the ambiguity-dependence boundary condition
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 4:09 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 09 | 5:03 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:15 — Higgsfield generation: mascot facing an ambiguous decision, checking what nearby strangers are doing before acting | 40s | Easy | Lands on "a crowd's confidence can spread just as easily as a crowd's confusion"
+SCENE 10 | 5:09 — Higgsfield generation: mascot facing an ambiguous decision, checking what nearby strangers are doing before acting | 40s | Easy | Lands on "a crowd's confidence can spread just as easily as a crowd's confusion"
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 4:55 — Higgsfield generation: mascot pauses, checks their own read on a situation before following the group | 40s | Easy | Actionable-insight beat
+SCENE 11 | 5:30 — Higgsfield generation: mascot pauses, checks their own read on a situation before following the group | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 12
 
-SCENE 12 | 5:35 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 12 | 6:10 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:26 (838 narration words at ~130 wpm) including template inserts. Two Medium-rated scenes (Scene 02, Scene 07 — both multi-character; Scene 07 carries a named stock-footage fallback). One Medium-rated diagram (Scene 05). No Hard-rated scenes.
+Total runtime ~6:06 (794 narration words at ~130 wpm) including template inserts. Two Medium-rated scenes (Scene 02, Scene 07 — both multi-character; Scene 07 carries a named stock-footage fallback). One Medium-rated diagram (Scene 05). No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -101,10 +101,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:05 — What Research Actually Found
-  4:15 — What It Means
-  4:55 — One Actionable Insight
+  0:33 — What Everyone Believes
+  1:10 — What Research Actually Found
+  4:49 — What It Means
+  5:30 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

@@ -1,28 +1,31 @@
-[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 481 words, ~3:42 at 130 wpm.]
+[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 794 words, ~6:06 at 130 wpm.]
 
-0:00 Same menu.
-0:00 Same prices.
-0:01 Probably the same food.
-0:03 And you still walk toward the one with a line, past the empty one, without ever asking yourself why.
-0:12 You didn't decide that restaurant was better.
-0:15 You just watched what strangers were doing and quietly copied it.
-0:20 Most of us like to think our choices are our own — that we'd notice if a crowd of strangers was steering our behavior.
-0:31 Copying other people feels like something that happens to other, less independent-minded people.
-0:37 But one of psychology's oldest and most quietly unsettling findings says otherwise, and it doesn't even require anyone to pressure you.
-0:47 In 1936, psychologist Muzafer Sherif ran a study using a strange optical illusion — a stationary point of light in a dark room appears to drift on its own.
-1:00 Since there's no correct answer to how far it moves, Sherif asked people to estimate it alone first, then again in a group.
-1:11 Their private estimates drifted toward the group's estimate — and when tested alone again later, the shift stuck.
-1:19 They'd absorbed the group's answer as if it were their own.
-1:24 In 1955, psychologists Morton Deutsch and Harold Gerard explained why this happens by identifying two distinct forces at work.
-1:33 One is informational — when a situation is genuinely uncertain, other people's behavior becomes evidence about reality itself, not just social pressure to conform.
-1:44 The other is normative — going along to avoid standing out.
-1:49 Sherif's drifting-light study is a clean example of the first kind: people weren't afraid of judgment, they were using the group as information because they honestly didn't know the answer.
-2:03 This isn't just a lab curiosity.
-2:06 In 1968, Bibb Latané and John Darley found the same pattern in something far more consequential — when a room filled with smoke, people were dramatically slower to react if others in the room stayed calm, reading the group's inaction as evidence the situation wasn't actually dangerous.
-2:28 One honest limit worth naming: this pull is strongest specifically under genuine ambiguity.
-2:34 When you have clear personal knowledge or a strong existing preference, a crowd of strangers loses most of its influence over you.
-2:44 If uncertainty is the actual trigger, then the moments you're most likely to blindly copy strangers are exactly the moments you feel least sure of yourself — which means a crowd's confidence can spread just as easily as a crowd's confusion.
-3:03 A room full of people who don't know what's happening can make you certain nothing's wrong, purely by all looking equally unbothered.
-3:13 Next time you notice yourself drifting toward what a crowd is doing, ask a single question: am I actually sure, or am I just uncertain and borrowing their certainty?
-3:26 In a genuinely ambiguous moment, that pause is the only thing standing between you and the light that was never really moving at all.
-3:37 That's one more piece of being human — decoded.
+0:00 Same menu, more or less.
+0:02 Same prices, give or take.
+0:04 Probably even the same food coming out of a similar kitchen.
+0:09 And you still walk straight toward the one with a line out front, right past the empty one next door, without ever once asking yourself why.
+0:21 You didn't actually decide that restaurant was better than the other.
+0:26 You just watched what a handful of strangers were doing, and quietly, automatically, copied it.
+0:33 Most of us like to think our choices are entirely our own — that we'd surely notice if a crowd of complete strangers was quietly steering our behavior in a given direction.
+0:48 Copying other people feels like something that happens to other, somehow less independent-minded people, not to us specifically.
+0:56 But one of psychology's oldest and most quietly unsettling findings says something rather different, and unsettlingly, it doesn't even require a single person to actively pressure you into anything.
+1:10 In 1936, psychologist Muzafer Sherif ran a study using a genuinely strange optical illusion known as the autokinetic effect — a completely stationary point of light in an otherwise dark room appears to drift on its own, even though it never actually moves at all.
+1:30 Since there's no correct, objective answer to how far it moves, Sherif asked people to privately estimate the distance alone first, and then again after hearing a group's estimates.
+1:44 Their private estimates drifted noticeably toward whatever the group had settled on — and when tested completely alone again some time later, the shift held, it didn't snap back.
+1:57 The effect persisted even a year later in follow-up testing, and it passed on to new individuals who joined the group afterward and had never heard the original estimate directly — inherited secondhand, almost like a private tradition.
+2:15 They had genuinely absorbed the group's answer, treating it as their own private judgment from then on.
+2:23 In 1955, psychologists Morton Deutsch and Harold Gerard explained precisely why this happens by identifying two genuinely distinct psychological forces at work underneath it.
+2:34 One is informational — when a situation is genuinely uncertain, other people's behavior quietly becomes evidence about reality itself, not merely social pressure to conform outwardly.
+2:46 The other is normative — going along purely to avoid standing out or looking foolish, regardless of what you privately believe.
+2:55 Both forces can operate on the same decision at once, which is part of why it's often hard to tell, even from the inside, whether you copied someone because you believed they were right, or because you didn't want to stand out.
+3:15 Sherif's drifting-light study is a remarkably clean example of the first kind specifically: people in that room weren't afraid of anyone's judgment, they were genuinely using the group as information, because they honestly, sincerely didn't know the right answer themselves.
+3:33 This isn't merely a lab curiosity confined to light and dark rooms, either.
+3:39 In 1968, Bibb Latané and John Darley found the exact same underlying pattern in something far more consequential — when a room began filling with smoke, people were dramatically slower to react and evacuate if the other people around them stayed visibly calm, reading the group's own lack of reaction as real evidence the situation genuinely wasn't dangerous after all.
+4:07 In the original version of that study, participants who were alone in the room reported the smoke almost immediately, nearly every time — it was only the presence of calm others that slowed the response, not the smoke itself.
+4:25 One honest limit worth naming clearly: this pull is strongest specifically under genuine ambiguity, when you truly don't know what's going on.
+4:35 When you have clear personal knowledge of a situation, or a strong existing preference already formed, a crowd of complete strangers loses most of its influence over you almost entirely.
+4:49 If uncertainty is genuinely the actual trigger behind all of this, then the moments you're most likely to blindly copy a crowd of strangers are exactly the moments you privately feel least sure of yourself — which means a crowd's calm confidence can spread through a room just as easily and just as invisibly as a crowd's confusion can.
+5:16 A room full of people who genuinely have no idea what's happening can still make you feel certain nothing is wrong, purely by everyone present looking equally unbothered on the surface.
+5:30 Next time you notice yourself drifting toward whatever a crowd around you is doing, stop and ask yourself a single honest question: am I actually sure about this, or am I genuinely uncertain and quietly borrowing their apparent certainty instead?
+5:49 In a truly ambiguous moment, that one small pause is the only thing standing between you and the light that, all along, was never really moving at all.
+6:02 That's one more piece of being human — decoded.

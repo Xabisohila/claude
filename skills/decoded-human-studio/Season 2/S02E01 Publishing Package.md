@@ -11,34 +11,34 @@ CAMERA: Static | TRANSITION: Cut → Scene 02
 SCENE 02 | 0:08 — Higgsfield generation: Character Bible mascot in an elevator, facing backward toward two other mascots, all three eyebrows registering discomfort | 22s | Medium | Anchor asset ("THE ELEVATOR") — two-character interaction scene per Character Bible testing notes; flag composition carefully to keep both heads legible in a tight frame
 CAMERA: Static | TRANSITION: Cut → Scene 03
 
-SCENE 03 | 0:30 — Higgsfield generation: mascot imagines a rulebook floating in the air, which dissolves into nothing | 35s | Easy | Lands on "you're still absorbing new ones every day"
+SCENE 03 | 0:33 — Higgsfield generation: mascot imagines a rulebook floating in the air, which dissolves into nothing | 35s | Easy | Lands on "you're still absorbing new ones every day"
 CAMERA: Static | TRANSITION: Cut → Scene 04
 
-SCENE 04 | 1:05 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 1990, psychologist Robert Cialdini"
+SCENE 04 | 1:17 — Structure marker card (Template): "Evidence → Mechanism → Meaning" | 4s | Easy | Permanent template — lands on "In 1990, psychologist Robert Cialdini"
 CAMERA: Static | TRANSITION: Cut → Scene 05
 
-SCENE 05 | 1:09 — Higgsfield generation: schematic head-reveal opens; teal diagram splits into two labeled parallel tracks — "what people do" and "what people approve of" | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
+SCENE 05 | 1:21 — Higgsfield generation: schematic head-reveal opens; teal diagram splits into two labeled parallel tracks — "what people do" and "what people approve of" | 55s | Medium | Primary mechanism visual — panel stays within quarter-head constraint
 CAMERA: Slow push | TRANSITION: Cut → Scene 06
 
-SCENE 06 | 2:04 — On-screen data graphic: a breaching-experiment scenario — mascot standing unusually close in conversation, other mascot visibly distressed | Citation: "Garfinkel, 1967" | 45s | Medium | Two-character interaction scene; flag composition per Character Bible testing notes
+SCENE 06 | 2:16 — On-screen data graphic: a breaching-experiment scenario — mascot standing unusually close in conversation, other mascot visibly distressed | Citation: "Garfinkel, 1967" | 45s | Medium | Two-character interaction scene; flag composition per Character Bible testing notes
 CAMERA: Static | TRANSITION: Cut → Scene 07
 
-SCENE 07 | 2:49 — On-screen data graphic: household energy-use bars, a high-usage household creeping toward a shown "average" line instead of dropping | Citation: "Schultz et al., 2007 — boomerang effect" | 50s | Easy | Required disclosure of the norm-boomerang complication
+SCENE 07 | 3:01 — On-screen data graphic: household energy-use bars, a high-usage household creeping toward a shown "average" line instead of dropping | Citation: "Schultz et al., 2007 — boomerang effect" | 50s | Easy | Required disclosure of the norm-boomerang complication
 CAMERA: Static | TRANSITION: Cut → Scene 08
 
-SCENE 08 | 3:39 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
+SCENE 08 | 3:51 — Higgsfield generation: head-reveal panel closes | 6s | Easy | Transition beat
 CAMERA: Static | TRANSITION: Cut → Scene 09
 
-SCENE 09 | 3:45 — Higgsfield generation: mascot watching two invisible teal tracks pulling at a mundane choice (waiting in line) | 50s | Easy | Lands on "which kind it actually is"
+SCENE 09 | 3:57 — Higgsfield generation: mascot watching two invisible teal tracks pulling at a mundane choice (waiting in line) | 50s | Easy | Lands on "which kind it actually is"
 CAMERA: Static | TRANSITION: Cut → Scene 10
 
-SCENE 10 | 4:35 — Higgsfield generation: mascot labels a moment with two small teal tags — "what's common" and "what's approved" | 40s | Easy | Actionable-insight beat
+SCENE 10 | 5:32 — Higgsfield generation: mascot labels a moment with two small teal tags — "what's common" and "what's approved" | 40s | Easy | Actionable-insight beat
 CAMERA: Static | TRANSITION: Cut → Scene 11
 
-SCENE 11 | 5:15 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
+SCENE 11 | 5:53 — Structure marker card (Template): sign-off card | 8s | Easy | Permanent sign-off template
 CAMERA: Static | TRANSITION: Fade to black
 
-Total runtime ~6:23 (829 narration words at ~130 wpm) including template inserts. Two Medium-rated scenes (Scene 02, Scene 06 — both two-character interactions; per Character Bible test-render notes, composition holds up even with two heads in frame, but flag as needing careful review before finalizing). One Medium-rated diagram (Scene 05). No Hard-rated scenes.
+Total runtime ~6:03 (788 narration words at ~130 wpm) including template inserts. Two Medium-rated scenes (Scene 02, Scene 06 — both two-character interactions; per Character Bible test-render notes, composition holds up even with two heads in frame, but flag as needing careful review before finalizing). One Medium-rated diagram (Scene 05). No Hard-rated scenes.
 
 ▶ STAGE 2 — YOUTUBE STRATEGIST: PUBLISHING PACKAGE
 
@@ -98,10 +98,10 @@ SEO PACKAGE
 
   CHAPTERS:
   0:00 — The Mystery
-  0:30 — What Everyone Believes
-  1:05 — What Research Actually Found
-  3:45 — What It Means
-  4:35 — One Actionable Insight
+  0:33 — What Everyone Believes
+  1:17 — What Research Actually Found
+  4:47 — What It Means
+  5:28 — One Actionable Insight
 
 ──────────────────────────────────────────
 ENGAGEMENT PACKAGE

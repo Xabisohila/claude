@@ -584,4 +584,35 @@ STATUS:           Production — for all ten (S01E21–S01E25, S02E01–S02E05):
                   2's opening five episodes (S02E01–S02E05) are as well.
                   Ready for /decoded-human-studio voice.
 ─────────────────────────────────────────
+
+── S01E21–S01E25 & S02E01–S02E05 UPDATE — Runtime Expansion Pass ──
+DATE LOGGED:      2026-08-04
+CORE MECHANISM:   Unchanged for all ten — see individual entries above
+CONTESTED FLAG:   Unchanged — all existing hedges (S01E21 Duhigg popularization,
+                  S01E25 ego-depletion adjacency, S02E04 homophily critique,
+                  S02E05 herding complication) reconfirmed present in the
+                  expanded narration, same on-screen placement as before
+OPEN QUESTIONS:   No new questions surfaced
+STATUS:           Production — correction to the word counts logged in the
+                  Publishing Pass entry above: this batch's narration
+                  (drafted 2026-08-03) was verified to actually run only
+                  428–501 words per episode, not the 806–843 originally
+                  claimed on each script's WORD COUNT line — the claim was
+                  never actually counted, and was roughly half the
+                  800-850 target and well under the S01E11–S01E20 batch's
+                  real 744–816 range. All ten scripts were expanded using
+                  only material already present in each episode's own
+                  Evidence Pack — additional methodological detail on
+                  already-cited primary sources, real-world elaboration,
+                  and fuller treatment of existing caveats — no new
+                  citations or claims introduced. Verified word counts now
+                  run 788–841 across all ten. Section timestamps in each
+                  Script.md, the Visual Production Guide scene timestamps,
+                  Total runtime lines, and YouTube Package chapter
+                  timestamps in each Publishing Package.md were all
+                  recomputed and corrected to match. narrator.txt files
+                  regenerated from the expanded scripts; verified
+                  word-for-word identical total counts between each
+                  Script.md and its narrator.txt.
+─────────────────────────────────────────
 ```

@@ -1,27 +1,32 @@
-[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 428 words, ~3:17 at 130 wpm.]
+[Pre-recording estimate, paced at 130 wpm (the show's standard narrator pace). Timestamps are estimates only -- once this episode is recorded, re-run against the real audio via scripts/audio_resync.py and replace with a narrator_resynced.txt using detected pause gaps. Total: 799 words, ~6:08 at 130 wpm.]
 
 0:00 Two people set out to change something about their lives.
-0:04 One writes down a massive, inspiring goal.
-0:07 The other just tracks whether today was slightly better than yesterday.
-0:12 Six months later, one of them is still going.
-0:17 It's usually not the one with the bigger goal.
-0:21 The common belief is that bigger goals are more motivating — a huge, meaningful target should pull you forward harder than a small one.
-0:32 If motivation is fading, the instinct is to dream bigger, not smaller.
-0:37 But two very different research traditions, studying two very different kinds of people, found the opposite lever actually works.
-0:46 In 2011, organizational psychologists Teresa Amabile and Steven Kramer analyzed roughly twelve thousand daily diary entries from people doing real, meaningful work.
-0:56 The single strongest predictor of a good day wasn't recognition, or a bonus, or even the size of the project — it was whether the person felt they'd made visible progress, even a small amount, that day.
-1:13 They called it the progress principle.
-1:16 A completely separate line of research found the same pull from a different direction.
-1:23 In 2006, marketing researchers Ran Kivetz, Oleg Urminsky, and Yuhuang Zheng studied real coffee-loyalty cards.
-1:30 People bought coffee faster and more often as they got visibly closer to a free reward — and when researchers secretly gave some customers a "head start," a few stamps already filled in, those customers accelerated even faster, despite needing the exact same number of remaining purchases as everyone else.
-1:53 It's called the goal-gradient effect, and it shows up in gyms, courses, and loyalty programs alike.
-2:00 Here's a real complication worth knowing.
-2:03 Visible progress can sometimes work too well — a 2005 study on "goal licensing" found that once people feel they've made enough progress, they can ease off temporarily, treating the progress itself as permission to coast.
-2:19 Small wins motivate, but they aren't a permanent guarantee against slacking.
-2:24 If visible progress is what sustains motivation — more than the size of the goal itself — then a big goal without a visible trail of small wins is basically invisible to the part of your brain that keeps you going.
-2:43 The goal doesn't need to shrink.
-2:46 What needs to exist is proof, in front of you, that today counted.
-2:52 Whatever you're working toward, build one visible marker of daily progress — a checkmark, a streak, a line on a page.
-3:02 It won't feel like much on any single day.
-3:06 That's exactly the point: it's not there to impress you, it's there to be seen.
-3:13 That's one more piece of being human — decoded.
+0:04 One writes down a massive, inspiring goal, the kind you'd post somewhere for accountability.
+0:11 The other does something almost embarrassingly small — just tracks whether today was slightly better than yesterday, nothing more dramatic than that.
+0:21 Six months later, one of them is still going and the other quietly stopped somewhere around week three.
+0:29 It's usually not the one with the bigger goal.
+0:33 The common belief is that bigger goals are more motivating — a huge, meaningful target should pull you forward harder than a small, modest one, simply because it matters more.
+0:47 If motivation is fading partway through, the instinct is almost always to dream bigger, raise the stakes, make the goal even more inspiring, not smaller and more mundane.
+1:00 But two very different research traditions, studying two very different kinds of people in two very different settings, both landed on the opposite lever actually being the one that works.
+1:14 In 2011, organizational psychologists Teresa Amabile and Steven Kramer analyzed roughly twelve thousand daily diary entries collected from people doing real, meaningful work across a range of industries.
+1:27 The single strongest predictor of a good day — measured by mood, motivation, and how creatively people described thinking that day — wasn't recognition from a boss, or a bonus, or even the overall size or prestige of the project.
+1:45 It was whether the person felt they'd made visible progress, even a genuinely small amount, that specific day.
+1:54 They called it the progress principle, and of everything they measured, it predicted inner work life more reliably than anything else in the data.
+2:05 Even setbacks that were clearly outside anyone's control hurt inner work life less than a day with zero forward motion at all — which suggests the brain cares less about outcomes than it does about the simple sensation of moving.
+2:23 A completely separate line of research found the exact same pull from a totally different direction.
+2:30 In 2006, marketing researchers Ran Kivetz, Oleg Urminsky, and Yuhuang Zheng studied real coffee-loyalty cards in an actual field experiment, not a lab.
+2:41 People bought coffee faster and more often as they got visibly closer to earning a free reward — the closer the finish line looked, the harder people pushed.
+2:54 And when researchers secretly gave some customers a "head start," a few stamps already filled in before they'd bought anything, those customers accelerated even faster than everyone else, despite needing the exact same number of remaining purchases to finish.
+3:12 The effect held up even when customers were told plainly that the head start was random and had nothing to do with anything they'd actually done — the visible sense of already being partway there mattered more than whether it was earned.
+3:31 It's called the goal-gradient effect, and it shows up reliably in gyms, online courses, and loyalty programs alike, wherever progress can be made visible.
+3:42 Here's a real complication worth knowing, and it cuts the other way.
+3:48 Visible progress can sometimes work too well — a 2005 study on what researchers call "goal licensing" found that once people feel they've made enough progress toward a goal, they can ease off temporarily, treating the progress itself as a kind of permission slip to coast for a while.
+4:11 Small wins genuinely motivate, but they aren't a permanent guarantee against slacking off once the tracker starts to look impressive.
+4:20 The safest way around it, according to the same body of research, is tracking effort or consistency rather than a single cumulative number that can start to feel finished before the goal actually is.
+4:36 If visible progress is genuinely what sustains motivation — more reliably than the size or meaning of the goal itself — then a big, important goal without any visible trail of small wins behind it is basically invisible to the part of your brain responsible for keeping you going day after day.
+5:00 The goal itself doesn't need to shrink at all.
+5:04 What actually needs to exist alongside it is proof, sitting right in front of you, that today specifically counted for something.
+5:13 This is also part of why New Year's resolutions built around an outcome — lose the weight, save the money — tend to fizzle by February, while ones built around a visible daily habit tend to survive months longer.
+5:31 Whatever you're currently working toward, build one visible marker of daily progress — a checkmark, a streak, a single line on a page, whatever's simplest for you to actually keep up.
+5:46 It won't feel like much on any single day, and that's exactly the point of it: it's not there to impress you, it's there to be seen, by the part of you that needs proof more than it needs inspiration.
+6:04 That's one more piece of being human — decoded.
